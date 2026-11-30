@@ -5,7 +5,7 @@
     "name": "Official Producer / Manual Import",
     "access_method": "MANUAL_IMPORT",
     "health_status": "HEALTHY",
-    "last_success_at": "2026-11-29T11:28:13.996719+00:00",
+    "last_success_at": "2026-11-30T12:54:31.565136+00:00",
     "last_error": null
   },
   {
@@ -23,7 +23,7 @@
     "name": "Google News & Permitted Trade RSS",
     "access_method": "PERMITTED_RSS",
     "health_status": "HEALTHY",
-    "last_success_at": "2026-11-29T11:28:13.996731+00:00",
+    "last_success_at": "2026-11-30T12:54:31.565146+00:00",
     "last_error": null
   }
 ]

@@ -1,5 +1,25 @@
 [
   {
+    "id": "2e427234-6d99-4d70-9a58-dbff882fe58d",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 25,
+    "reporting_date": "2026-11-30",
+    "amount_inr_crores": "806.5700",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mUGJQRVZJS0RzZUVMblh5c1YweEZUQmFvUkhnX0FHLXBValZRczI3Y0NVQ3Y5NlVRT25V?oc=5",
+    "original_report_ref": "Ramayana Box Office Collection Day 25: \u20b9806.57 Crore; Crosses \u20b9800 Crore! - CineInfinity - Howl.Link",
+    "published_at": "2026-11-30T07:56:58+00:00",
+    "retrieved_at": "2026-11-30T12:54:31.568717+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "39aa9b51-a0b2-4caf-929f-c3ceaf9c9a0e",
     "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -17,6 +37,26 @@
     "original_report_ref": "Ramayana Box Office Collection Day 24: \u20b9796.07 Crore; Nears \u20b9800 Crore! - CineInfinity - Howl.Link",
     "published_at": "2026-11-29T09:20:12+00:00",
     "retrieved_at": "2026-11-29T11:28:14.002314+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "dbe7a2be-aaac-4160-a905-b10707ee1949",
+    "movie_id": "ae142abb-13a9-443d-806b-c4a32aaf6f79",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-11-28",
+    "amount_inr_crores": "4.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40QVlPU2k5cEdoZnU0ZE9aOVNzMHBqYUh4RVdNN21tN0lFV2NSMGRJNFR1S055a3RpT0hkSHhRQnVpVmVtME9wMGt3X2lZU2ZKbWVvVkltUWNuTVgzMjBlSVBFTGw?oc=5",
+    "original_report_ref": "Yeh Prem Mol Liya Box Office Day 1: Opens At \u20b94 Crore - Jay-Ho!",
+    "published_at": "2026-11-28T13:01:42+00:00",
+    "retrieved_at": "2026-11-30T12:54:31.569878+00:00",
     "revision_number": 1
   },
   {
