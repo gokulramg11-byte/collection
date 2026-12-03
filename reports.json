@@ -1,5 +1,25 @@
 [
   {
+    "id": "ae93263c-ce15-4986-8a2a-43c8173ad7d6",
+    "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-02",
+    "amount_inr_crores": "2000.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnQ1QVV3Ym5kcTJLT3lySFdlUnR3azBUNDlqNXhuYUx2MGdGZDNHX2NvM21zMEt4X1c5SExSeTB0a2tkR2I5ZFktdGFlUlFkcDdOeEY2NTB5cFYtTDdFeHFHbDYtTTM5MVlSZXNjQ05naUNuY0JLVFBhRENZV2Qzd25rN2l4bEtRd1piZUdidFloVWJnNGpV?oc=5",
+    "original_report_ref": "Hollywood Box Office India: Avengers Doomsday and Dune Part Three Chase Rs 2,000 Crore Record - theopenpress.in",
+    "published_at": "2026-12-02T20:39:53+00:00",
+    "retrieved_at": "2026-12-03T01:34:52.976688+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "2838c909-43bf-4768-954f-11e72d91e1eb",
     "movie_id": "0d2cecda-a8fa-4a52-9a69-564debe24ae0",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
