@@ -1,5 +1,65 @@
 [
   {
+    "id": "5a3cbfe6-d4a3-4948-85f9-46b436944ffc",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-04",
+    "amount_inr_crores": "800.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNejk1elhQVklOd0EzS0ZXMHNBZjVpU1Y0NGhmMVl6NEgtd3NwYWJJbk9hUVVfMk5yc05nS3ZwdnFnX2Y4RUlET0Zfbzc5WHROUk1UVWY0ZDhveFpCSXhaQ19RMHhrQkIySWlNazJFcUdoUFVMaERuUG9BcThYQl9iQ2xZVk0zcGkwMGRCN2dsTXlReklhRXlSNWlTSHhvcXp3dUNOMHlvS0lVcWZ2OWRwRi1GMzdvdUlsWklPaG1YZEhPajgw?oc=5",
+    "original_report_ref": "Ramayana Box Office: Ranbir Kapoor and Yash Eye Second-Fastest Entry Into \u20b9800 Crore Hindi Net Club - Sacnilk",
+    "published_at": "2026-12-04T03:47:00+00:00",
+    "retrieved_at": "2026-12-04T03:53:43.835326+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "891612f0-96e8-4a7e-8270-8b75cc626cf3",
+    "movie_id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "CUMULATIVE",
+    "day_number": 13,
+    "reporting_date": "2026-12-03",
+    "amount_inr_crores": "131.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1l1QjlmZ2ZqVkU0ZFpsVzNOYkdlOFIxWFlYM0tpejF3UHQ4TWVpTWpWUkdnanhIY25hdFQ1emt4VzBnY0gyUzBOby16d1Q5ZW8ydl9MT2MtUTRwWmJKY0xxWU05cTRBSE5kQjQ4QjhBMnhMX2ducFNuRXN4V1piQjRkSDRaa3Z0R3hjeDB1Z2FXSTMtR292RE90UFA3X2NWZ1VLVjN3NkxGQXRXXzdPOS1TSHZFcEFtRWJZZ2NNcy1jNm9OQW1yOUZGX2NTVGktaGc?oc=5",
+    "original_report_ref": "OM Box Office Collection Day 13: Dhanush And Mammootty's Film Crosses \u20b9131 Crore Worldwide - Filmibeat",
+    "published_at": "2026-12-03T03:03:03+00:00",
+    "retrieved_at": "2026-12-04T03:53:43.836854+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "791e574f-df1f-4d4e-9cab-c374dabeb1f5",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 28,
+    "reporting_date": "2026-12-03",
+    "amount_inr_crores": "1900.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPamkzLUp1enlkcDZfR2NGeXJ6WnRzN29XaUVGbExacHJhQ3ZxRkowamV4M1B6VEEzandHbnVTREdkOGNoYVJPQmtMMWp4T01nVVNpLXVnN0FmNUF0b0Y4R0ZUMWhscm90X2hrQ09PVEFSM0doTUhyZGNRWnc2bE1xSy1ZYTFLa3ctRDI3S0RkWHM3b1Q3c19weUpUWkI2bDdNRHM2am1uVlNNS2ZCZjZJRHAzUXhObHV5QWR4UDBoN3M1bVctSFhlNjNkR3pvd0h2dEdwdVFuSG8yaVJwajhzQVNEaEEyVlUzZWJxckxUc2FlbkpIc1pTUtIB_gFBVV95cUxNdl9hUmIxZ1EtVWpzcVV0clQtZTRTMTJfaEVsSER1RGVrTjNtVWJnOEp2MS1pM2ZVN3N6bHp4X0U5QzVGVGpUZHZBZWlrV3hqaHZCQVVRN2JYYlFXWmtfcnA2LWNNcnd4Q1F1aW5qYlI4RTZKRDNJUGgwTmhKMmhYMlRYS05HNjg2dDlDckhLSThHbXJ0ZjBqZEhVMjB6Ylh1aEFPZmFnR1NCVi1TeG1YejNBRmxYbkZ0dVZDQ21lQ2ZiRTViby1WT3RleDdkcFQwMHYwNG45TkpSSEJOWHRxejJzT1d0WGZuMy1teUpDYk00bjNFMWNSQmNoY2ZhZw?oc=5",
+    "original_report_ref": "Ramayana box office collection day 28: Ranbir Kapoor\u2019s film stays the course, may top \u20b91,900 crore worldwide soon - Business Today",
+    "published_at": "2026-12-03T04:15:34+00:00",
+    "retrieved_at": "2026-12-04T03:53:43.837994+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "ae93263c-ce15-4986-8a2a-43c8173ad7d6",
     "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
