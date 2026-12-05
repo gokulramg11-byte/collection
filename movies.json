@@ -42,6 +42,20 @@
     "is_monitored": true
   },
   {
+    "id": "7477a5a6-a02a-4f23-98c9-4104d0deba59",
+    "tmdb_id": null,
+    "title": "Mayan: Chapter-1",
+    "original_title": null,
+    "primary_language": "Malayalam",
+    "languages": [
+      "Malayalam"
+    ],
+    "release_date": "2026-12-03",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "ae142abb-13a9-443d-806b-c4a32aaf6f79",
     "tmdb_id": null,
     "title": "Yeh Prem Mol Liya",
@@ -199,6 +213,20 @@
     "id": "61d99da5-d781-454e-a698-28323fbe03af",
     "tmdb_id": null,
     "title": "Gunmaaster G9",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "dc4a2841-a559-4333-b776-5f920fb978af",
+    "tmdb_id": null,
+    "title": "Eetha vs Maatrubhumi",
     "original_title": null,
     "primary_language": "Hindi",
     "languages": [

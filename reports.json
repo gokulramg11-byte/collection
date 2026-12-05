@@ -1,5 +1,25 @@
 [
   {
+    "id": "76b88aea-ea69-4a8c-88ba-2b26a7a91bbb",
+    "movie_id": "dc4a2841-a559-4333-b776-5f920fb978af",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-04",
+    "amount_inr_crores": "1.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQRzJfZGVOM3hVTjdwQ0t4YjdFNlZRVVBHbTdEMTYzWTFoSmNNZFcwbzZ0RjFqc2hfX2ZlUnFlNk1FZEZRZGF2LTR4WVJudFIzUnUzeHB0blg4ODNLeHpIU3BUdHhsSThpcHdIbERiczhjSDFSWlpuMXZsN2xSa3ZWWGxxeldOTEJEeWY0NTFfQng0MmVpN2NIb0wySzFIN2x4cTlPbExXODNkZ2xtMEF1UmdnaXhRbUwzNzBBRDNCQ3hXM3lYTWtwR2QwWEFOM2FFc3QtaDItbVVmTjhTMXBxUm9ValJSc1VQMFAzY0J4Mk95bmoybTZkZlRKUzRubFJOc0dwelVrQ1duVFRKVHM3cEFNLTBKYTVKQW5TWEExMmdoVnhleXZpN2dR0gGvAkFVX3lxTE1vUHliOWFlWVhqZHpyNUdFZ2N5ZlFkS1NCeFgySS10UDNLRGNwdGpIWklqTVZGX2ppYldlRjVyb2xpME5MQkk1WjAxS1FnT3dMSmRDUmtWM0t1UXlfQzlEWXVnQzlWUFluNk5uVG1KSGhkakd1ZmZVMTRoQWZpTHl0LUpUdVlEYmFsbUZQenNkZ1FfY1VmbEoxOHVmQkFSVFdSYUxnd3JlM3dVT2I5UmlJOURFQVI1bncyYkZsbi1iMEx0MWlJNHlRSnI3eW5LUjdJZm9TWUk2MzdBSW9JUE1tOU8waGtmNmphMEVscms3NERUQjJQU182UGlPR3Z6YTE1SGc2WGpXbEpLak9oT2xkMnI1TlF3UlJDOVFmT0ZWVkhKUVNWSkdCdzRzcFAtdw?oc=5",
+    "original_report_ref": "Eetha vs Maatrubhumi box office clash: Salman Khan's war drama beats Shraddha Kapoor's film in advance bookings, but the gap is less than Rs 1 crore - ET Now",
+    "published_at": "2026-12-04T01:06:25+00:00",
+    "retrieved_at": "2026-12-05T11:29:08.851884+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "5a3cbfe6-d4a3-4948-85f9-46b436944ffc",
     "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
