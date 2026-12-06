@@ -1,5 +1,65 @@
 [
   {
+    "id": "fa28d8f9-f21b-4967-a9f2-c6d16885739f",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-06",
+    "amount_inr_crores": "15.3500",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qZmFiMGs5TEYzcC1WUWxDS3Z4VkhqTTBxQzJDOTJWVnNrdExsbkNWTEpqaVBLdGZHQ1Fv?oc=5",
+    "original_report_ref": "Eetha Box Office: Shraddha Kapoor\u2019s Film Jumps To Rs 15.35 Crore In Two Days, Sunday Set For Strong Finish - Howl.Link",
+    "published_at": "2026-12-06T09:12:11+00:00",
+    "retrieved_at": "2026-12-06T11:22:08.136721+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "f79e449f-acbe-4865-8ea6-0117f54a159e",
+    "movie_id": "596e8a57-a79e-4900-a3a6-295ca578a82c",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 2,
+    "reporting_date": "2026-12-06",
+    "amount_inr_crores": "30.3000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbFNOLVZYMnZiaGs5QXAzVG4tTFlVS1lYcHZya01paFd4YlRINldQSWI4clJCNmpiSHpPb2NaTFBLLUg0NFZfa191ZzF1b0JUdi1UNno4RWpub2cwcVZ5d1NjNXg0T05pQXFodkYyQm84WWx5Vm9JRFNodGJoaXdka2dmZWg2ODY0YUdNNlFpTjVEdw?oc=5",
+    "original_report_ref": "Vrushakarma Day 2 Box Office: Rs 30.30 Crore Worldwide - theopenpress.in",
+    "published_at": "2026-12-06T09:43:08+00:00",
+    "retrieved_at": "2026-12-06T11:22:08.141265+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "ee45bd67-ef1e-4560-95af-80a25c817003",
+    "movie_id": "9fa0c76d-abe8-4efd-8a8d-8ecda59c8fe6",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-06",
+    "amount_inr_crores": "110.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeGQ3U1Nsa01QLXNfZDhWN1otZExweW5oM21qSm5tMGxNMzZtME9ROUpBbnVoUVJoVzVFT2NwS3NTTHB4Wm9XZ2R4VHM5TDBlUTREYThueGNhdTA4TktNSXJCYTN4VmNNc09FTmdVY19uRzFxdm1NaUNYWlNEQkI1Uy1udnJZUmtJaHA5VmdISWFaclB1bW94Qm5Ga01TQ3BQZ0luMEN3ZGozQnZyXzNRTkdjSEw2cWdNSF8wUldSRVdqaFBRcUhpZ09vaWhwVlF0b3VDdFhCalItTlk5V1ZkVDczZW8tOFo3dlJsdDN4OFpWWXPSAfMBQVVfeXFMTXhkN1NTbGtNUC1zX2Q4VjdaLWRMcHluaDNtakpubTBsTTM2bTBPUTlKQW51aFFSaFc1RU9jcEtzU0xweFpvV2dkeFRzOUwwZVE0RGE4bnhjYXUwOE5LTUlyQmEzeFZjTXNPRU5nVWNfbkcxcXZtTWlDWFpTREJCNVMtbnZyWVJrSWhwOVZnSElhWnJQdW1veEJuRmtNU0NwUGdJbjBDd2RqM0J2cl8zUU5HY0hMNnFnTUhfMFJXUkVXamhQUXFIaWdPb2locFZRdG91Q3RYQmpSLU5ZOVdWZFQ3M2VvLThaN3ZSbHQzeDhaVllz?oc=5",
+    "original_report_ref": "Avengers Doomsday advance booking: Robert Downey Jr's film creates box office mayhem, crosses Rs 110 crore in - India.com",
+    "published_at": "2026-12-06T07:28:50+00:00",
+    "retrieved_at": "2026-12-06T11:22:08.139082+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "76b88aea-ea69-4a8c-88ba-2b26a7a91bbb",
     "movie_id": "dc4a2841-a559-4333-b776-5f920fb978af",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",

@@ -196,6 +196,20 @@
     "is_monitored": true
   },
   {
+    "id": "9fa0c76d-abe8-4efd-8a8d-8ecda59c8fe6",
+    "tmdb_id": null,
+    "title": "Avengers Doomsday advance booking: Robert Downey Jr's film creates",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -283,6 +297,20 @@
     "id": "22a40d50-b431-475e-8734-4ee187549f60",
     "tmdb_id": null,
     "title": "Telugu Cinema 2026",
+    "original_title": null,
+    "primary_language": "Telugu",
+    "languages": [
+      "Telugu"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "596e8a57-a79e-4900-a3a6-295ca578a82c",
+    "tmdb_id": null,
+    "title": "Vrushakarma",
     "original_title": null,
     "primary_language": "Telugu",
     "languages": [

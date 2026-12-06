@@ -1,25 +1,94 @@
 [
   {
-    "id": "fb0b1496-4a78-4cf0-ba72-bd70c0249f7f",
+    "id": "ea77497c-1103-4fe0-84d3-1cfdc3f9d586",
     "category": "MOVIE_WISE",
-    "title": "Ramayana \u2014 04 Dec 2026",
-    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-    "reporting_date": "2026-12-04",
-    "generated_text": "Ramayana (English) \u2014 04 Dec 2026\n\u2022 India Net (Day): \u20b9800.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "title": "Vrushakarma \u2014 06 Dec 2026",
+    "movie_id": "596e8a57-a79e-4900-a3a6-295ca578a82c",
+    "reporting_date": "2026-12-06",
+    "generated_text": "Vrushakarma (Telugu) \u2014 06 Dec 2026\n\u2022 Worldwide Gross (Day 2): \u20b930.30 Cr [Estimate]\n\n#BoxOffice #TeluguCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#TeluguCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b930.30 Cr \u2022 Worldwide Gross",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 108,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-08T11:22:08.153930+00:00",
+    "created_at": "2026-12-06T11:22:08.154040+00:00"
+  },
+  {
+    "id": "07754ead-6528-489c-96f1-7eb72438c0db",
+    "category": "MOVIE_WISE",
+    "title": "Eetha \u2014 06 Dec 2026",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "reporting_date": "2026-12-06",
+    "generated_text": "Eetha (Hindi) \u2014 06 Dec 2026\n\u2022 India Net (Day): \u20b915.35 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b915.35 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 92,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-08T11:22:08.153486+00:00",
+    "created_at": "2026-12-06T11:22:08.153632+00:00"
+  },
+  {
+    "id": "0bb84e49-87df-4989-ac60-52ed240fd15e",
+    "category": "MILESTONES",
+    "title": "Avengers Doomsday advance booking: Robert Downey Jr's film creates crosses \u20b9100 Cr India Net",
+    "movie_id": "9fa0c76d-abe8-4efd-8a8d-8ecda59c8fe6",
+    "reporting_date": "2026-12-06",
+    "generated_text": "Milestone: Avengers Doomsday advance booking: Robert Downey Jr's film creates crosses \u20b9100 Cr India Net!\nCurrent India Net: \u20b9110.00 Cr (Estimate)\n\n#BoxOffice #EnglishCinema",
     "edited_text": null,
     "hashtags": [
       "#BoxOffice",
       "#EnglishCinema"
     ],
     "entries": [],
-    "main_figure_display": "\u20b9800.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 100,
+    "main_figure_display": "\u20b9110.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 172,
     "is_valid_length": true,
     "status": "PENDING_REVIEW",
     "numerical_edit_confirmed": false,
     "last_error": null,
-    "expires_at": "2026-12-06T03:53:43.847826+00:00",
-    "created_at": "2026-12-04T03:53:43.848820+00:00"
+    "expires_at": "2026-12-08T11:22:08.153001+00:00",
+    "created_at": "2026-12-06T11:22:08.153143+00:00"
+  },
+  {
+    "id": "4fa9ed03-4cd0-4712-bba6-d2a2f6303c96",
+    "category": "MOVIE_WISE",
+    "title": "Avengers Doomsday advance booking: Robert Downey Jr's film creates \u2014 06 Dec 2026",
+    "movie_id": "9fa0c76d-abe8-4efd-8a8d-8ecda59c8fe6",
+    "reporting_date": "2026-12-06",
+    "generated_text": "Avengers Doomsday advance booking: Robert Downey Jr's film creates (English) \u2014 06 Dec 2026\n\u2022 India Net (Total): \u20b9110.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9110.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 160,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-08T11:22:08.150985+00:00",
+    "created_at": "2026-12-06T11:22:08.151968+00:00"
   }
 ]
