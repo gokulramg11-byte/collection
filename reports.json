@@ -1,5 +1,25 @@
 [
   {
+    "id": "be84e42b-aad0-49ca-a0ff-7e3b625b5bea",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "CUMULATIVE",
+    "day_number": 32,
+    "reporting_date": "2026-12-07",
+    "amount_inr_crores": "1900.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSV84N1RCbGh4NjdJZHdkdERjTUV5UlVHS0U3dDFtX2tHTDByb09GazVIYjZVRFVneU53UTZMV2c5NEhobk9wdFI0eE1aZ094ZGNNd0Z4dWlDd2ZOQzE1QzdBV2l4bzZRQlhYVnRCUXdTeWJ6Q3pPQWh6amsyaldQX3drN1JGZEt6SzZQanRXbm1xei04?oc=5",
+    "original_report_ref": "Ramayana Box Office Day 32: Worldwide Gross Crosses Rs 1,900 Crore, Hindi Version Enters Rs 800 Crore Club - theopenpress.in",
+    "published_at": "2026-12-07T11:31:28+00:00",
+    "retrieved_at": "2026-12-07T12:39:31.126985+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "fa28d8f9-f21b-4967-a9f2-c6d16885739f",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",

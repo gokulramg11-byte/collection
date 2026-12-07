@@ -1,5 +1,21 @@
 [
   {
+    "id": "97c9be26-0dfe-406e-952b-bd0f18dd309b",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "CUMULATIVE",
+    "day_number": 32,
+    "reporting_date": "2026-12-07",
+    "reconciled_amount_inr_crores": "1900.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "be84e42b-aad0-49ca-a0ff-7e3b625b5bea"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
     "id": "349ce369-fc3c-49b0-9003-fa90250955cd",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "metric": "INDIA_NET",
