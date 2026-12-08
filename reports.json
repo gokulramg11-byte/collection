@@ -1,5 +1,85 @@
 [
   {
+    "id": "af2c3f1a-6270-48c3-825d-7e5ae4a5e976",
+    "movie_id": "13738f2d-9efb-4b4e-b49e-982e25c4a659",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-08",
+    "amount_inr_crores": "130.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN243WWJaWTEwaDhuX001d0d0bXhSWlRSdGc4b1g2cE01MzhJQ2tRdmFUWWNDalBFZV9xMkhCMUxYQWZtYWxDOU52WkZGV01GeW9vT1FrZDZnZkRBZ09Sem9weFVObFZrS3dfbHoxbnNPaGdWelpvTndHb3haN2VhSmlodUQzU3FpS2NHWlE1UXJNd0oweVFFMHVnNE5KTDF2N1h3eFptdU1NWkdmZkxpZjhobFJjVjdKdEV2cHFBMmE0dXdaenF1MHRyZ3pjOHh4YXFac0xsSXAzOWZsZE5HYi1HWm9Na2l5RGc?oc=5",
+    "original_report_ref": "Ramayana Leads Dhurandhar 2 by Around \u20b9130 Crore in South India but Telugu States and Other Box Office Records Remain Unbroken - Sacnilk",
+    "published_at": "2026-12-08T06:24:02+00:00",
+    "retrieved_at": "2026-12-08T13:55:36.566555+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "3bec312a-4c6f-4371-aa96-856691d02a11",
+    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 33,
+    "reporting_date": "2026-12-08",
+    "amount_inr_crores": "5.8600",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOQlhXeWpKU2cwYVMzYVBIRWpGMVdWOWdaOXZiWVlUZzlxQ1NDWG53Z3Bsdy1OVnJpR3BST3pvem9BWEl3X0szMHJOellodmRSel9MT1pFbkdzT1VFWWFOb3BIQWwwVFRobFhnWVJ0VGlYUUJ3S2JjVVhDNkhoVENFNXpCQzUtRHZIdWpUVmYtQXcyZEpVd25KMG50bkU0ZU5yeUluLTNJdzZsZThtLVF3ZERRM0ZOUDJkelJtNFR4V2VubHpBT3ZqUktRXzRnendIUUVUeHY4Ukt3clFKWFRHTU9DSFRnZkVRWUJtWTZSU2l1d0QxYVk2c3NSZkdPWTBTT01IdmNLaEc5d3duSVN6SXFrVzB2U2ZZUlhuUkhscHFKamZydTdUUzBqVlBlallPZXB6WGNKcEtXeExsdUxKUUpB0gHHAkFVX3lxTFA0cHBtVFZxdnhiV0xKT2JrdUFPdnowN1MyM21ERDBwaEV6X1E5MlREakN4YTRqOVFpbWI1TXhDVVVVZUktTURqVTNod1BRblNOTHkxZHNoRW1hZjEyVnI0RkRYUlJLOWVGaFBvY3BRS0tqZWV4dW95MWVoUzEzNFAwTjdVWXBfSkJ5bDcxdFR2YmdlU01KeGVCbm9qMVpub0tITjlHVk94Vkc2a0tOTHpmZkZMUUlDdXhXTEtDWGRtVU9qSThoTlB2eVdnUEN6VDAwYy16WEJubGJHWkE1LVkyeXh5QmxvU2lBenNHWUp1SElZMHhlM21QMUtKVHVQU3Bqa1dwZXhNRFlLbW1fY0FOVnpKUUdscEMxTUJVV0NVNmo1SElCelRYR0xlaE1HRzFjYjdNNHJqWnNmLVNaT3JHa1UwV1poSQ?oc=5",
+    "original_report_ref": "India Box Office Report \u2013 December 7: Eetha PASSES Monday test with Rs. 5.86 crores; Maatrubhumi CRASHES 68%, Ramayana stays close to Salman Khan film on Day 33 - Bollywood Hungama",
+    "published_at": "2026-12-08T06:23:11+00:00",
+    "retrieved_at": "2026-12-08T13:55:36.568670+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "3dbf69e3-abea-4735-beb1-f0b89eeeeac1",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-08",
+    "amount_inr_crores": "1911.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1INW9rLTVBTDZBY1hMay1vU05KZklkUXU1Q0pYN1g2UTByNFplZFlyNF8ycFk1N2J6YTN3?oc=5",
+    "original_report_ref": "Ramayana Box Office Collection: Ranbir Kapoor \u0915\u0940 Film \u0928\u0947 Worldwide \u0915\u092e\u093e\u090f \u20b91,911 Crore, \u092c\u0928\u093e\u090f 54 Records - Howl.Link",
+    "published_at": "2026-12-08T02:29:43+00:00",
+    "retrieved_at": "2026-12-08T13:55:36.563573+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "eddbf82e-8819-4c78-b25b-acc2d39c418b",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 33,
+    "reporting_date": "2026-12-08",
+    "amount_inr_crores": "1900.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYkMxS2FJclUzSGNLNmF4MWlTS3F1Y2ZJb0IzZUlEMm9JMUxPSmg0dFgxdVlsUDFoR3VtTWRtVzBONzJnTHgzdTgteDNmNXluNkc3UVlTQzlWYkl2TS1PdUMzNGJoQkV0YTN3ekRtRnFGTnY0cW1FVzhCTVAybXJrQjlSYmlmVlAzblpTOWNpSFRhZ3NGTkZJWDU2TEhXb1Y2QnJGdWhrdHh1MF9oYjFCajB1eHJrdEJyaU45dUlJTzJyS1h2bEJRV1o5ai1KMmpDelRFdmR6enZUYkRKaUV0Y09WY9IB6AFBVV95cUxQUG5kTnA3MS10RzlubXVlRk1ZbEtUbTNlWGxEYmU2ZnpCTHpnY0gyY0g2SzBGLTNoMmVhSExRZUM2ZzMxc3JfV3Z3QlVwTmtDZW9uenJfSk5xUUFMTTJka2U0Y3ZtOU5lcXBmYzJ5NzBnZ0l6ZTVfR3lMT21QaFJfNzc5OUIxenZIV0ptWS1ZZ3VjUFJ4bDFrcE83S1dxdjVHT0swb1gwN202N0hTSEIyc09jb0l0TG1FZGZFNlRkRFQ4a3B1SHNtVV9UZ2htd2hCMkZrMDhScF80eDVxM1hWNXNaYU0wN3Zq?oc=5",
+    "original_report_ref": "Ramayana box office Day 33: Big drop after Rs 1,900 crore, 5th biggest Kannada hit - India Today",
+    "published_at": "2026-12-08T02:21:17+00:00",
+    "retrieved_at": "2026-12-08T13:55:36.573128+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "be84e42b-aad0-49ca-a0ff-7e3b625b5bea",
     "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
