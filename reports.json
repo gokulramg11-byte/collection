@@ -1,5 +1,25 @@
 [
   {
+    "id": "a4f0b592-e42a-41cc-8afb-95876a9432b3",
+    "movie_id": "4aa52f26-332d-4f23-8bde-7027a79e5fbc",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 5,
+    "reporting_date": "2026-12-09",
+    "amount_inr_crores": "2.2600",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPY0VmakNnN2NvUmVBaUtoVEdLMHMwSGpwWlJ3aGlTZkZaclB4YzJYVlJwNE5xLW5zWGM1dnJoeUY2WUkzdVNLUjBiLTlHU3VCN2JZRmhrSHVHazI1LUNDbWh5UUphV1hPNVR1eThIek1kYUtBcUJRTGxLdFJOSldLUnVxVThoa19weTdQeFprN3NrbzZjcS1ial9GR2ZBXzMtNFBUUUp2MW4xR3NzZHJkV09HYWNWaTZaWlZkbl9HMldJZW5Ycm5ZVGZVWDNnSzkxMm5yVHF1MjZ6Vy1tSHh1WDdYT2Q3UWpoRTVJLUI2NTF0Ymk4VFI2WGk4alJ4RlYwYi1JTnJyQ2tfd9IBigJBVV95cUxPY0VmakNnN2NvUmVBaUtoVEdLMHMwSGpwWlJ3aGlTZkZaclB4YzJYVlJwNE5xLW5zWGM1dnJoeUY2WUkzdVNLUjBiLTlHU3VCN2JZRmhrSHVHazI1LUNDbWh5UUphV1hPNVR1eThIek1kYUtBcUJRTGxLdFJOSldLUnVxVThoa19weTdQeFprN3NrbzZjcS1ial9GR2ZBXzMtNFBUUUp2MW4xR3NzZHJkV09HYWNWaTZaWlZkbl9HMldJZW5Ycm5ZVGZVWDNnSzkxMm5yVHF1MjZ6Vy1tSHh1WDdYT2Q3UWpoRTVJLUI2NTF0Ymk4VFI2WGk4alJ4RlYwYi1JTnJyQ2tfdw?oc=5",
+    "original_report_ref": "Maatrubhumi Box Office Day 5: Salman Khan film collects just Rs. 2.26 crores, falls behind 34-day-old Ramayana - Bollywood Hungama",
+    "published_at": "2026-12-09T03:59:59+00:00",
+    "retrieved_at": "2026-12-09T15:56:00.769433+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "af2c3f1a-6270-48c3-825d-7e5ae4a5e976",
     "movie_id": "13738f2d-9efb-4b4e-b49e-982e25c4a659",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
