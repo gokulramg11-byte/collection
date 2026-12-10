@@ -1,5 +1,28 @@
 [
   {
+    "id": "9bb4f900-02cc-4f25-b74e-25b21d3a62e4",
+    "category": "MOVIE_WISE",
+    "title": "Eetha \u2014 10 Dec 2026",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "reporting_date": "2026-12-10",
+    "generated_text": "Eetha (Hindi) \u2014 10 Dec 2026\n\u2022 India Net (Day 6): \u20b95.94 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b95.94 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 93,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-12T17:42:09.338844+00:00",
+    "created_at": "2026-12-10T17:42:09.339827+00:00"
+  },
+  {
     "id": "9179ecf0-5e44-46a3-a554-9d7b9f574ff1",
     "category": "MOVIE_WISE",
     "title": "Maatrubhumi \u2014 09 Dec 2026",
@@ -21,122 +44,5 @@
     "last_error": null,
     "expires_at": "2026-12-11T15:56:00.780853+00:00",
     "created_at": "2026-12-09T15:56:00.782117+00:00"
-  },
-  {
-    "id": "b90969ac-1126-4194-a6d6-80ba114a18d3",
-    "category": "TOP_5_INDIA",
-    "title": "Top 5 India (Daily India Net) \u2014 08 Dec 2026 [Partial 3/5]",
-    "movie_id": null,
-    "reporting_date": "2026-12-08",
-    "generated_text": "Top 5 India (Daily India Net) \u2014 08 Dec 2026 [Partial 3/5]\n\n1. Ramayana: \u20b91900.00 Cr (Est.)\n2. Ramayana Leads Dhurandhar 2 by Around \u20b9130 Crore in South India but Telugu States and Other: \u20b9130.00 Cr (Est.)\n3. India: \u20b95.86 Cr (Est.)\n\n#BoxOffice #IndianCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#IndianCinema"
-    ],
-    "entries": [
-      {
-        "rank": 1,
-        "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-        "title": "Ramayana",
-        "language": "English",
-        "amount_inr_crores": "1900.0000",
-        "confidence_status": "ESTIMATE"
-      },
-      {
-        "rank": 2,
-        "movie_id": "13738f2d-9efb-4b4e-b49e-982e25c4a659",
-        "title": "Ramayana Leads Dhurandhar 2 by Around \u20b9130 Crore in South India but Telugu States and Other",
-        "language": "Hindi",
-        "amount_inr_crores": "130.0000",
-        "confidence_status": "ESTIMATE"
-      },
-      {
-        "rank": 3,
-        "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
-        "title": "India",
-        "language": "Hindi",
-        "amount_inr_crores": "5.8600",
-        "confidence_status": "ESTIMATE"
-      }
-    ],
-    "main_figure_display": "#1 Ramayana: \u20b91900.00 Cr",
-    "source_summary": "Current-day INDIA_NET (DAILY) on 2026-12-08 for India (active releases <= 60d). Coverage: 3/5.",
-    "weighted_char_count": 256,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-10T13:55:36.593380+00:00",
-    "created_at": "2026-12-08T13:55:36.593569+00:00"
-  },
-  {
-    "id": "27b98e5e-55f7-47bf-b20b-7621315c4e4f",
-    "category": "MOVIE_WISE",
-    "title": "India \u2014 08 Dec 2026",
-    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
-    "reporting_date": "2026-12-08",
-    "generated_text": "India (Hindi) \u2014 08 Dec 2026\n\u2022 India Net (Day 33): \u20b95.86 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b95.86 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 94,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-10T13:55:36.590832+00:00",
-    "created_at": "2026-12-08T13:55:36.591002+00:00"
-  },
-  {
-    "id": "0e6cb5cd-ec29-4ed4-867f-c0e636230876",
-    "category": "MOVIE_WISE",
-    "title": "Ramayana Leads Dhurandhar 2 by Around \u20b9130 Crore in South India but Telugu States and Other \u2014 08 Dec 2026",
-    "movie_id": "13738f2d-9efb-4b4e-b49e-982e25c4a659",
-    "reporting_date": "2026-12-08",
-    "generated_text": "Ramayana Leads Dhurandhar 2 by Around \u20b9130 Crore in South India but Telugu States and Other (Hindi) \u2014 08 Dec 2026\n\u2022 India Net (Day): \u20b9130.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9130.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 179,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-10T13:55:36.589959+00:00",
-    "created_at": "2026-12-08T13:55:36.590146+00:00"
-  },
-  {
-    "id": "2c88a39b-53f0-4519-982f-80c9230deede",
-    "category": "MOVIE_WISE",
-    "title": "Ramayana \u2014 08 Dec 2026",
-    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-    "reporting_date": "2026-12-08",
-    "generated_text": "Ramayana (English) \u2014 08 Dec 2026\n\u2022 India Net (Day 33): \u20b91900.00 Cr [Estimate]\n\u2022 Worldwide Gross (Day): \u20b91911.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#EnglishCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b91900.00 Cr \u2022 India Net",
-    "source_summary": "2 source report(s) \u2022 Verified",
-    "weighted_char_count": 152,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-10T13:55:36.587040+00:00",
-    "created_at": "2026-12-08T13:55:36.588403+00:00"
   }
 ]
