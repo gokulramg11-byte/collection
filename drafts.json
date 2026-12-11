@@ -1,5 +1,137 @@
 [
   {
+    "id": "5dc022df-5c17-4b53-accc-4a6582bf5324",
+    "category": "TOP_5_INDIA",
+    "title": "Top 5 India (Daily India Net) \u2014 11 Dec 2026 [Partial 2/5]",
+    "movie_id": null,
+    "reporting_date": "2026-12-11",
+    "generated_text": "Top 5 India (Daily India Net) \u2014 11 Dec 2026 [Partial 2/5]\n\n1. Avengers: Doomsday advance: \u20b9250.00 Cr (Est.)\n2. Gunmaaster G9 Turns: \u20b922.00 Cr (Est.)\n\n#BoxOffice #IndianCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#IndianCinema"
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "movie_id": "f17846ba-786d-448a-b5ff-8027b4af15a1",
+        "title": "Avengers: Doomsday advance",
+        "language": "English",
+        "amount_inr_crores": "250.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 2,
+        "movie_id": "5882dfd7-6189-4b41-8af9-93f358ce88af",
+        "title": "Gunmaaster G9 Turns",
+        "language": "English",
+        "amount_inr_crores": "22.0000",
+        "confidence_status": "ESTIMATE"
+      }
+    ],
+    "main_figure_display": "#1 Avengers: Doomsday advance: \u20b9250.00 Cr",
+    "source_summary": "Current-day INDIA_NET (DAILY) on 2026-12-11 for India (active releases <= 60d). Coverage: 2/5.",
+    "weighted_char_count": 174,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-13T18:59:18.830983+00:00",
+    "created_at": "2026-12-11T18:59:18.831172+00:00"
+  },
+  {
+    "id": "9c35720e-30ea-4b09-aa19-4811dbe535ed",
+    "category": "MILESTONES",
+    "title": "India crosses \u20b950 Cr India Net",
+    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
+    "reporting_date": "2026-12-11",
+    "generated_text": "Milestone: India crosses \u20b950 Cr India Net!\nCurrent India Net: \u20b950.00 Cr (Estimate)\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b950.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 107,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-13T18:59:18.828476+00:00",
+    "created_at": "2026-12-11T18:59:18.828632+00:00"
+  },
+  {
+    "id": "0e3eae9b-da60-4b4a-9b34-2a32aed367e3",
+    "category": "MOVIE_WISE",
+    "title": "India \u2014 11 Dec 2026",
+    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
+    "reporting_date": "2026-12-11",
+    "generated_text": "India (Hindi) \u2014 11 Dec 2026\n\u2022 India Net (Total): \u20b950.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b950.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 94,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-13T18:59:18.827855+00:00",
+    "created_at": "2026-12-11T18:59:18.828025+00:00"
+  },
+  {
+    "id": "1a3d5618-dfc9-4e71-9d78-f5ba7c01628b",
+    "category": "MOVIE_WISE",
+    "title": "Avengers: Doomsday advance \u2014 11 Dec 2026",
+    "movie_id": "f17846ba-786d-448a-b5ff-8027b4af15a1",
+    "reporting_date": "2026-12-11",
+    "generated_text": "Avengers: Doomsday advance (English) \u2014 11 Dec 2026\n\u2022 India Net (Day): \u20b9250.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9250.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 118,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-13T18:59:18.827176+00:00",
+    "created_at": "2026-12-11T18:59:18.827391+00:00"
+  },
+  {
+    "id": "cf16ca61-1a96-4c3a-9085-fef3850aca8a",
+    "category": "MOVIE_WISE",
+    "title": "Gunmaaster G9 Turns \u2014 11 Dec 2026",
+    "movie_id": "5882dfd7-6189-4b41-8af9-93f358ce88af",
+    "reporting_date": "2026-12-11",
+    "generated_text": "Gunmaaster G9 Turns (English) \u2014 11 Dec 2026\n\u2022 India Net (Day): \u20b922.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b922.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 110,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-13T18:59:18.824347+00:00",
+    "created_at": "2026-12-11T18:59:18.825663+00:00"
+  },
+  {
     "id": "9bb4f900-02cc-4f25-b74e-25b21d3a62e4",
     "category": "MOVIE_WISE",
     "title": "Eetha \u2014 10 Dec 2026",
@@ -21,28 +153,5 @@
     "last_error": null,
     "expires_at": "2026-12-12T17:42:09.338844+00:00",
     "created_at": "2026-12-10T17:42:09.339827+00:00"
-  },
-  {
-    "id": "9179ecf0-5e44-46a3-a554-9d7b9f574ff1",
-    "category": "MOVIE_WISE",
-    "title": "Maatrubhumi \u2014 09 Dec 2026",
-    "movie_id": "4aa52f26-332d-4f23-8bde-7027a79e5fbc",
-    "reporting_date": "2026-12-09",
-    "generated_text": "Maatrubhumi (Hindi) \u2014 09 Dec 2026\n\u2022 India Net (Day 5): \u20b92.26 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b92.26 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 99,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-11T15:56:00.780853+00:00",
-    "created_at": "2026-12-09T15:56:00.782117+00:00"
   }
 ]

@@ -224,6 +224,34 @@
     "is_monitored": true
   },
   {
+    "id": "5882dfd7-6189-4b41-8af9-93f358ce88af",
+    "tmdb_id": null,
+    "title": "Gunmaaster G9 Turns",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "f17846ba-786d-448a-b5ff-8027b4af15a1",
+    "tmdb_id": null,
+    "title": "Avengers: Doomsday advance",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -367,6 +395,20 @@
     "id": "596e8a57-a79e-4900-a3a6-295ca578a82c",
     "tmdb_id": null,
     "title": "Vrushakarma",
+    "original_title": null,
+    "primary_language": "Telugu",
+    "languages": [
+      "Telugu"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "75e2aed5-7272-45a5-bb64-68cefe9f18b7",
+    "tmdb_id": null,
+    "title": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in",
     "original_title": null,
     "primary_language": "Telugu",
     "languages": [

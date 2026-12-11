@@ -1,5 +1,65 @@
 [
   {
+    "id": "ea49d237-7c2f-4ae7-b20c-0cdd7cfeaf3b",
+    "movie_id": "5882dfd7-6189-4b41-8af9-93f358ce88af",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-11",
+    "amount_inr_crores": "22.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BaGFVNUVMdnFKRXgtenBTb3JHYU5sLVdsZEJuOV96RGlOZ1RHdkpSQkhhOUdORTE1S3Jz?oc=5",
+    "original_report_ref": "Gunmaaster G9 Turns Box Office Disaster As Emraan Hashmi Film Ends Run Below Rs 22 Crore Nett - Howl.Link",
+    "published_at": "2026-12-11T08:03:16+00:00",
+    "retrieved_at": "2026-12-11T18:59:18.800642+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "973fbb89-4b63-4fb6-8bf8-3a94b4071586",
+    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-11",
+    "amount_inr_crores": "50.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPenFuaWZHMWRDZ3JfVGtJS05OaERwRmk2aGtCVGZBV2o3VjJFblhlY2Y1UzNhYVBpeDBOc3o3S3FoX19TYmZlU044clJVQ1g1cllZMW9CMzV2bk0xSHQzSld2QUFsMHFlcy1LczY4aUVTNjU4Zm1fdEZYWl9mVS14OEZHaTFxcmdid2p4bnZXYkRMQm1kWUZRMGJpVG5abklaMFhidmhwLUdZWTE2XzRtZmJmLXhMQlc3Q0lSQWdTLVc5WnFzMTJfX1BSLUNZbjE0Qlk4T1VQQ2tQQmE2RW0yR2lON2IxZjQyWlJ3dTR4c3ZhOTBKUFowRGRFQ042OWhKUGtoQkpYUGFUN1Y2VWV0ZlFFRXbSAZoCQVVfeXFMUEI2MFVFMGdUUWtFOGp5QUhoRDFRVE1pNVJyRlRkSjBWQTdkNTNMT1ItX0FOYlo3R3hWVG1aT3UzTWltX2h0QUg0aHZqSVhud1VJb2o4NFBtaFZCTzQ0VFpSV1NnalRmZmJYZHJWb01PUEdZRGc4WXFLYmxkWndya0R0aElVM1l6SjZERHFHN2VCc1BpYmhvclV5QmN4RzIxN3JaUkRoR2FGQmVzRGRjUUY2ZE5mOVhOeFBqbmpTeVpWWHVTRUtzM0pmV2F5akpkZ3BFaUR0bXBsUTZ3RWUtdDNVcjhza1BWUjN1Mm56WmZaUVlzdjhXaHpZekhnQmo2eDVQSGZ5SDhkNmVjN05Wekx5OTEtTmxYYldR?oc=5",
+    "original_report_ref": "India Box Office Report \u2013 December 10: Eetha crosses Rs. 50 crores in Week 1; Ramayana demonstrates impressive staying power - Bollywood Hungama",
+    "published_at": "2026-12-11T03:58:20+00:00",
+    "retrieved_at": "2026-12-11T18:59:18.806062+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "3a17b4c9-cc64-43af-8ce8-e4d02d03da4b",
+    "movie_id": "f17846ba-786d-448a-b5ff-8027b4af15a1",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-11",
+    "amount_inr_crores": "250.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNeGc1X252RExfQ3A4U3pjWElydmRYVzdGak9nVF8zNWdDMUhVZXJ1c0FQY1RVMENxb0E5cElqakFhMlR0cWM3aFVKMDMwMWdvLUJxMk54ZEtya1d5aV9XOHNjWmE5S05sYjRBS09vX3RmVExnNDFNV2piQnBtX3BncTFEY1NFbk5BS0JKb2pVbm1wb2xZTUl4QzRVS0owVGxtdFhWVjU1UlJremoxcTRXMGhNQl9ycXhVTFBOZ0RVNWtZT0o5TFZVOWxtMTN2YjBhelNBZTh0c1N1UU1i0gHiAUFVX3lxTE84TDJ6TlMyOVVnZVpXVEV6ZkI1el9NcXdFN0x6Ynl4MXg1NFF2a2M1VzVPRmRoNDRMRXlzZ29CVE5FNU9peUZ3b3J2ZnVHZEhCbDVpSi00N1AzQld4TmpmMW04OUZpOGFCQ0JubW9nQ3FGYlhyVHFfLWlGeEZFU214NDBBU3NHdjRxLWliX3hnMFFTbzFBRklXNlBNNUdveXZwOWx2UWNVNDRqcDYzSGpjNUNWcWpEdXpENlk1Q0dhV0ZKRjF2OXhlVThtcTJseUk2bWd5M1V4Yk83cWQySnFNYkE?oc=5",
+    "original_report_ref": "Avengers: Doomsday advance collection: Film sells 25 lakh tickets, targets Rs 250 crore before release - India.com",
+    "published_at": "2026-12-11T07:40:39+00:00",
+    "retrieved_at": "2026-12-11T18:59:18.803229+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "0b69d834-459d-4076-8a64-5dc013bd16e8",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -17,6 +77,26 @@
     "original_report_ref": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach - Bollywood Hungama",
     "published_at": "2026-12-10T04:28:03+00:00",
     "retrieved_at": "2026-12-10T17:42:09.326453+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "116dc40d-099c-4e9e-96cb-e371aed87b7d",
+    "movie_id": "75e2aed5-7272-45a5-bb64-68cefe9f18b7",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-10",
+    "amount_inr_crores": "1000.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeTU0c2h3azk4dWx0ektwOTVlQjNYdENuQXZWYXZUcUNWbWFhanZraHRYYjRYM05LZHNnTFN5bEhxazNGTUxGLUxkYmZnVDVqU3VHUlFwei1JYWs5TTRsRC1UdUFmTEhZZUFSQktLYUYxM1JYRFhGN0N0eHpaeWpDMUFENHhXU1ZNRlVZUnVXR0hIY3BwUFBCOFBoZXJiNXhsOWYwdWZfd19Oc0lWRkFHTzNCbkVOOGVRRV9UcW1fb0MzalRma2FOY0RRU3BTaDlFMTdV?oc=5",
+    "original_report_ref": "Suriya, Ravi Teja, Chiranjeevi and Emraan Hashmi Deliver Rs 1,000 Crore in Box Office Comebacks \u2013 2026 Year Ender - Sacnilk",
+    "published_at": "2026-12-10T10:07:02+00:00",
+    "retrieved_at": "2026-12-11T18:59:18.809174+00:00",
     "revision_number": 1
   },
   {
