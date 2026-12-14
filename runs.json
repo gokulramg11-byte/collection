@@ -1,5 +1,17 @@
 [
   {
+    "id": "27c80b7b-32b0-4dbc-8f6d-a91414c464c5",
+    "trigger_type": "SCHEDULED",
+    "status": "PARTIAL_SUCCESS",
+    "started_at": "2026-12-14T18:29:34.162745+00:00",
+    "completed_at": "2026-12-14T18:29:34.219925+00:00",
+    "movies_discovered": 10,
+    "reports_collected": 4,
+    "conflicts_detected": 0,
+    "drafts_generated": 5,
+    "error_summary": null
+  },
+  {
     "id": "5d9f63ce-71da-4322-9544-e6c29a430012",
     "trigger_type": "SCHEDULED",
     "status": "PARTIAL_SUCCESS",

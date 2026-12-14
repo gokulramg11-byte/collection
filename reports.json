@@ -1,5 +1,85 @@
 [
   {
+    "id": "0f119dea-b4b1-467a-81d9-73de062a9380",
+    "movie_id": "080a1cf2-515f-470b-829b-081a150a8ab2",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 11,
+    "reporting_date": "2026-12-14",
+    "amount_inr_crores": "0.6000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lczFpWHNtVHJsTFEwTHpsSzIzRVNMOWs3TWRNWmRmLTNOeFBBU1VRY3Q5b0lCSkNKTWQw?oc=5",
+    "original_report_ref": "Maatrubhumi: May War Rest in Peace Day 11 Final India Collection \u2014 \u20b90.60 Cr Nett - Howl.Link",
+    "published_at": "2026-12-14T17:43:42+00:00",
+    "retrieved_at": "2026-12-14T18:29:34.185521+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "5bf708a6-6790-4434-91d2-c5fdc59cb48c",
+    "movie_id": "364a8b66-26aa-40ac-b26b-9ae4ec1f6779",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-14",
+    "amount_inr_crores": "120.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQX19USXZEb3dDWmEwczl6ZlBJOVgzeER5U3JkeGN4cEpXQUNEZkRfdnhBUnFKbHQtalotekl1emRQc1RwLWZzSnBLaXd4M1dUX2xxOWEwN2hBdUZOME43QmkyOEFGcFhZb05TbHBrbGlvVktOU1NFWnBEakZyQ0QtSElES0c2cFd2aEJLcHM3SXpTUEQwOTlZRDRfcjVNMTFUak9FSWZDTzIzcXVoSzl0dkQ2LV9CamRMWjFocFFwbW93ckhLdF8zczJwWjJfeU5ZVGhYTy1ZcjRGelpEM283TFVDek5MdVV2YzB1d0MtaVdETEhLR2NB?oc=5",
+    "original_report_ref": "EXCLUSIVE: Avengers: Doomsday Box Office Sees PHENOMENAL Rs 120 Crore National Chain Advances; Endgame's Seven-Year-Old Record Under Threat - Sacnilk",
+    "published_at": "2026-12-14T05:31:12+00:00",
+    "retrieved_at": "2026-12-14T18:29:34.183300+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "68eeb2fa-c1e4-420f-a273-ac718087b864",
+    "movie_id": "b327e577-d8fc-4054-ab44-0d914db1604d",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-14",
+    "amount_inr_crores": "31.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmdHcGFLRzNDN0FDRXZ1RS1tTEVVUXpMSHpYdEhCb01vcmhnaGdnZmtpNTdvX1FNcDJKRnpNSEZ4SnM5bS1paDgyODA4bVhJYmc5UjEtd3QxLUY2d0tHY0cycUZxaXdwTHE1dFpXSjc2OGZLN1FOQTc2bi1FRzhQYWd1dHhGRDAtZmlBOVJ2U1F4OEVKakpqSGdYVUlzaXdmS0tVOTB5V2tHMWgxVVFxN3VIaThyYzlp?oc=5",
+    "original_report_ref": "Salman Khan\u2019s Maatrubhumi Struggles At The Box Office, Film Collects Just Rs. 31 Crore In 10 Days - Glamsham.com",
+    "published_at": "2026-12-14T14:43:40+00:00",
+    "retrieved_at": "2026-12-14T18:29:34.190540+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "f01b3657-8c40-48b1-8fa8-37cf53e8fb83",
+    "movie_id": "b5944ce4-9b97-40b8-8782-91b9619cfb80",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 39,
+    "reporting_date": "2026-12-14",
+    "amount_inr_crores": "4.8000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVGNPSTZhZnZ4Y0NOZjRlZ2FqbUtvdU1GajNNcWF0cGZBUWdFSnQ4cDdoSDhzRDgyOTkzaHJQdmo5TFBoX1RzTS0xa05CMVAyblRtQXVDUktnLXpuTi1pQWtXeDFwTDNLUDI5QTZIT3pETjhud0YyTHZzVXNESHlVR1lMc3J4UDF2RVVzTDItbEZYWmVpQjBXenVIN0dWZkQzbHQxMWtvRjM5bV8tNHd1NlgyYlVXS1pqYWpRYy1IREEtOV9leS1ZblE0VVJMSXMzMk5Pd3FEQlprS25CbFFBaXR3N1dsY2JGNjFhaWVHTXVvZjVVQ2JCVnlxc2xTRlJlYXYyVGJSSXZLb1J3UUl5R1p6U2drT1RQSW5Kd05HWkRLNTVxczhnX0t6d9IBqwJBVV95cUxOVGNPSTZhZnZ4Y0NOZjRlZ2FqbUtvdU1GajNNcWF0cGZBUWdFSnQ4cDdoSDhzRDgyOTkzaHJQdmo5TFBoX1RzTS0xa05CMVAyblRtQXVDUktnLXpuTi1pQWtXeDFwTDNLUDI5QTZIT3pETjhud0YyTHZzVXNESHlVR1lMc3J4UDF2RVVzTDItbEZYWmVpQjBXenVIN0dWZkQzbHQxMWtvRjM5bV8tNHd1NlgyYlVXS1pqYWpRYy1IREEtOV9leS1ZblE0VVJMSXMzMk5Pd3FEQlprS25CbFFBaXR3N1dsY2JGNjFhaWVHTXVvZjVVQ2JCVnlxc2xTRlJlYXYyVGJSSXZLb1J3UUl5R1p6U2drT1RQSW5Kd05HWkRLNTVxczhnX0t6dw?oc=5",
+    "original_report_ref": "India Box Office Report \u2013 December 13: Eetha creates HISTORY as second weekend BEATS first; Ramayana ROARS with Rs. 4.80 crores on Day 39 - Bollywood Hungama",
+    "published_at": "2026-12-14T04:42:45+00:00",
+    "retrieved_at": "2026-12-14T18:29:34.188413+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "09fa35a8-d9f6-4a14-84ac-37ad661cce41",
     "movie_id": "60154a0b-cdeb-4838-a326-a337df71358f",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
