@@ -1,5 +1,45 @@
 [
   {
+    "id": "08b789ef-80b7-4770-ab98-c0d8d61ee81c",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-15",
+    "amount_inr_crores": "100.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4bTc5T0YwbUhKQ2VyMEc4Z2kxcE1FVVRrRUhlNGItdVZlTmlNOHVLa1hYMzFnWUR1b1JV?oc=5",
+    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor's Dinesh Vijan Film Crosses Rs 100 Crore Nett, Emerges A Super Hit - Howl.Link",
+    "published_at": "2026-12-15T05:49:26+00:00",
+    "retrieved_at": "2026-12-15T22:37:09.294738+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "d0533e6c-5a3e-4aa5-b804-3aa11d140f4d",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-15",
+    "amount_inr_crores": "324.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaC1YcE9qOUFzMUV4dHV6ZTNSM3NpVDhFcFcwcV93dzlKZTFIWnZHQkVLM3BtRTBfalFvdmZ2ZFNCdmRkTUYwTVBlVVVXamYyXzg0RDE1NVplS2dYa3AwS1VsbHoxNXlZeWhkS0pVRzZFaUtQQXNEQ0lyd1JveEtCMWtZZUtqRVdCUmNrVEprSU83UGdJVnlqMTJtcUZ1NGZzWDVXZXBSaldLQzdjbXFTaFNiMFVsZw?oc=5",
+    "original_report_ref": "Ramayana Box Office: Dubbed Versions Gross Rs 324 Crore, Surpassing Yash's Toxic in India - Sacnilk",
+    "published_at": "2026-12-15T03:58:51+00:00",
+    "retrieved_at": "2026-12-15T22:37:09.297293+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "0f119dea-b4b1-467a-81d9-73de062a9380",
     "movie_id": "080a1cf2-515f-470b-829b-081a150a8ab2",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
