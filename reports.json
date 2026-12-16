@@ -1,5 +1,25 @@
 [
   {
+    "id": "718bda2a-b425-4ab3-b803-02f7780df408",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 12,
+    "reporting_date": "2026-12-16",
+    "amount_inr_crores": "100.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQOHVIUDd1ZUEtWUdUZzdtTEIxUmVrMVFTTTJVQWFndk4yNGxaTEZNRzBwU0M1cUxtSFE4?oc=5",
+    "original_report_ref": "Eetha Box Office Collection Day 12: Shraddha Kapoor's Dinesh Vijan Film Crosses Rs 100 Crore Nett, Eyes Massive Lifetime Run - Howl.Link",
+    "published_at": "2026-12-16T06:54:33+00:00",
+    "retrieved_at": "2026-12-16T13:56:50.223123+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "08b789ef-80b7-4770-ab98-c0d8d61ee81c",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
