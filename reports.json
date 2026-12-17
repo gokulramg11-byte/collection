@@ -1,5 +1,25 @@
 [
   {
+    "id": "f108be02-96ef-40b1-bb9a-2f7b8259177f",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-17",
+    "amount_inr_crores": "281.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTGVkZ2JUZDN1RHFrY2VBMHNrT2ZtcjlFREd2MnFhTEJMWXNTNGdmeVVpc3lQS0ZScE5SZG1sZ3p2a0xsMHB3OGhHU1Byd0JxZmZKUUEzMFRQaU9tNVVXRmpYWGxoajFSdlZST1IxcjE4anN1V1RPNXdIaldtSnJLMzNjclkzYnJ3aXlvTFdTTW9RVTFiOFJCQjJSTmlEZw?oc=5",
+    "original_report_ref": "Avengers: Doomsday Box Office: \u20b9281 Crore Opening Weekend A\u2026 - theopenpress.in",
+    "published_at": "2026-12-17T08:37:00+00:00",
+    "retrieved_at": "2026-12-17T09:14:33.598548+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "718bda2a-b425-4ab3-b803-02f7780df408",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
