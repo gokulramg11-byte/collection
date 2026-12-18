@@ -1,5 +1,33 @@
 [
   {
+    "id": "f9fa0739-41d3-4d52-a09f-8b094438c6bf",
+    "tmdb_id": null,
+    "title": "Chor Nikal Ke Bhaga 2",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": "2026-12-17",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "beb55751-0a5f-41da-a4c9-75608edbbb1e",
+    "tmdb_id": null,
+    "title": "Governor: The Silent Saviour",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": "2026-12-06",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "080a1cf2-515f-470b-829b-081a150a8ab2",
     "tmdb_id": null,
     "title": "Maatrubhumi: May War Rest in Peace",
@@ -297,6 +325,20 @@
     "id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
     "tmdb_id": null,
     "title": "Avengers: Doomsday",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "b7e0017d-6e56-48d5-aed1-a9078a1e6008",
+    "tmdb_id": null,
+    "title": "Avengers: Doomsday crosses Rs 100 crore on",
     "original_title": null,
     "primary_language": "English",
     "languages": [

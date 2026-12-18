@@ -1,5 +1,25 @@
 [
   {
+    "id": "4a82716c-f2c6-4a3e-b153-e0c5f8c861f0",
+    "movie_id": "b7e0017d-6e56-48d5-aed1-a9078a1e6008",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 1,
+    "reporting_date": "2026-12-18",
+    "amount_inr_crores": "100.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWmVneW1Ud182NGczMUhHMEhmWVlPNFR6V3RKdjdBNDVCdzZjUlQ0Q2d6MjN3MEZhMW12V0tWY2FDSEd4bUpNd2NjY193UHZxLWdPZk8zQnFjWndIOV9iQk81NXpHaTBqaEJEZ2xubGZXc3k5ZXFuLXQtNXlsbloybkdsbTVBVXplT1BZN1VZTDJNS05QS2dBQTVySVlFWjFJVl9oLXJqSHF5WXBMMnNjWEl3bmNpMlhUMFl2TE45VlJiTDc2RWpLVENEMnFMN3JnNXZJaG9uZmNiSlZyQlplOExsZjRmMnlVNU1Z0gHwAUFVX3lxTE9KVnd4N2p2WUxVWHJFdlhITnZvOW91MkFpSW9fYUxHZUkyenRGbXlDWnVCbmxuLTdKaTR1b1gwTUdZazMwRi1PcTU5UjVKLTFZdzREUW9pV0tQS01ncEktZC1kNVFVSDZmd0FodzNldGgxNEc1NExmWE1hbkQ1VFlEaW5QbW5ONjJDVFljT0JERndSUzctb3lwR1BRQ1NFbEF1VkdtZUZjUVcyajNQdEZFNTU1dUU0NUkzRUtTYjBJeHBSSnRhRlVZbjNDYUdCSFg3WkVDTURDYTBYUjNVSHJTTzA4M2Itd0VTYUFPNzJ2dg?oc=5",
+    "original_report_ref": "Avengers: Doomsday crosses Rs 100 crore on day 1, sets new Hollywood box office record in India - WION",
+    "published_at": "2026-12-18T03:53:00+00:00",
+    "retrieved_at": "2026-12-18T09:07:56.943669+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "f108be02-96ef-40b1-bb9a-2f7b8259177f",
     "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -17,6 +37,26 @@
     "original_report_ref": "Avengers: Doomsday Box Office: \u20b9281 Crore Opening Weekend A\u2026 - theopenpress.in",
     "published_at": "2026-12-17T08:37:00+00:00",
     "retrieved_at": "2026-12-17T09:14:33.598548+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "c87fc638-8958-432e-9707-d9a5d5ad39ab",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 1,
+    "reporting_date": "2026-12-17",
+    "amount_inr_crores": "100.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcUNlNktPb3pkYVFSQXItckNkbHpJSHR6ZzVXU2cxZ2I1WDdPZ1VBMTVJdWpOZko3NDR2a2JfNFZTWU9KR05nTjFOblZoekJYdlhMenNPRGFNaWpiOU8tdGZDM3dNU3diZjlNRDFMUDgyc29WOXZobDZieDBRRUJxOU83S2p1SHFFa2pBRGJ5NmFNUzBVLVJtNmxWNXZXQ0gtUEJSZV9sTzNBbVQ4Q0ltLTNHWkRfWEdmeUdB0gHAAUFVX3lxTE1qSU5nQjZTNW9aX2IzZno3Z01qQ29JSFRLWU5SRXd3OC0wdWVLeFJvZTdhZW8zaDlVRDQ0WU5fOTFfbUFtLWRKbzk4SFNTY09EaTFWVEMyWXJYYTNySFdRd1Bzb0tjS2gzbzA1aUFsWURRMGRUVkZ3VGtyYUVrOTg5WFNtMFR5Yzhsai12NVhObUUtanVSRDJHUlM2aGpzSzNFd3drdkUyVUNUaU1ta0VqNEJNZEdITjh6Vmlac2JzUg?oc=5",
+    "original_report_ref": "Avengers Doomsday box office collection Day 1 early estimates: Marvel film crosses Rs 100 crore in India - News9live",
+    "published_at": "2026-12-17T13:38:25+00:00",
+    "retrieved_at": "2026-12-18T09:07:56.945656+00:00",
     "revision_number": 1
   },
   {
