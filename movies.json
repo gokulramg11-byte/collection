@@ -350,6 +350,48 @@
     "is_monitored": true
   },
   {
+    "id": "bcf3fc75-089e-4629-9ee6-307db0837806",
+    "tmdb_id": null,
+    "title": "Dune 3",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "tmdb_id": null,
+    "title": "'Dune: Part Three'",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "32966f3b-f30a-4252-8816-ad9169cb77eb",
+    "tmdb_id": null,
+    "title": "Live-Action \u2018Street Fighter\u2019 Earns Rs 7.50 Cr Net in Opening Week at Indian",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",

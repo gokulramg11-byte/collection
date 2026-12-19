@@ -1,5 +1,105 @@
 [
   {
+    "id": "167e4bbf-0578-4b1d-a322-f58ed9dcfd89",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-19",
+    "amount_inr_crores": "5.8500",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQNGFQZGdJUnJHR0JMa2lsN1RCVG1UNUx3b3Z0QjRweE9INEFZckhHaHIwTndBdWNpeGJ2SEFaR2xYbGtvSFJUNTNYS0VweElYVXY2VVY1TjlUUXZkOHdZN3BzRmZnUWswMm5IWlpFcW42Q056Z1BRMTBmSk4xSFNmSFhwb2dES1lqS1ZqOGJiNUhhT25WM3QzaXhJTmdCd21CRUhyWF9NOXJHUmhVcms0QnVqV2F6ZUc4T25QNU1uYVFSRWtFVjBPV0lEY2dJdmtTSWtWZElyM2wweG9nMS1fOU9rVG1MZENxSVViLUdlMmRTeGFsYjJnWGotd0FEWnB0cTZ3S0t4MlAzNmZWaHNXMjQzelBoeU1BMjFRT0NBNWRxUzJLakdiM19iVGdGa0xrTkhGVm8xU1g2c3I4a2NMTVNSUk5pUlAyczNkcVpuQXAzSzQyMEw3YlYxNzRkQdIB4wJBVV95cUxPTUtxWk0wR3FvYkpqem9xeWxBM09FbExvYXlfMkhwd2VxbGRjUXpDRjQyM18xeXhYbDNUakxISmVXQVZhME85cnlmWXlMOGd5WnJuZS1mZHd6bl92UG5wei1laVR6LW82TGhsdUllWHk4S0RPbnlTUk5JRDVhOGl2N0xTZVU4aGc5aEhOZVNBOUQ2VXN1SDV6bVJTTElFcTZGeTRaRjNUZUJFaVg3ZExmVU4xWHhJUUM4cHRPbU1tR0h1SU54U05nM2ctTVhrUXZ3OTRKb01zWWJPNmU2NXhaclNXYUFsZDZQajBlX3JRaGxhRHlFVzRwMjlId2xhRDdHZjZrSXhqYmg3QUI0SmhoZWVtSy10aU1VeUQ1RHpDVjl6WmJIUWVGQUI0UVFfblBOanNuTnF5Slh2WFBma1VZUnlHTWpCR0kzVElVb3FxT0E2ZGI5RUJSTFBPTi0zakRHSmp3?oc=5",
+    "original_report_ref": "'Dune: Part Three' box office collection Day 1: Timothee Chalamet starrer earns Rs 5.85 crore, faces stif - The Times of India",
+    "published_at": "2026-12-19T02:41:00+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.917282+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "f74715e1-89ec-4615-8eb4-fbfa577a0eda",
+    "movie_id": "bcf3fc75-089e-4629-9ee6-307db0837806",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-19",
+    "amount_inr_crores": "12.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQUxpWnFvYXRheG1FRVlUcDZrQ3ZudVEzbnc4ZnhBU3JCUXlWb19ubFR2VnZqeHFKSWQxR2dDZHFoV2pyUjdWM0JtTjVEanhNWFh1RkxkWEhDbVRGdnNPbFVfZ1Y3ZEZXWHFQMGxPeEN1MFhmX09rX2dkcEVEYnM3QmpMU29idGFXczVQUVFmUnNEZHdMd0lFU3dQSGJ1RVN5YWlYdHVwQW9obXd1UDlkOG9iU25pMkpFYUc0TmJzRjlOMjBZVkJSS3Q2V1k1T0M5T2NybFp1NlZLbEhxbGdaWGFNeWlwSmpXRlBhT1pB0gH2AUFVX3lxTE5oaUxrTWI1SW5MQlpzdmhtV1pGbHpWbUlHWkxDVWhmOW9xV1ZTMHExMDZQYVZmY0p3QjRXTy1KVWJRNkkxMVJPRjN6Rkx3clFoQmk1Y1dxUE10dlhPWDNYUVhDMlE0anJhVm42YUhtZ3RFcDF5VlZBM2Jyb0QyYUEtVmNMME1pLWluQ3ZfaVk4dF8wdGg3UzNJVExDU0JaVV9YYlNLMlFfYmRVUV9yU2FlM2lRVGsxQnk4aWpOZTRnVUxQTG04RFJwdlh3MG1qc2FDZE1WQzFnenk3UXROTEgzNVBocjJobE1ZdkJoZExFM1d6cVJUQQ?oc=5",
+    "original_report_ref": "Dune 3 Box Office Collection Day 1: Avengers Doomsday Leaves Timothee Chalamet's Film In The Dust, Earns Rs 12 Crore - NDTV",
+    "published_at": "2026-12-19T03:34:21+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.914141+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "1a2af2ae-eb70-4a65-967a-dfb6c64fe3be",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 2,
+    "reporting_date": "2026-12-19",
+    "amount_inr_crores": "232.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOaDBIazZHRzFaV1RqMXJZTzlJTG13bDBaWWU2WlV3TjN3bjhLRlRQZ1NySXFKdjhmYTAxRUI2ZHFsRzhVV2VzNTVkTVBFX25uRzBHT3dPTGFlcmVuNkVZREZ2Vm1QUHJFRng5VGZ3Qmp1Q2JtLUJfQk1FWHNCcDJ2M05ucndUZkNnejQ1S2NjTWJtOEpmSThQVlh0T2FXU3NUYnhzWHJLcGRnWF9tUk5raTEyU2FyaVM0U1dKWWtKNkxiYlNKSjBBNHdBTUpfYUt1NURxUWwwZ2tTT3JLYVZ0NHk0MVlZTFJTZ25WVzQ4X2daTmM3YVRBd1lHdEVadTVPMFgzZXIzaFp0TTNqYllPbnVYcklZM2s2cXIxOVRNVnZwUHViVGRSdWg4dzBIY01YUXJfdNIBugJBVV95cUxQX0JyRHRjWmVidDJaMC1HeC1ITmFWV2sxTWxsQWJWWHh3ZzlOYjYtWGF6SVk0cVo4TGNpZVBycWp6ZnhYZDZjVUZDaWJKWGpMdVJSXzlRQnk4aG5Wd0wxemVxS3BOblRVanJfUjc1MExxOG0zbGYzRGRITG85Y1ZBczNPZzdOc013blRiR0RhbHpRSDE1bEdJY0MyNURJSjA0N3BrdlhoczAxNk4zQk9QbzRkYndHRy1DX2hQcm04dkZfVFZqb1E2VkhkdlhNSmJ3SkFDSXItWnB4Q1E4RWZCdGtPeTJkX1gyX3BTRUstUUVpcnVWTDJ1VE1lbUJEUDFfeFY0b3FVY0lhZWZGNjNIbmpobU5la2wxVTZ6YVp5OEI0eHA2aDZXcHJsY0JJaENGdnZNTzZsd2VuQQ?oc=5",
+    "original_report_ref": "'Avengers: Doomsday' box office collection Day 2: Robert Downey Jr starrer crosses Rs 232 crore mark in I - The Times of India",
+    "published_at": "2026-12-19T01:05:00+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.911598+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "db7019d2-a6b4-4029-b401-cb60aaf0a2d2",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": 2,
+    "reporting_date": "2026-12-19",
+    "amount_inr_crores": "200.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLTRUVUdfU2FOWXc0Rkw5RTJJamJ2eVhQbzdIOThwMjVIdXhwTjVScUlJMmtDTGd0Mm02cUE5NGR1bVloRlVyZW9zaER2ZmhpOFFOeEhxZlpYV2Z5alZVVTBZN0VVd1BrejU2Z0l1c0hubjd2ckZucEtNSmxZay1rLTVtWnVfb3VadW5FZEN6cHZNOXhvc0RDSFhQcGJ1eG8zaDRnNzJ0bmtvYXFZdmpKUHFROEpzRkxDRVVhendZTW5TYVA0MFpfVWF1VWFhMS1PbkhMTkZ1aFp1YlgtQ1R5V2FpTGvSAeoBQVVfeXFMT0EwS2R5LVdLakxyOGYtT3FmS0o4cXc4RmRJLTliSnpsSkd2UmRpYzRpeXVFclMyVnhZaHBSZjRiU0xEVm9Ia3Z1RFBvVWJCbXFrNC1uczRuVlRCd25LWWZMdmZvQldTT0VVT25tSkQ0b3pLbnI3MVEwRmV6SG1hZFhFbnlBNmNvYk1RMkNKLW9uTzAzSnNEdm1pcDJWdENNWnpCUERma2xtQjFGWUlSRHhJWDhqZEU5RzVYZHp2LWJoakFxR0hLMVlfZ0l5RUNybms4S2R5cnhaZTV0T1k3d2RMc2oyOE4tSlZB?oc=5",
+    "original_report_ref": "Avengers Doomsday India box office Day 2: 4 records fall, gross tops Rs 200 crore - India Today",
+    "published_at": "2026-12-19T06:20:09+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.915606+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "f656eb03-525c-4e28-9c25-ced62413577e",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "CUMULATIVE",
+    "day_number": 2,
+    "reporting_date": "2026-12-19",
+    "amount_inr_crores": "232.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3elVteldBSnBuSE9Qdy1tQ1dzV09scS1KRzhUbUFBbGZsWE5scUVsdUZrYnlFdHpFb3lR?oc=5",
+    "original_report_ref": "Avengers Doomsday Box Office Collection Day 2: Robert Downey Jr Starrer Crosses Rs 232 Crore Gross In India, Eyes Massive Opening Weekend - Howl.link",
+    "published_at": "2026-12-19T08:22:12+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.919646+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "4a82716c-f2c6-4a3e-b153-e0c5f8c861f0",
     "movie_id": "b7e0017d-6e56-48d5-aed1-a9078a1e6008",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -17,6 +117,26 @@
     "original_report_ref": "Avengers: Doomsday crosses Rs 100 crore on day 1, sets new Hollywood box office record in India - WION",
     "published_at": "2026-12-18T03:53:00+00:00",
     "retrieved_at": "2026-12-18T09:07:56.943669+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "e83e156b-5829-4170-a6be-252a22d7f4e3",
+    "movie_id": "32966f3b-f30a-4252-8816-ad9169cb77eb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-17",
+    "amount_inr_crores": "7.5000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZmlNSFMyTkFrc0ltb0lNTTlHXzZOQnJIR1NRb29VaURxVmNfQXB6SElJMTdGYUdZWHNNWFVzSEQzYnJJdnV3eHFRa05PcURNVlRUazFBN1FKWlhNcGpPdnVUYXFwbVl5aFJ6UFhYUHlLNHAxZHRmSU4zV2c0dXVMMHFB?oc=5",
+    "original_report_ref": "Live-Action \u2018Street Fighter\u2019 Earns Rs 7.50 Cr Net in Opening Week at Indian Box Office - Pragativadi",
+    "published_at": "2026-12-17T20:59:13+00:00",
+    "retrieved_at": "2026-12-19T08:53:23.921310+00:00",
     "revision_number": 1
   },
   {

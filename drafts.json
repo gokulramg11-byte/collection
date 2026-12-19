@@ -1,5 +1,160 @@
 [
   {
+    "id": "84683e9f-4f04-455c-b604-b928af3ebc0e",
+    "category": "TOP_5_INDIA",
+    "title": "Top 5 India (Daily India Net) \u2014 19 Dec 2026 [Partial 2/5]",
+    "movie_id": null,
+    "reporting_date": "2026-12-19",
+    "generated_text": "Top 5 India (Daily India Net) \u2014 19 Dec 2026 [Partial 2/5]\n\n1. Dune 3: \u20b912.00 Cr (Est.)\n2. 'Dune: Part Three': \u20b95.85 Cr (Est.)\n\n#BoxOffice #IndianCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#IndianCinema"
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "movie_id": "bcf3fc75-089e-4629-9ee6-307db0837806",
+        "title": "Dune 3",
+        "language": "English",
+        "amount_inr_crores": "12.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 2,
+        "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+        "title": "'Dune: Part Three'",
+        "language": "English",
+        "amount_inr_crores": "5.8500",
+        "confidence_status": "ESTIMATE"
+      }
+    ],
+    "main_figure_display": "#1 Dune 3: \u20b912.00 Cr",
+    "source_summary": "Current-day INDIA_NET (DAILY) on 2026-12-19 for India (active releases <= 60d). Coverage: 2/5.",
+    "weighted_char_count": 151,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.942103+00:00",
+    "created_at": "2026-12-19T08:53:23.942261+00:00"
+  },
+  {
+    "id": "015f03db-6a59-4cfc-a8e0-00801728bf8b",
+    "category": "OPENING_DAY",
+    "title": "'Dune: Part Three' \u2014 19 Dec 2026",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "reporting_date": "2026-12-19",
+    "generated_text": "'Dune: Part Three' (English) \u2014 19 Dec 2026\n\u2022 India Net (Day 1): \u20b95.85 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b95.85 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 110,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.940148+00:00",
+    "created_at": "2026-12-19T08:53:23.940258+00:00"
+  },
+  {
+    "id": "37783275-ebd5-43d4-916b-4b4199d55535",
+    "category": "OPENING_DAY",
+    "title": "Dune 3 \u2014 19 Dec 2026",
+    "movie_id": "bcf3fc75-089e-4629-9ee6-307db0837806",
+    "reporting_date": "2026-12-19",
+    "generated_text": "Dune 3 (English) \u2014 19 Dec 2026\n\u2022 India Net (Day 1): \u20b912.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b912.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 99,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.939714+00:00",
+    "created_at": "2026-12-19T08:53:23.939835+00:00"
+  },
+  {
+    "id": "027425f8-c392-4a66-aa3d-c8385dd9cc3a",
+    "category": "MILESTONES",
+    "title": "Avengers: Doomsday crosses \u20b9100 Cr India Net",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "reporting_date": "2026-12-19",
+    "generated_text": "Milestone: Avengers: Doomsday crosses \u20b9100 Cr India Net!\nCurrent India Net: \u20b9232.00 Cr (Estimate)\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9232.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 124,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.939276+00:00",
+    "created_at": "2026-12-19T08:53:23.939406+00:00"
+  },
+  {
+    "id": "75d31636-a8b9-4a03-800c-943946a013d9",
+    "category": "MILESTONES",
+    "title": "Avengers: Doomsday crosses \u20b9100 Cr India Gross",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "reporting_date": "2026-12-19",
+    "generated_text": "Milestone: Avengers: Doomsday crosses \u20b9100 Cr India Gross!\nCurrent India Gross: \u20b9232.00 Cr (Estimate)\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9232.00 Cr \u2022 India Gross",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 128,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.938604+00:00",
+    "created_at": "2026-12-19T08:53:23.938742+00:00"
+  },
+  {
+    "id": "42319313-49a0-4ee8-8698-57aa84b472bd",
+    "category": "MOVIE_WISE",
+    "title": "Avengers: Doomsday \u2014 19 Dec 2026",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "reporting_date": "2026-12-19",
+    "generated_text": "Avengers: Doomsday (English) \u2014 19 Dec 2026\n\u2022 India Gross (Total): \u20b9232.00 Cr [Estimate]\n\u2022 India Net (Total): \u20b9232.00 Cr [Estimate]\n\u2022 India Gross (Day 2): \u20b9200.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9232.00 Cr \u2022 India Gross",
+    "source_summary": "3 source report(s) \u2022 Verified",
+    "weighted_char_count": 202,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-21T08:53:23.936345+00:00",
+    "created_at": "2026-12-19T08:53:23.937298+00:00"
+  },
+  {
     "id": "ac4e9ca3-c202-4e79-b923-738ba1f1a290",
     "category": "MILESTONES",
     "title": "Avengers: Doomsday crosses Rs 100 crore on crosses \u20b9100 Cr India Net",
@@ -67,51 +222,5 @@
     "last_error": null,
     "expires_at": "2026-12-19T09:14:33.608331+00:00",
     "created_at": "2026-12-17T09:14:33.609284+00:00"
-  },
-  {
-    "id": "0b7b69dd-9a95-4673-9f7f-90d1c7b4280b",
-    "category": "MILESTONES",
-    "title": "Eetha crosses \u20b9100 Cr India Net",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "reporting_date": "2026-12-16",
-    "generated_text": "Milestone: Eetha crosses \u20b9100 Cr India Net!\nCurrent India Net: \u20b9100.00 Cr (Estimate)\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9100.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s)",
-    "weighted_char_count": 109,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-18T13:56:50.233400+00:00",
-    "created_at": "2026-12-16T13:56:50.233518+00:00"
-  },
-  {
-    "id": "9eaf7715-9ad3-42c8-bdc1-4ca8dc78aa65",
-    "category": "MOVIE_WISE",
-    "title": "Eetha \u2014 16 Dec 2026",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "reporting_date": "2026-12-16",
-    "generated_text": "Eetha (Hindi) \u2014 16 Dec 2026\n\u2022 India Net (Total): \u20b9100.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9100.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 95,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-18T13:56:50.231767+00:00",
-    "created_at": "2026-12-16T13:56:50.232481+00:00"
   }
 ]
