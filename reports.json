@@ -1,5 +1,65 @@
 [
   {
+    "id": "9e15e272-44c9-42f2-b6f9-2c56e392ec7b",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-20",
+    "amount_inr_crores": "124.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mbTdMbG1YMGttWmJpc0RSMFhtdWVJSUVBd3J3NGFrOGNfaTByRnpXOGprTDR0amR2cW5V?oc=5",
+    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor Starrer Dinesh Vijan Film Set To Cross Rs 124 Crore Nett Today After 3rd Weekend, Huge Lifetime Total On Cards - Howl.link",
+    "published_at": "2026-12-20T06:45:41+00:00",
+    "retrieved_at": "2026-12-20T08:59:04.917489+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "ebefdfc3-f8e4-4c97-9dfb-c7bdab8bfd30",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 2,
+    "reporting_date": "2026-12-20",
+    "amount_inr_crores": "20.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOaERDTEh3YmtrdmZrNnc1SXZQRmVTSThEOTU3RW5KOEVIdDVzYWZOWFkyT2Z3S3dIN0tYTXg5MUE4WWFwRllzZm95Q0FZZTlocGNnb21YdnYtbEJtSTROd1psVjRQLXAyODJFSktSQmRkSWg4VC1nOVRuSU1ZNFRNUnlGbW5lUXppTmJRM3g2MXZQM0ZxZUs4Y0dtbVlwbzI1ZlVWN3pyOF9hNnoyYURRcXpJZ2ZZWDdFWk43cWFJN2NfenpnRHNFWGR2dngzaWE2YV9rZVVKaGg0LUtrandpTFUzU0YwMjFVVkpla3RRemRmczFSRktBS1hYV3FBczcwejdqNEp2dVkzc29pTzU4ZU5kSDlnUHNyYjRFZ1RITlVCRlVXV1VkSVFid2lwUEpQUmNyYTdqRERiaEpkZlptNk91b2Z4MWZ2dzRhSzd2VzJvamkxbUUyLU9RMTd3T3QzT2tjR05odHl4X0lqa01ZWGtpaWJCLUp4Z1QtY9IBggNBVV95cUxOZ0JxQ2I2WTdnS1NKTHpLYlNybjM4MnBSY19la1VuVWZQOUh2QWxVTnNTazBKSm91UlMwd29MRk9La0lORFk3aUR1TllEOGtoWkg1a0xCbXRkQnRNTlV5OFVPSFc2N2hZUTJUOWFhcjRsV1JPOC1PTVdBeXdBYldNZEdVdEk1Um9CZXR2STVESE1WTzFDel9sY0NjM3h6RFRKbGg2RUl6WGJEcGRrTDBrMl82aXlYT1RicFBwNUtXVFV5UTByOGoyOE11MDFuczRGQlRncm0tdTZQQmlYZTJNM3lBUWdsRmpTMnh4N3NjQUIzMHVsS0lzZjUtMklialRIRm94a3VROUFpRzlFSl9hRUlvVy1qMHlRQV9Qc3VyOVlDQklfaXhVMGxsRDhqZVQtbmpWVzFWU1d5ODE4eWpLMmJ0b2NYeG9mYVItclF4VTN0S3g1bVRtc1RKT1Btd3RPQXZGT3VNVjNma2pFbW5vdzIwNE9SZVNKaWhZblFuRTcxZw?oc=5",
+    "original_report_ref": "'Dune: Part Three\u2019 box office collection day 2: Timoth\u00e9e Chalamet and Zendaya's star crosses Rs 20 crore - The Times of India",
+    "published_at": "2026-12-20T02:28:00+00:00",
+    "retrieved_at": "2026-12-20T08:59:04.913687+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "5c9567c4-af98-45df-835a-78d86ba95123",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 3,
+    "reporting_date": "2026-12-20",
+    "amount_inr_crores": "25.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5nalMzM21ZNEx3V3ByZ2dKTU01WEdkaVZZWS0wN3BmWS04Zlh4RUxoNVUtWE1ZZ1JPU2Rv?oc=5",
+    "original_report_ref": "Dune Part Three Box Office Collection Day 3: Timoth\u00e9e Chalamet Starrer Jumps 17% On Saturday Despite Avengers Doomsday Storm, Eyes Rs 25 Crore Extended Weekend In India - Howl.link",
+    "published_at": "2026-12-20T07:02:29+00:00",
+    "retrieved_at": "2026-12-20T08:59:04.918512+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "167e4bbf-0578-4b1d-a322-f58ed9dcfd89",
     "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
