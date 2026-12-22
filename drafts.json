@@ -1,71 +1,25 @@
 [
   {
-    "id": "c3e82087-3053-4a8a-8381-fa2656feb90e",
-    "category": "MILESTONES",
-    "title": "Eetha crosses \u20b9100 Cr India Net",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "reporting_date": "2026-12-20",
-    "generated_text": "Milestone: Eetha crosses \u20b9100 Cr India Net!\nCurrent India Net: \u20b9124.00 Cr (Estimate)\n\n#BoxOffice #HindiCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#HindiCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9124.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s)",
-    "weighted_char_count": 109,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-22T08:59:04.929023+00:00",
-    "created_at": "2026-12-20T08:59:04.929120+00:00"
-  },
-  {
-    "id": "e1d6f319-28e4-4692-bc6a-aa05c903a23c",
+    "id": "3f059cc0-ecc1-4dac-9310-fdac11b699ab",
     "category": "MOVIE_WISE",
-    "title": "Eetha \u2014 20 Dec 2026",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "reporting_date": "2026-12-20",
-    "generated_text": "Eetha (Hindi) \u2014 20 Dec 2026\n\u2022 India Net (Total): \u20b9124.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "title": "Rs 836 cr Jailer 2, Suriya\u2019s hat-trick, indie winners: 2026 rewrote Tamil \u2014 22 Dec 2026",
+    "movie_id": "642fed2a-19d9-4f31-858a-d93f9ac92452",
+    "reporting_date": "2026-12-22",
+    "generated_text": "Rs 836 cr Jailer 2, Suriya\u2019s hat-trick, indie winners: 2026 rewrote Tamil (Tamil) \u2014 22 Dec 2026\n\u2022 India Net (Day): \u20b9836.00 Cr [Estimate]\n\n#BoxOffice #TamilCinema",
     "edited_text": null,
     "hashtags": [
       "#BoxOffice",
-      "#HindiCinema"
+      "#TamilCinema"
     ],
     "entries": [],
-    "main_figure_display": "\u20b9124.00 Cr \u2022 India Net",
+    "main_figure_display": "\u20b9836.00 Cr \u2022 India Net",
     "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 95,
+    "weighted_char_count": 161,
     "is_valid_length": true,
     "status": "PENDING_REVIEW",
     "numerical_edit_confirmed": false,
     "last_error": null,
-    "expires_at": "2026-12-22T08:59:04.928511+00:00",
-    "created_at": "2026-12-20T08:59:04.928625+00:00"
-  },
-  {
-    "id": "d2f420a2-f7c7-418d-9992-66f951b9a88e",
-    "category": "MOVIE_WISE",
-    "title": "'Dune: Part Three' \u2014 20 Dec 2026",
-    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
-    "reporting_date": "2026-12-20",
-    "generated_text": "'Dune: Part Three' (English) \u2014 20 Dec 2026\n\u2022 India Net (Total): \u20b920.00 Cr [Estimate]\n\u2022 India Net (Day 3): \u20b925.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#EnglishCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b920.00 Cr \u2022 India Net",
-    "source_summary": "2 source report(s) \u2022 Verified",
-    "weighted_char_count": 153,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-22T08:59:04.926826+00:00",
-    "created_at": "2026-12-20T08:59:04.927490+00:00"
+    "expires_at": "2026-12-24T09:49:51.615569+00:00",
+    "created_at": "2026-12-22T09:49:51.616401+00:00"
   }
 ]

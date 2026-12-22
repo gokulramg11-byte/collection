@@ -1,5 +1,65 @@
 [
   {
+    "id": "c1d81ee6-0f16-49c8-9ac9-8a54e24a1b9a",
+    "movie_id": "642fed2a-19d9-4f31-858a-d93f9ac92452",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-22",
+    "amount_inr_crores": "836.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSkY0NV9aS3UzRzgySFkzRWY1Rm9xZnluX1hkZGpzdkNJMUEwc0hwUWpsaVhNckNreS1nc3pyTTdUWDhjYTdxRDM5bXdIb1NSZkNpOGo0QlN1QmhqblByYU9mekpEMl85VnZGdzlLaEYyQ2QyTGs2NXJHcDJnaFFfaUZtbzBmT3M4Xy1Cc1lKRG5LMGxTQ0lJdzFxMzYtVTF0Mzc2N01YdC1XZHR0RkdBMUpBSWZUc1BjTjc4bDUzTm5ibnJzXzhPbTVpeHZmZG9sWTJPXzg2RDN5NUlQX3YyZWVDX3DSAesBQVVfeXFMTlBpOWdRcEtPem1qOWJDMzBXZWU5YmZPR0ItYkFpeFBWTUpfc3FyZnFad2VBV3lyZ2VjbUtiV0d0SUlnQUxIc3pJcHlZU21HTG9QcGhoaUF6ZURUMFVicDhKdVBFTlZrWGdabHd1NU5fNEVZZ09YeEtRODJqTnBweTNkeFlyRktJczRSN2ZQc0VQejY3RzhOckRsVzBuZUpqX1RiM3VFbmprclFBMll3LVlCZVZRVGtfWWd3Wk5IcUVpNU5YWldMTFZZSzhwdV9UMkwzVFFvRHp2TnlQeTR2WlY2ZGZ2MmRZZUpDVQ?oc=5",
+    "original_report_ref": "Rs 836 cr Jailer 2, Suriya\u2019s hat-trick, indie winners: 2026 rewrote Tamil box office rules - The Indian Express",
+    "published_at": "2026-12-22T02:43:55+00:00",
+    "retrieved_at": "2026-12-22T09:49:51.603440+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "c6e246ed-b017-454a-9e35-48718af7e81e",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "CUMULATIVE",
+    "day_number": 5,
+    "reporting_date": "2026-12-21",
+    "amount_inr_crores": "450.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQTUZJcWtLYzcxcVVTR3N3eEU0dVR1aU1EY3VLNFNLa1JpMGJLc3hPbjB1Smw2OTh0T1dJMXdxWG1QQXFFaE9randZUzZEUmx3NlVMQjRweGtKZzhvNk9sU1JESHpJX291NVpaRl90SFlHWUxfazk5TDRkVkdXalJYQUhKVEJjSEx6R3RyTmM4eGREVUl0OExqZTRjY0pfNnMtY19UM2JHR1pERk1xUW5WbkVYckdrSTFHazM1bGdNTjJjSTFYd2M1M1l3bjUzSEhwOUtaS3Y5d1k1X0R4Q3hkZTB6R0c1ck42NFZlSTFIRWgzN0VwcGxjVjFUNi03NEMtRkphbFBROEE2RlRSOXhXQTJZZzc4WEcteG1Wa0wxZ0tPUFVKa0s0c3ozeFdqOWplS1d0UGt2VzlIeF9sbEFwZVByZ0JSWVBsSEdoQ0pHZHFpV1A5RVpmZkMzalZ6LW5UVEV5TS1wTG1oS1hKanU00gH0AkFVX3lxTE43Ukg4LUVRdHRqR0RvX2VQT0tJazRpZFRLWno1UmNQdE1BV0liTUZOaWRkTzhjV3NEVFA1bXFPV0Zna1lzR3dXR2ZyTUdVY1JvakhWcGdvWHlaQ3Vxa2JZX2hFZWJsQ2lvX2FZQUNyS1FHSmJINFJaU2Ftal9LNFB6aWhoZUdkRUVoOEdLRy1Sd2dTb1NQTHUwQjNvamdNSVE2aEZBRW9OZ3owaXhBVzkyZ1ZQSDhpdDJWV3BkazlSbVkwc29EVG9NaXBjLUYzWDBpOFJDdXZ6cGtNYXNvV0EwQ045OVVUYVlvSFYzRVZmaUxoY1k0SlQ3U0pSaFpkNXBsTHBRbDVBazZFZ0Nid0pWcHpwMW9oRU15eWgxUDQwQzU5ZTVqRVlQcHUzTWlSQmRDTGxISVNrOFYwYjdZMjB4SGI3cTRkWVowZFZ3dkUtYU94a1dtckNGRFdHM0xjTGdkQS1WWlFkM0gta0pXcGtMV0psLQ?oc=5",
+    "original_report_ref": "'Avengers: Doomsday' box office collection Day 5: Robert Downey Jr starrer crosses Rs 450 crore gross in - The Times of India",
+    "published_at": "2026-12-21T22:03:00+00:00",
+    "retrieved_at": "2026-12-22T09:49:51.605115+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "d000106b-d4ff-4e6f-bb04-ebee82bca166",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-21",
+    "amount_inr_crores": "357.8600",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeW9tbXpramdQS01kWVBhUTM2Q0VOSlR1R0J4VEFycjgtZGphVTRBSzBxbmMydmxmQk4wczFYRWpwSlpVY2VtSWpnUlNVWlFGXzRIQ1BlVUVLSVZMZmdmam5rc0xHd0VXOTBrSl9TZHpyQVlkWW1lNzdxWmZhUjJoZmp1NU1FMnQ1UlBPOFJMNngzckUtQnlFck41cUJPLURLVkRaeHVnZ3RoRC1WelhhcENXYUhRUDBNR0dsV0FJMXRXYndvOWRpdm01VW4zQVYxZXNSTWZacS1LbUdVaGRHUkVxTl9sWVpLTzlXbWxXYXUyM21VdGpLZjlpQzVucWFMTHpkU3JTTGNQMVd6aklRRGZZY2dVcVhFUHVOM1BlVGxyRTZNNzIzTjcwRnZiTVhQcnVybF9KNzhVUDBUbXNiQjhfNHFZTldMNWRIc01TWkVqVVU2enNEVFZ0LUN6dkxPbFZMZE4tYW1JZ9IB7wJBVV95cUxOR1VDZm0xWHM2N2lYeDdIbGRxV0NIcUhvaWlRMFI0TXctdXhIa1BtVUxvN2RoVlVncC13MU9qcnlWT2dOaVZvT3pUeTlaRFFqNXZkMVZrRXVBdzV3VFoxSmNOOHhGWm5faGh6OUxGRVZzYXRKeXp5VGRBUzVwbTgzaG4wSzBMUUJUOGZ0YVdMUy1LYzVUbEx0NkRCWWZCeW9JRGIyNWt4T0lNVzJsRnNRbVdqaUhzU096RjRCVDRmbkU4WURVbFRiTTRoZDFoVXV3OXJpaEVjZTBydnU1cHRSOUxTa3RSdk43QkpSWW9GUjdWZHphZ082cFBtS0M5ZTIzMkt5QXg2bDV2U3ZFYlNNbjIxd2p1c0ExTXlEVXhHQjdhMG54QzdtNmdjbEt1Y2lKYXFCeldDV25CazlUMmw2U3ptMWhYa1FQUjFLR2gtZ18tX3ZzTEJEQWRDZmVSb3N3ZlA5aDdqUmNnd2FDclYw?oc=5",
+    "original_report_ref": "Avengers: Doomsday Box Office: Marvel blockbuster becomes Indias 4th BIGGEST Hollywood grosser with Rs. 357.86 crores; Avengers: Endgame, Avatar 2 and Spider-Man: Brand New Day next in sight! - Bollywood Hungama",
+    "published_at": "2026-12-21T05:56:41+00:00",
+    "retrieved_at": "2026-12-22T09:49:51.606429+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "9e15e272-44c9-42f2-b6f9-2c56e392ec7b",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
