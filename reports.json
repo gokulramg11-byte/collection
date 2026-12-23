@@ -1,5 +1,45 @@
 [
   {
+    "id": "c5afac00-fdba-4ee7-bf1b-c3470d54e859",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 6,
+    "reporting_date": "2026-12-23",
+    "amount_inr_crores": "500.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQTE9JakY4LU5xdTJNbjlTelJuYjdaU1NIaUlHUF9yaVpYanBfR3FYTDF0LXBWQXptWnNoUllzaUZtWFFPYktlWnM5eWlUOC1Xek51MHJzX2pHMkJiZnFwLTFFV1ZLMU9QenUwSWZIUTUycG5nTEVkTzBZd1FIeDFZell4Sno5ZVhnRzk5Zm5xcngzaW54TTU5UENHbTZGX2FrUWd3Q3hHRW5UMmdvdkl4R2xnSUpzT2lUU2tMdjFzWHBBcGFIcFhqa1N3cW45MUlsOVZVM3docFRETlJoZGpKclhCY2lRaDI2NHhxdmd3WEpvT2o4U01yVDYyYUVqNG9haWxBa1dxVmdBaVhsR3pSTnN3UlowQWFiTnowUXdSWTh3VFJCOE4yTzdHdDN3aHBDTTZQcEM3dGs4QlZoYUN5SGYtcXVJbEFa0gHOAkFVX3lxTE5tV0lhZFdObDVlTlZ4QmpiX3hIVVZ5dHFGZ2NLZ3dFR1Zhd3ZhMDZGVjVwMGxLMmotejR4M3JGX24zdk9qcE90UjRaYjJsX3UwNFp0NG5UOUJubEUtSVE4SGwwdmZROUpzUGhyMWNGS1BNLTFXd0RaZHVuajJYU1NGVW5OQThRaUZLNUlrVGctWjFGcU9GZHFoc1NDVHg0RC1JU0Y5TUpXT0lhNnM3dmFzN1pVeTdKSkZLdF8zZmpLSXhLaUhUU25pU1I5WWkxZzhiVFNoQXVyVC1LZHBTOUR3SzNLR3ZxZGRYM1QyUE9BOGxjbFB6M0lqak5iTUM1OUlfc1JGS1dGYlA5MUU5ajFMcklGeDdJUVRiZlNGNS0zXzA0RGVMWUc1eUhqODlZNWFxbUhNZGdQTFphM3dJdHZTYVYxZ0RubUs2Q3lnZ1E?oc=5",
+    "original_report_ref": "\u2018Avengers: Doomsday\u2019 box office collection Day 6: Robert Downey Jr starrer nears Rs 500 crore in India ah - The Times of India",
+    "published_at": "2026-12-23T03:56:00+00:00",
+    "retrieved_at": "2026-12-23T09:32:02.558706+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "ff2b596a-0d3a-4239-a5ce-00d0568e6fbf",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 6,
+    "reporting_date": "2026-12-23",
+    "amount_inr_crores": "400.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBON3U0bFhqMGx2WjhMX1B6STExR1lvbloyaGhFRlhXQlBLSmJPV2h5Z0lyRFpzX29oODlZ?oc=5",
+    "original_report_ref": "Avengers Doomsday Box Office Collection Day 6: Robert Downey Jr Starrer Drops Further On Tuesday, Nears 400 Crore Nett In India Ahead Of Shah Rukh Khan\u2019s King - Howl.link",
+    "published_at": "2026-12-23T06:24:17+00:00",
+    "retrieved_at": "2026-12-23T09:32:02.561420+00:00",
+    "revision_number": 2
+  },
+  {
     "id": "c1d81ee6-0f16-49c8-9ac9-8a54e24a1b9a",
     "movie_id": "642fed2a-19d9-4f31-858a-d93f9ac92452",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
