@@ -1,5 +1,17 @@
 [
   {
+    "id": "0de6ecec-3f08-4626-b4e6-b039b63b16a8",
+    "trigger_type": "SCHEDULED",
+    "status": "PARTIAL_SUCCESS",
+    "started_at": "2026-12-24T09:48:55.699641+00:00",
+    "completed_at": "2026-12-24T09:48:55.742598+00:00",
+    "movies_discovered": 12,
+    "reports_collected": 2,
+    "conflicts_detected": 0,
+    "drafts_generated": 1,
+    "error_summary": null
+  },
+  {
     "id": "6673a851-4d09-487e-8d7a-8e72eeedf764",
     "trigger_type": "SCHEDULED",
     "status": "PARTIAL_SUCCESS",
@@ -225,18 +237,6 @@
     "reports_collected": 1,
     "conflicts_detected": 0,
     "drafts_generated": 0,
-    "error_summary": null
-  },
-  {
-    "id": "f6d50659-a675-42be-b6fc-7f2e872ce318",
-    "trigger_type": "SCHEDULED",
-    "status": "PARTIAL_SUCCESS",
-    "started_at": "2026-12-04T03:53:43.820925+00:00",
-    "completed_at": "2026-12-04T03:53:43.856095+00:00",
-    "movies_discovered": 10,
-    "reports_collected": 3,
-    "conflicts_detected": 0,
-    "drafts_generated": 1,
     "error_summary": null
   }
 ]

@@ -1,5 +1,45 @@
 [
   {
+    "id": "dfdfb7c0-ce7d-47d0-b03d-fa8901416e02",
+    "movie_id": "6abf570d-9e32-492c-ab7c-5d2dace479e4",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 7,
+    "reporting_date": "2026-12-24",
+    "amount_inr_crores": "400.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObzlJeGttdDlpMVhsTjhrZU0xRWM0a1FZbkx6MDdqWGZaQTN0UzRMdW1fWGkyeWsyTm9OV1Jtd0dmWG1HbnViY2t3TUg0cE8yY09wWmtJWE9kSnExM2xyQk9rczZZeTNaRnE2enNWbmtkdGhLQXdLMDA3Rm9Hd2xWUGlvM1lvMklvN0RSc1AxRy01a2dnUTlMUUQzM2xXcmJPdkEwNzJSUG0zUWtQdmxyLWlIZDFOSjQzX1Ewb1dIdHFaNkJsNF9FOXU2dWdPNlpIUDFKSnNvNlZ2MzBZdzhpeHRYTkhkVGdOVlHSAfABQVVfeXFMUHllNFlKRzdISFJKWnhpN2lnX2RiNU9mNzBuUGJWTFprZllvVmp6VW5XNE5TZ3NFckJfdkc0cS1reXdhanhTa2loWWJrU0RtcWtFcE5iM0N4UHJVT2k1OXQ1Z1pkNHdJdk14RXFlSXJnN3BoOXlJbWhHd2R3MGhDTXhvem5XeThLTlpkMkxJQnh0TEhORkl0dmkxMW5aZ3FlRmlHbmtrU0c0cVNta2JKemZ5MU9jOHRvV2w5enRMXzdDZFRxdkdzQy13RmlrWFpwbm8yWlZSb0pSNXUtbGpJdDlVaW9RUlpVRElXT3hnYXVL?oc=5",
+    "original_report_ref": "Avengers Doomsday Races Past \u20b9400 Crore; Dune 3 Struggles To Keep Up At India Box Office On Day 7 - The Daily Jagran",
+    "published_at": "2026-12-24T02:26:00+00:00",
+    "retrieved_at": "2026-12-24T09:48:55.720265+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "f424e688-60cf-4437-9f41-0f9b7d762d84",
+    "movie_id": "34768d3f-e981-4380-a432-ec5bed581297",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-23",
+    "amount_inr_crores": "45.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQNjVlMklqQm1Tc2t6ZHRkbVdTZHJzOE96WlYwLS05ZjhoTHJoMTlObXEySTAzWHpoam1MWnc3bkhrLUpRMFJpTkZjOTNGSWV1TXE3bTZVOThmNEFHTEoweVotNVNlX2xQb1RHMW9fMFlNLVlFZ3FYRFR5MVh1V0VqNjk5akF3bzFLVnR0MzROYW1vcXRHUmVDQ0pxNjZsNnBWUWF6VjZWZ2g5dnRJLThOS3h1ZHF0bEtOaGowYkl2aTNwV2JLUS1IczBUcmlmUEhVRDlHb0lwMWZMcjNkMk1BWEtnMk03UlppaXNwUDdKcjFZbnJ5aTlLRWRxOWw3V1FLTmdOanlSVHJLTWVPXzl4WVhocmU1M1pUbGlNak5aX3FkMzJVSldjVWNwS2ptNHlHcFE?oc=5",
+    "original_report_ref": "Jailer 2 (Hindi) Box Office: Rajinikanth starrer action drama collects Rs 3.75 in 3rd Weekend, targets under Rs 45 crore finish - Dailyhunt",
+    "published_at": "2026-12-23T20:05:15+00:00",
+    "retrieved_at": "2026-12-24T09:48:55.723479+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "c5afac00-fdba-4ee7-bf1b-c3470d54e859",
     "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",

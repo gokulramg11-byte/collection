@@ -1,5 +1,33 @@
 [
   {
+    "id": "fb3386e6-28ae-4931-a4ff-77435dd19bea",
+    "tmdb_id": null,
+    "title": "King",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": "2026-12-24",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "639d5c57-acce-4a42-88db-453caf537a6c",
+    "tmdb_id": null,
+    "title": "Athimanoharam",
+    "original_title": null,
+    "primary_language": "Malayalam",
+    "languages": [
+      "Malayalam"
+    ],
+    "release_date": "2026-12-24",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "f9fa0739-41d3-4d52-a09f-8b094438c6bf",
     "tmdb_id": null,
     "title": "Chor Nikal Ke Bhaga 2",
@@ -392,6 +420,20 @@
     "is_monitored": true
   },
   {
+    "id": "6abf570d-9e32-492c-ab7c-5d2dace479e4",
+    "tmdb_id": null,
+    "title": "Avengers Doomsday Races Past \u20b9400 Crore; Dune 3 Struggles To Keep Up At",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -479,6 +521,20 @@
     "id": "b327e577-d8fc-4054-ab44-0d914db1604d",
     "tmdb_id": null,
     "title": "Salman Khan\u2019s Maatrubhumi Struggles At The",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "34768d3f-e981-4380-a432-ec5bed581297",
+    "tmdb_id": null,
+    "title": "Jailer 2 (Hindi)",
     "original_title": null,
     "primary_language": "Hindi",
     "languages": [
