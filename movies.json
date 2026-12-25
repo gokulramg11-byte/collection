@@ -8,7 +8,7 @@
     "languages": [
       "Hindi"
     ],
-    "release_date": "2026-12-24",
+    "release_date": "2026-12-25",
     "poster_path": null,
     "overview": null,
     "is_monitored": true
@@ -423,6 +423,20 @@
     "id": "6abf570d-9e32-492c-ab7c-5d2dace479e4",
     "tmdb_id": null,
     "title": "Avengers Doomsday Races Past \u20b9400 Crore; Dune 3 Struggles To Keep Up At",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "20e839a6-2b7c-4b30-8d28-804d9a16cd8f",
+    "tmdb_id": null,
+    "title": "King vs Avengers Doomsday: SRK\u2019s Rs 99 cr global haul trails MCU\u2019s",
     "original_title": null,
     "primary_language": "English",
     "languages": [

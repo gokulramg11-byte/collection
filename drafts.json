@@ -1,5 +1,230 @@
 [
   {
+    "id": "89417d37-a2aa-4a3a-a36e-11162cf55ffe",
+    "category": "TOP_5_INDIA",
+    "title": "Top 5 India (Daily India Net) \u2014 25 Dec 2026",
+    "movie_id": null,
+    "reporting_date": "2026-12-25",
+    "generated_text": "Top 5 India (Daily India Net) \u2014 25 Dec 2026\n\n1. Avengers: Doomsday: \u20b9500.00 Cr (Est.)\n2. King: \u20b948.00 Cr (Est.)\n3. 'Dune: Part Three': \u20b940.00 Cr (Est.)\n4. Eetha: \u20b924.00 Cr (Est.)\n5. Athimanoharam: \u20b910.00 Cr (Est.)\n\n#BoxOffice #IndianCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#IndianCinema"
+    ],
+    "entries": [
+      {
+        "rank": 1,
+        "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+        "title": "Avengers: Doomsday",
+        "language": "English",
+        "amount_inr_crores": "500.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 2,
+        "movie_id": "fb3386e6-28ae-4931-a4ff-77435dd19bea",
+        "title": "King",
+        "language": "Hindi",
+        "amount_inr_crores": "48.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 3,
+        "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+        "title": "'Dune: Part Three'",
+        "language": "English",
+        "amount_inr_crores": "40.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 4,
+        "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+        "title": "Eetha",
+        "language": "Hindi",
+        "amount_inr_crores": "24.0000",
+        "confidence_status": "ESTIMATE"
+      },
+      {
+        "rank": 5,
+        "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
+        "title": "Athimanoharam",
+        "language": "Malayalam",
+        "amount_inr_crores": "10.0000",
+        "confidence_status": "ESTIMATE"
+      }
+    ],
+    "main_figure_display": "#1 Avengers: Doomsday: \u20b9500.00 Cr",
+    "source_summary": "Current-day INDIA_NET (DAILY) on 2026-12-25 for India (active releases <= 60d). Coverage: 5/5.",
+    "weighted_char_count": 239,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.812465+00:00",
+    "created_at": "2026-12-25T09:52:00.812620+00:00"
+  },
+  {
+    "id": "ce7cb6ed-381a-404c-8a15-3c2a6215f6d5",
+    "category": "OPENING_DAY",
+    "title": "Athimanoharam \u2014 25 Dec 2026",
+    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
+    "reporting_date": "2026-12-25",
+    "generated_text": "Athimanoharam (Malayalam) \u2014 25 Dec 2026\n\u2022 India Net (Day 1): \u20b910.00 Cr [Estimate]\n\n#BoxOffice #MalayalamCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#MalayalamCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b910.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 110,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.810192+00:00",
+    "created_at": "2026-12-25T09:52:00.810287+00:00"
+  },
+  {
+    "id": "93f3f027-1830-45a3-983b-5535398a4beb",
+    "category": "OPENING_DAY",
+    "title": "King \u2014 25 Dec 2026",
+    "movie_id": "fb3386e6-28ae-4931-a4ff-77435dd19bea",
+    "reporting_date": "2026-12-25",
+    "generated_text": "King (Hindi) \u2014 25 Dec 2026\n\u2022 India Net (Day 1): \u20b948.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b948.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 93,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.809836+00:00",
+    "created_at": "2026-12-25T09:52:00.809934+00:00"
+  },
+  {
+    "id": "055b851c-a0ad-4887-8645-735f35f9e48c",
+    "category": "MOVIE_WISE",
+    "title": "Eetha \u2014 25 Dec 2026",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "reporting_date": "2026-12-25",
+    "generated_text": "Eetha (Hindi) \u2014 25 Dec 2026\n\u2022 India Net (Day): \u20b924.00 Cr [Estimate]\n\n#BoxOffice #HindiCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#HindiCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b924.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 92,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.809454+00:00",
+    "created_at": "2026-12-25T09:52:00.809557+00:00"
+  },
+  {
+    "id": "f58e78b5-a810-4d47-a5f6-348487e6fa1f",
+    "category": "OPENING_DAY",
+    "title": "King vs Avengers Doomsday: SRK\u2019s Rs 99 cr global haul trails MCU\u2019s \u2014 25 Dec 2026",
+    "movie_id": "20e839a6-2b7c-4b30-8d28-804d9a16cd8f",
+    "reporting_date": "2026-12-25",
+    "generated_text": "King vs Avengers Doomsday: SRK\u2019s Rs 99 cr global haul trails MCU\u2019s (English) \u2014 25 Dec 2026\n\u2022 Worldwide Gross (Day 1): \u20b999.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b999.00 Cr \u2022 Worldwide Gross",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 165,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.809059+00:00",
+    "created_at": "2026-12-25T09:52:00.809183+00:00"
+  },
+  {
+    "id": "f164b3b8-c081-403b-b7d7-9fa4a238fca6",
+    "category": "MOVIE_WISE",
+    "title": "'Dune: Part Three' \u2014 25 Dec 2026",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "reporting_date": "2026-12-25",
+    "generated_text": "'Dune: Part Three' (English) \u2014 25 Dec 2026\n\u2022 India Net (Day 7): \u20b940.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b940.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 111,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.808592+00:00",
+    "created_at": "2026-12-25T09:52:00.808729+00:00"
+  },
+  {
+    "id": "bb4794c7-5817-4d76-a1f5-ee3a71809509",
+    "category": "MILESTONES",
+    "title": "Avengers: Doomsday crosses \u20b9500 Cr India Net",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "reporting_date": "2026-12-25",
+    "generated_text": "Milestone: Avengers: Doomsday crosses \u20b9500 Cr India Net!\nCurrent India Net: \u20b9500.00 Cr (Estimate)\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9500.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 124,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.807821+00:00",
+    "created_at": "2026-12-25T09:52:00.807981+00:00"
+  },
+  {
+    "id": "82d5fb57-7083-438b-ab94-b4cdd332222a",
+    "category": "MOVIE_WISE",
+    "title": "Avengers: Doomsday \u2014 25 Dec 2026",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "reporting_date": "2026-12-25",
+    "generated_text": "Avengers: Doomsday (English) \u2014 25 Dec 2026\n\u2022 India Net (Total): \u20b9500.00 Cr [Estimate]\n\u2022 India Net (Day): \u20b9500.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9500.00 Cr \u2022 India Net",
+    "source_summary": "2 source report(s) \u2022 Verified",
+    "weighted_char_count": 153,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2026-12-27T09:52:00.805243+00:00",
+    "created_at": "2026-12-25T09:52:00.806463+00:00"
+  },
+  {
     "id": "0b2aca63-e16f-4372-ab08-77649ba1d0eb",
     "category": "MOVIE_WISE",
     "title": "Avengers Doomsday Races Past \u20b9400 Crore; Dune 3 Struggles To Keep Up At \u2014 24 Dec 2026",
@@ -21,51 +246,5 @@
     "last_error": null,
     "expires_at": "2026-12-26T09:48:55.733164+00:00",
     "created_at": "2026-12-24T09:48:55.734126+00:00"
-  },
-  {
-    "id": "6e95c751-6634-420a-8a08-e4448fd72375",
-    "category": "MOVIE_WISE",
-    "title": "Avengers: Doomsday \u2014 23 Dec 2026",
-    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
-    "reporting_date": "2026-12-23",
-    "generated_text": "Avengers: Doomsday (English) \u2014 23 Dec 2026\n\u2022 India Net (Day 6): \u20b9400.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#EnglishCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9400.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 112,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-25T09:32:02.570517+00:00",
-    "created_at": "2026-12-23T09:32:02.571542+00:00"
-  },
-  {
-    "id": "3f059cc0-ecc1-4dac-9310-fdac11b699ab",
-    "category": "MOVIE_WISE",
-    "title": "Rs 836 cr Jailer 2, Suriya\u2019s hat-trick, indie winners: 2026 rewrote Tamil \u2014 22 Dec 2026",
-    "movie_id": "642fed2a-19d9-4f31-858a-d93f9ac92452",
-    "reporting_date": "2026-12-22",
-    "generated_text": "Rs 836 cr Jailer 2, Suriya\u2019s hat-trick, indie winners: 2026 rewrote Tamil (Tamil) \u2014 22 Dec 2026\n\u2022 India Net (Day): \u20b9836.00 Cr [Estimate]\n\n#BoxOffice #TamilCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#TamilCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b9836.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 161,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-24T09:49:51.615569+00:00",
-    "created_at": "2026-12-22T09:49:51.616401+00:00"
   }
 ]

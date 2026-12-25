@@ -1,5 +1,117 @@
 [
   {
+    "id": "3d8b4a78-1297-4a9b-b629-c5ad2a7990d3",
+    "movie_id": "20e839a6-2b7c-4b30-8d28-804d9a16cd8f",
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "99.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "c2ddb53c-515c-4712-9cd5-da87ce94639d"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "0eafe99e-f791-4654-ade1-0a9cfdf937b9",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "24.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "6d8d91b6-aa82-41b4-b5c8-fe5c0dbc7937"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "5c5b29f0-02a8-4f35-a3a1-e41dff70d22c",
+    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "10.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "f9e7ebf1-0dd2-401d-8fc4-bd56f50c7765"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "58d64b7c-c056-4126-83d1-cd01adf925b4",
+    "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 7,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "40.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "ed6f720d-94f3-449f-b799-ff1c860ffbdf"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "3c55aa1f-bf7c-4fbd-84bd-45c4e3d31760",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 8,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "500.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "7e5c5761-6a8c-4d06-9795-cd5f01125e2b"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "f9b936cd-a3e7-4616-b60b-b4061112acb4",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "500.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "8c48aecd-39c3-4f7b-9c1b-cd21c47a76a5"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "eea6b7f6-0f3b-4b30-a1d8-136831c20b2f",
+    "movie_id": "fb3386e6-28ae-4931-a4ff-77435dd19bea",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-25",
+    "reconciled_amount_inr_crores": "48.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "b0677765-d888-429f-9473-cb786bee430f"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
     "id": "166b52e9-0aeb-4b7c-9367-0c4a9a1bd1e1",
     "movie_id": "6abf570d-9e32-492c-ab7c-5d2dace479e4",
     "metric": "INDIA_NET",
