@@ -1,5 +1,65 @@
 [
   {
+    "id": "9d3ac8e3-1247-49ec-9e7f-8af2f4920a31",
+    "movie_id": "26732cd1-c89b-47d3-9644-a4def0a8674c",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-26",
+    "amount_inr_crores": "200.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUHFDTHZ2dEJnQVo2RWg0TnBoeTZZOG1ZQldsbTVqMnV6N1laUzg4OHFCVHA2a3kzUGF4SC14Z1RIOHFTRlF0bnloYWtQanVTU2ZZRjN5Q1BRWVZBc1FGdUtJZTBkNmZWZkREQjZyN1REUHRPU3FxcmpfVXBOVWVZOER0Z0l0UG9PM3FndzFBS1FhUE05LXJhODF4RzZLa3Nub2Z0UWpOeFk4ZU1ZQWF1MUJQZlhHaWRSdlVoLUJlRDRVNWp3ZTFJUTlpN0ROdERfSTE0d3YxSHE3Zkl3SmpQc1JDVUdwd0V5eEozampEeUk2UdIB-AFBVV95cUxPYnBaQ2ViMVlEWkF2RkdoLVJ5V3E5Zjg0NnBsX08zOGh3cnNPbE1pVDJ2MUdVLXhZSk5MQ05vMGtueVp3NmlkemRYWExpcVF1dWlfa0FUczFyNFRGQ2dxNllmQ25RZjhDSV9MeGxBR0hHUlBoalRPNEZCcXRPdjdHdS0tRHlROFh6SDVIY2NIVU9DOHRpLVptSEpDZVhQNzJUSUNhZzlfRkFvQkNlWXpzc0RKa0syOC02Nk83S0lUMkwzclpGN0JYOWUwNzlyS1J2S3RFal81ajBSdjFrRFZhN3RCV1VZQ0JaRXl4OEtGTG9LTlBkOWkybw?oc=5",
+    "original_report_ref": "SRK vs Marvel Box Office: King nears Rs 200 cr amid Avengers Doomsday\u2019s 52% Christmas surge - The Financial Express",
+    "published_at": "2026-12-26T06:12:57+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.301560+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "2ce1ef2d-e880-4fb7-9abf-bbe112e87931",
+    "movie_id": "a08ff48c-7a5c-4edb-97ec-3571b815de89",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-26",
+    "amount_inr_crores": "5.9000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQRnVzcS0wZWhONEUtZHVxM1BpLXpvMjE5OFY5aXZxcUI5R01ORGx1bjBCRVNKNjN4bE1fMkZ2bDllRGt6bzlOZTBtZ0V3RU5xdDBxekZaSjZ6NWhtUVpLSE5mOGNuRE1iRXBjaHg1QnlwQVFvRERvbHVYaHpjRURVVGtPSng2dmFqTXdYTzNMSFdacWRpNmZEdXp4TnlmZFpvX0xtWU9wLUdsVFA5VlNlakpVM3hkNXZCRGtNWURMaHBRYkN1T3YwYVVEVWotR3ozcEdxcko0UjdFQ0N0blFUWmFXWTBHdmM5eVp0TkkzWHBsNkVSb24wWTJOd1BqRUp4WF83cEtSNlktRjVwNXViY2tCR2tPQnJQemc3UGFMWXJicUVxMFHSAasCQVVfeXFMT0poMGVfaDNwMi1XdmNFU2k4bTZ3VzN5dmtvMVBHZWNqckt2SGNzeGNxMWVBV1pycGxwd0xlNDc2dXVESTl0Ny1CYS1RSjd6WVRKd1gweHQ4X3lILVY3ZVd2NnJfMEF1ZVcyOWR3QThRZUNGdkhGRmlTR2hZWWZ0SEFncTJUYklVOU1FaGFPMmRLUTRGTnVIVHlISUVVeWZYMDdHSnQ1UEJUckJyeFJnRlZDMHd6MGY5SkI2WGwyODF5VTlSTjFhVzlGWWNBNVJOR2E0OUVoZGFqUG5xSU1FN3BBU2xlYmx3ZmZ6QTdWSklXQVV6Uk5fR0hkVUF2VmdIRlZvQVBFb3Z6Y2YyNXRuSm9KaGhBNVhRV3hRZG8ybzFyWXBiOWNTUzVvN2c?oc=5",
+    "original_report_ref": "Reality Box Office Collection Day 1: Kiran Abbavaram Film Earns Rs 5.90 Crore, Beats Nandamuri Balakrishna's D - Times Now",
+    "published_at": "2026-12-26T04:17:15+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.311001+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "d8188f1f-b2c2-4c4e-adb6-8961e577f0cc",
+    "movie_id": "1b9c68d1-920e-4044-9f15-a5eae84903ed",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-25",
+    "amount_inr_crores": "9.7500",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbFhjNzVxcWgyTWRWVzMySDZUdnBjcjlXVXdkMnh5Smt3X0NYMy03cU5OY0JYRng3elF2RGJPMmlKUmx0UHRLYWlCVWpiZDFWT3A4MHczejhzT1lkbVpBeHcxTXAwSkhDclg3QzBnczg0Wlo2M29oeF83cl8td0lncTVMNGljS2dkVUo5TE9BdDlOUVN3YXpwNGFqb2xiQnl5dzBmb2RMWEF2QnpDelp2RjQ2a0dKbTd6eVh4cnJTRUJZRC1mXzVZWElsT1RQdmJDRXgyd0tWY1hxSzI5SThFVEUtd2laM2JoTGM0ZDl5UkpRaEhaYmJjc2hQeUJFSXppeXRZ0gGIAkFVX3lxTE5lelJFLUdwYlBjSW5NS1VEMnFwaDIydUZUSWdBYjlkM3pKZHpJOERMMi1PTlhreUxlYU52LWszT3BzeVprYmNlMHJVVkJqVG91UTlKOWJaTmlaQUJidTdyMk93MHdFOUFWakpuTjdLcmFtNkxlWHRveEpoZkNQVlNQVmVVYkVOZ3hZZzlRVlJVOHNXVnZFV0I3OTNqTy1QdkxsSkNSeUhveW1Ca1YxZjl3U1BRSU1hcVFjbTJqRlB2dDhHUVFiNTJqVGlZZXN2T1NfY045TEhMbWhralZNN3BSZWx2N3ZxUE1TZEQ4TnJVWEl0RXRmT3pwajJuaC03UGJoNDgyUVdVaw?oc=5",
+    "original_report_ref": "Athimanoharam Opening Day Box Office: Mohanlal starrer cop thriller records BANGER start of Rs 9.75 crore in Kerala - Pinkvilla",
+    "published_at": "2026-12-25T11:06:02+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.307435+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "c2ddb53c-515c-4712-9cd5-da87ce94639d",
     "movie_id": "20e839a6-2b7c-4b30-8d28-804d9a16cd8f",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -37,6 +97,26 @@
     "original_report_ref": "Eetha Box Office: Shraddha Kapoor starrer adds Rs 24 crore in Week 3, nets Rs 127 crore in 21 days - Pinkvilla",
     "published_at": "2026-12-25T07:57:44+00:00",
     "retrieved_at": "2026-12-25T09:52:00.790106+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "58f69acf-249a-4165-a915-c815173054b7",
+    "movie_id": "306909dc-931c-486e-9b15-7a07210efd8f",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-25",
+    "amount_inr_crores": "64.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQU18wTjFfd1p6Y3llZUhlVWRKZU5uc1BGMFVGZVE3Q08tTndlaERZVjNJZmVyOENMeEc5VS1Ub2MwVDZUNWVRZEhfdmdDcnZ6Mk9XU2NNQU1CZko2LXdOQkJMSk5xbVBtTVNJRG1yZERCdDR0Z0x2N05lSVFNWkE0QnFwT2U5dzVzYlU2NG5RWmNMLXkzYU0xcWsyYml6X2t5NmhocnVkc3AtSVE5WmJ4d0ZhLWUtMUlMRHN0bjRWeHVWSkc2M0ZqMTVBeGlNd21aQjZCR3JCenRYcC1vXzM2VVE1NFk1blVRRE8wSDB5c3NDN2ZsaWlSZkRpdFhXeEtJNUlfOVhjOUd0VWt0dEI2VTFTZGp5VlN5QU1CU1Q3OFg2ak1FWk9qeFZrWFhCZnVIbDItcXBnUGgwaU50REpnX2J4b9IByAJBVV95cUxNMkVVSkNldTFCbTV3bkNQUFlDa3hHSUpjdmYtY3kwVkU5TFJxMGdkS29majJtaDUwcXVnTndySzE4LXRXMTcwY01JVl9wRTRkaTc0S3BwYnQ0RWJGLTBVTHAtNHBYdE9jMlNEcUM2Q2tsdFpVZTZPckIyU2kwX3hvRk5wejVnUlB2ZjdnMmY0WXlTTGxqcnJVMm5uWUVpbFZ1dmpYNUlkQWh6TnRFczVTQnQ3UXV5TVJNWkZyaWwwazNqQ3JOMzlTa25jY19hd3hoNmdJRklXNldSMTVfaDhxalZFTk9WSkhqMTFhN0JiSFJ3akFVWGQtN1AxX2JKVHFjeU94SGMyeENSQUFPSGhzeXd3Nkh1dGJ3UkRJU1FmQ2JxOWZGN0pNTUxsTlBvOVhhZVNYTFpXdWZLWF84MUVHSTZ3ZFFzTTB5?oc=5",
+    "original_report_ref": "King vs Avengers Doomsday vs Dune 3 Box Office Collection: Shah Rukh Khan crosses Rs 64 crore in India, Marvel earns Rs 437 crore; who is winning the Christmas battle? - ET Now",
+    "published_at": "2026-12-25T09:58:07+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.305266+00:00",
     "revision_number": 1
   },
   {
@@ -120,6 +200,26 @@
     "revision_number": 1
   },
   {
+    "id": "6e1ead07-050d-49bb-bb4c-f10fd9cf579a",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": 9,
+    "reporting_date": "2026-12-25",
+    "amount_inr_crores": "17.7500",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTE44TndqbnpKQWpXX1EtMDdpQjk1VF9TcVR2aXVaWHB1YnRsM0l6UVNhLVcxR0Y4YTdtaTNqYk0yOEVRU3lLRGY4UTVIMHFvWXhoOG5pTjRwWFBpd1N1TFhtU3hnVENkWXZzWHN0djBhOGFjV3VOQi1PdG1LOFo0dFYyWQ?oc=5",
+    "original_report_ref": "Avengers Doomsday Box Office Collection Day 9: Rs 17.75 Crore on Christmas, India Total Rs 448.40 Crore - theopenpress.in",
+    "published_at": "2026-12-25T20:45:00+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.303133+00:00",
+    "revision_number": 2
+  },
+  {
     "id": "b0677765-d888-429f-9473-cb786bee430f",
     "movie_id": "fb3386e6-28ae-4931-a4ff-77435dd19bea",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -137,6 +237,26 @@
     "original_report_ref": "King Box Office Collections: Shah Rukh Khan film has a very good opening day of Rs. 48 Cr in India - Pinkvilla",
     "published_at": "2026-12-25T05:38:52+00:00",
     "retrieved_at": "2026-12-25T09:52:00.787490+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "a66fa31a-192d-4723-9265-09515429fa69",
+    "movie_id": "59d6091a-4d15-4dbd-8f40-7a7d637c47bc",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-24",
+    "amount_inr_crores": "45.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPV1pzcjFHY0FEcE1QeV9PTUFhOC1XNmp1ZG9hdldaQS00cE8tNDlrdThLcXdUOXFwT1RoR2FkLUduVWdYcFZ2dGJzSlJWcUctZWJqVHVlMUN4UjdTcDRZenBkN0xQTi1iS3lYdi1UNUd3RkxENi1uR3BJZnJSOGJja3RBc0Ficm5odWtndTR3ZFdYVUxHZjBnc3B2MnVyV0FNOFJtWmFvNmh2LVp1ZXkzdWdjY0ZjMVdvb3ZUa2VrNXZqUjZUYXJoMUVoZ1pMVjNEZTFPSnNJb19aWWNpV09mOVoyM3lEQlczVGRyODVTONIB9AFBVV95cUxPaERhWXNpSU03U2Ewckk5T2ZxQ1dqUEkybG9QVG0wZ1RMUTRzbnBwb0h6SzBsYU45S3FuWlFCVW81SGNta0VBdFFyanJGOHp2eGRiSWJYajdBNGYwZTQzbzBnSUEwc2p6VW9XbHBpQXF0TW1ndF9mVDZxYUxQVGFKSDVGbmtKZnBQaFVzM2hUWEswbC1fYjhkb2RQMlJvMDR4X2Zhak1lTlhxS2gxZVpTV2pfdVlIcDZSRGpQSjJSRmRlb1lxVzdGMFFEWmx6dF9hcDNROTJXbXRYNUxVMkJKRGhIMHJhQlc0TU9TY0tBb1U3aVR1?oc=5",
+    "original_report_ref": "King Early Box Office Trends: Shah Rukh Khan film set for Rs. 45 Cr plus first day, Sights on Rs. 50 Cr - Pinkvilla",
+    "published_at": "2026-12-24T12:45:05+00:00",
+    "retrieved_at": "2026-12-26T09:24:32.309551+00:00",
     "revision_number": 1
   },
   {
