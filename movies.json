@@ -476,6 +476,20 @@
     "is_monitored": true
   },
   {
+    "id": "b0d2c4cc-761c-4e61-bc71-3951f8922bb1",
+    "tmdb_id": null,
+    "title": "King vs Avengers",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -605,6 +619,34 @@
     "id": "59d6091a-4d15-4dbd-8f40-7a7d637c47bc",
     "tmdb_id": null,
     "title": "King Early",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "662deadc-c381-4e3c-b821-212a8c76fe7f",
+    "tmdb_id": null,
+    "title": "Top Openers of Shah Rukh Khan at Indian",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "d55db7ff-b7e0-4706-92f5-ba5360bc4fbf",
+    "tmdb_id": null,
+    "title": "Dune Part 3 Opening Week",
     "original_title": null,
     "primary_language": "Hindi",
     "languages": [
