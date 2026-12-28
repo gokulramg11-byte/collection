@@ -1,5 +1,85 @@
 [
   {
+    "id": "288c68df-d3ec-4606-8afb-9ecb02933588",
+    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "150.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84dHFPOXBKMWVYaEJPSks1dUxqOUV6QUwyaUtBU0xOSTRZbEM1ck5lOU9RcW0yWWdKd3ZN?oc=5",
+    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor Starrer Heading For \u20b9150 Crore Nett Lifetime Total, Emerges A Super Hit With Exceptional Trending - Howl.Link",
+    "published_at": "2026-12-28T08:50:34+00:00",
+    "retrieved_at": "2026-12-28T10:49:27.717015+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "45229f36-c72b-472a-bd52-441b154b5f72",
+    "movie_id": "559fec3e-985f-4bba-b266-11fc694c05d7",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 4,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "2.6000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzl3WmgtanFtSFlObU03NlU1cWVUZXlNRU5jUVdwOWJrWnl0YmVXcEV6dFhPYVhfRVQ0YnhTY3owc1dmMUI5amJCTDZiQnJfOEgyaExVSGVGVXYxOEVKbUVNVzVfcHRyNmg2RXBoQVlCNjhuMHBGWHd6U0pBb25sdy10Uk1Hek5hcTNzWHQzMGx4UG1Ob0k0WktLb19Wc2c?oc=5",
+    "original_report_ref": "Dada Box Office Day 4: Balakrishna Film Falls to Rs 2.60 Cr - TechnoSports Media Group",
+    "published_at": "2026-12-28T10:20:56+00:00",
+    "retrieved_at": "2026-12-28T10:49:27.720149+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "fc33a13e-6d68-4325-ab7c-ece16d852d8a",
+    "movie_id": "8574d256-0627-4fb6-b260-952f3b4fed85",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "22.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQVVJsTGJTcHhCMlZZa3hyM2xtSkpWRTV2QmVYR0xCaVNlaEphdWhxc3dtY1hXQ01FWXd3d01MOWxXWDdfNTF2UTdQRXhOY2tQOF9QbUxNSXFPZmV5dU1nM0RJQWt2MVo0QU9CNUk4RU1JY3l4RS1yT3VoZkFWanR0NWpQZDhVb3liVEVaektwZklISkh4YVBlRzdEQTJOVi1hLS1ZemNlNG03b29Ub3BxelZ1RXAzem42Z2NjVEU3SWU5aWJaT3VVZVZFVV9Cd013UTFXcnRFN0VrVk1sN1ZtVHpENWY3c1hKd2txY1l1WFN5V2lLV3JxNk16SzYxYTNjbEZXQ1EtRjVXcFRRWEZLS9IBlgJBVV95cUxQNld2U0dVZ283b1kxRmZoenY4SkNidDJ0ZFJ3cmpLeW5yNzZ3V2xZRGRTV3NTcWJ6cU5XbE1CNE9hMVF3MnNnRG1UYVVLYmF5c3VzZnZTVVg3ci1Wa1cxVXFEZzRDNEI0NDZnaXhSM240bXFhOUNxNzJZZlU2ek0tSXBmLTNjdHNwN2FDQVVCV0pRY3lDQTAxQlJCc285SVZxVksxcHlZcFYyTGU5bzIyRzA0Z3h1VjRRR3FGYlVqbEZLR0w3RkJEdnVsaGQtbnpwUjZIYW95ME1DRkhPcFRDSjJpTnk5cmlwaDVDb3hzbGo4ZlJiUU1RSGlOUDgyd1BUbFhTNlc3N2lDeE10Q3RFRHRrajhRZw?oc=5",
+    "original_report_ref": "Irandu Vaanam Opening Weekend Box Office: Mamitha Baiju, Vishnu Vishal\u2019s film emerges BLOCKBUSTER; Grosses Rs 22 crore in 3 days - Pinkvilla",
+    "published_at": "2026-12-28T06:54:48+00:00",
+    "retrieved_at": "2026-12-28T10:49:27.711092+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "d573abfa-2a88-498a-80e8-019e4c1524cc",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "471.2000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qdERFQjA0c01CNENCYUc1WlFOdmRXbEVNZGU5YllMOF9GSlB2aF9YS2lhLTlwdlBjT0FF?oc=5",
+    "original_report_ref": "Avengers: Doomsday Box Office Collection: Marvel Blockbuster Hits \u20b9471.20 Crore Nett In India After Second Weekend, Race To Beat Spider-Man: Brand New Day\u2019s Record Still On - Howl.Link",
+    "published_at": "2026-12-28T09:22:23+00:00",
+    "retrieved_at": "2026-12-28T10:49:27.713227+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "39e4ef58-f902-4121-b7db-03a2d50f46eb",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1520,26 +1600,6 @@
     "revision_number": 1
   },
   {
-    "id": "d33f530d-d94c-44ca-8743-72e451f9e081",
-    "movie_id": "22a40d50-b431-475e-8734-4ee187549f60",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "WORLDWIDE_GROSS",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-11-27",
-    "amount_inr_crores": "2152.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1RTnlJWFlKeEY0bm1TM0p0cDc1UnE2OEhPV2JkTk5DaHlET1hmcnBiN1FSNjBKMXg4TzYxY0s5Wk0zTUdKN3V5ekF5YzMtTUpPR2lJOTVRb1JoT0RZUnRnSDhB?oc=5",
-    "original_report_ref": "Telugu Cinema 2026 Box Office Review: A \u20b92,152 Crore Market Without a Single \u20b9350 Crore Worldwide Grosser Yet Just 4% of Releases Account for 54% of Its Business - IMDb",
-    "published_at": "2026-11-27T13:18:10+00:00",
-    "retrieved_at": "2026-11-27T17:25:32.544803+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "35a3e408-9231-493d-b885-c7bcce89e117",
     "movie_id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1557,66 +1617,6 @@
     "original_report_ref": "OM Box Office Collection Day 7: Dhanush And Mammootty's Film Crosses \u20b9111 Crore Worldwide, Week 1 Report - Filmibeat",
     "published_at": "2026-11-27T03:42:21+00:00",
     "retrieved_at": "2026-11-27T17:25:32.543652+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "da6b6bab-4a7b-42a5-a7d5-e1ac874c0a28",
-    "movie_id": "ddf78ea2-e722-4200-bc45-5dfcdecdc42b",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-11-27",
-    "amount_inr_crores": "5308.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNS2tmNVYzX1N4ZUlKT2NfZno5aHNwb0h2M0JtMHVYQnJSMWlCN0stUWlkZlNGcUVKaWM4VG5hT2puSGpTT0pMcTJkWDFieHNkMHZWdHYyX0VUU3Bab0xjVEE1V1d1aExNV0NFTzlkUlBQZjhOeEg4RW93UDA4N09xeF9CcEJVdEZpWmx2dERFdXNlc2xPNmloMVRhMWExb05XOEgybDB1VG5YMUpJaFc4ZDk0SHF1QVowNGQ1NjFsRkpKQTAwU3BCOF9TRWRad2JhQTFLdG9QZEozdlMxeUlWQWpiMU4yWGpEM2RWTjZMN1pkT05FVVJkaDc1R25LM21kWXhyb3BQNjNXaVlPYjRmUVUzeWczekZtdmc?oc=5",
-    "original_report_ref": "South Indian Box Office 2026: Telugu Leads the \u20b95,308 Crore Net Market but Kollywood Generates Nearly 10 Times Tollywood's Cross-Language Business Within South India - Sacnilk",
-    "published_at": "2026-11-27T12:06:44+00:00",
-    "retrieved_at": "2026-11-27T17:25:32.537979+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "a78dde1f-155f-461f-932c-fadebd133e73",
-    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "WORLDWIDE_GROSS",
-    "period_type": "DAILY",
-    "day_number": 22,
-    "reporting_date": "2026-11-27",
-    "amount_inr_crores": "781.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5xVlpGU1lIdzZuRmVtQUtyN19GdVJYaHlsRUxoSjJrNXgyS1dnRDhLTURBeUVTLXpxcUhB?oc=5",
-    "original_report_ref": "Ramayana Box Office Day 22: After 3Rd Week, Ranbir Kapoor And Yash's Epic Stands At Rs 781 Crore Hindi, Rs 1019 Crore India Nett And Rs 1735 Crore Worldwide - Howl.Link",
-    "published_at": "2026-11-27T09:01:37+00:00",
-    "retrieved_at": "2026-11-27T17:25:32.540026+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "4d98b846-bd83-49da-8c5c-b5d0cdb90c82",
-    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 22,
-    "reporting_date": "2026-11-27",
-    "amount_inr_crores": "781.7600",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FczJBOEp2QUt3Y3A1MDhWZDZrRm1NN1R1c1IzMjBOa0xfTkp5X3pfdDZ0c193Wm5COF9Z?oc=5",
-    "original_report_ref": "Ramayana Box Office Collection Day 22: \u20b9781.76 Crore; Week 3 Ends at \u20b989.68 Crore - CineInfinity - Howl.Link",
-    "published_at": "2026-11-27T09:47:39+00:00",
-    "retrieved_at": "2026-11-27T17:25:32.541079+00:00",
     "revision_number": 1
   }
 ]

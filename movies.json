@@ -42,6 +42,20 @@
     "is_monitored": true
   },
   {
+    "id": "cd741549-1c86-432f-ae39-6ba492ab0de1",
+    "tmdb_id": null,
+    "title": "Garcia Theaters",
+    "original_title": null,
+    "primary_language": "Malayalam",
+    "languages": [
+      "Malayalam"
+    ],
+    "release_date": "2026-12-17",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "beb55751-0a5f-41da-a4c9-75608edbbb1e",
     "tmdb_id": null,
     "title": "Governor: The Silent Saviour",
@@ -147,6 +161,20 @@
     "primary_language": "Hindi",
     "languages": [
       "Hindi"
+    ],
+    "release_date": "2026-11-27",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "663010da-f695-4a8a-b710-a3bf36ba6b32",
+    "tmdb_id": null,
+    "title": "Enemy of the Smuggler",
+    "original_title": null,
+    "primary_language": "Tamil",
+    "languages": [
+      "Tamil"
     ],
     "release_date": "2026-11-27",
     "poster_path": null,
@@ -714,6 +742,20 @@
     "is_monitored": true
   },
   {
+    "id": "8574d256-0627-4fb6-b260-952f3b4fed85",
+    "tmdb_id": null,
+    "title": "Irandu Vaanam Opening Weekend",
+    "original_title": null,
+    "primary_language": "Tamil",
+    "languages": [
+      "Tamil"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "22a40d50-b431-475e-8734-4ee187549f60",
     "tmdb_id": null,
     "title": "Telugu Cinema 2026",
@@ -759,6 +801,20 @@
     "id": "a08ff48c-7a5c-4edb-97ec-3571b815de89",
     "tmdb_id": null,
     "title": "Reality",
+    "original_title": null,
+    "primary_language": "Telugu",
+    "languages": [
+      "Telugu"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "559fec3e-985f-4bba-b266-11fc694c05d7",
+    "tmdb_id": null,
+    "title": "Dada",
     "original_title": null,
     "primary_language": "Telugu",
     "languages": [
