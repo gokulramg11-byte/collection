@@ -1,5 +1,37 @@
 [
   {
+    "id": "a8461c0a-67b8-48b6-a22d-db492a395467",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 4,
+    "reporting_date": "2026-12-29",
+    "reconciled_amount_inr_crores": "40.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "1a4ac7cf-12f8-4cee-8722-287b4fb1bc92"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "3c5497cd-906d-4b69-a5c9-b3ecdfd20087",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 12,
+    "reporting_date": "2026-12-29",
+    "reconciled_amount_inr_crores": "10.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "7481fa30-3df6-4a29-934c-1abd9eef80cd"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
     "id": "4546aa42-dd35-4b82-bad6-1b2f73e453ff",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "metric": "INDIA_NET",
@@ -16,6 +48,22 @@
     "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
   },
   {
+    "id": "ebcd8b68-3548-4a3a-a6f1-0c74991bf6d7",
+    "movie_id": "343e00f8-aaf7-407b-8e58-5d0c4afee73a",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-28",
+    "reconciled_amount_inr_crores": "300.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "17f414f3-bd4c-419d-ad9c-f482a5e959a4"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
     "id": "6926290c-3d43-45a3-b59d-283a11cf1e76",
     "movie_id": "559fec3e-985f-4bba-b266-11fc694c05d7",
     "metric": "INDIA_NET",
@@ -28,6 +76,22 @@
     "conflict_details": null,
     "supporting_report_ids": [
       "45229f36-c72b-472a-bd52-441b154b5f72"
+    ],
+    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
+  },
+  {
+    "id": "8993bb11-f64d-44c5-9e9f-0ac8d6fc8a02",
+    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-28",
+    "reconciled_amount_inr_crores": "10.0000",
+    "confidence_status": "ESTIMATE",
+    "has_conflict": false,
+    "conflict_details": null,
+    "supporting_report_ids": [
+      "6eca8dc3-5b2c-4799-bdc6-b6942b0955b6"
     ],
     "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
   },
@@ -1212,22 +1276,6 @@
     "conflict_details": null,
     "supporting_report_ids": [
       "39aa9b51-a0b2-4caf-929f-c3ceaf9c9a0e"
-    ],
-    "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
-  },
-  {
-    "id": "72bb64d1-7f35-4d11-aa98-4f8e8811c7c5",
-    "movie_id": "ae142abb-13a9-443d-806b-c4a32aaf6f79",
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 1,
-    "reporting_date": "2026-11-28",
-    "reconciled_amount_inr_crores": "4.0000",
-    "confidence_status": "ESTIMATE",
-    "has_conflict": false,
-    "conflict_details": null,
-    "supporting_report_ids": [
-      "dbe7a2be-aaac-4160-a905-b10707ee1949"
     ],
     "methodology_note": "Selected Google News & Permitted Trade RSS (ESTIMATE) out of 1 source(s); compatible metric/period only, no averaging."
   },

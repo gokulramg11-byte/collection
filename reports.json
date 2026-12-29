@@ -1,5 +1,45 @@
 [
   {
+    "id": "1a4ac7cf-12f8-4cee-8722-287b4fb1bc92",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 4,
+    "reporting_date": "2026-12-29",
+    "amount_inr_crores": "40.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWmoya1plUnFZLVdYUGdRNnhZc2VmcTVQV2pzMk5hd2RYTWhPTUtDZjA5MFBRRUZPZlRkLXJ5NXowbkdkTFh1UzVBMDBpclYxd0lzbzA2RloxOUc3R1V3am9WX3BGd3RaTjdZMkItMEpYdVVrZUZjV0EzY0xNNTJzUzYyc0E3X2RZaktnMXB5RVJ6UGdqTEdSeGpZMjFHdzZlN21CUGVuRjVqcjJ1WlNVZjZDZ1dIS3c5QlhxcEppMktCdmVwYmpvQXc3dFF2UkdEcUI3U0hhdnhCTXJGNUNBSHRuejFNWVNn?oc=5",
+    "original_report_ref": "Irandu Vaanam Box Office Collection Day 4: Vishnu Vishal And Mamitha Baiju's Film Nears \u20b940 Crore Worldwide - Filmibeat",
+    "published_at": "2026-12-29T03:22:22+00:00",
+    "retrieved_at": "2026-12-29T10:24:41.558452+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "7481fa30-3df6-4a29-934c-1abd9eef80cd",
+    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 12,
+    "reporting_date": "2026-12-29",
+    "amount_inr_crores": "10.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxORURYQzR0djd1TWZOU2ZlWVRPc0hFZWJyVThJd3hLaUQ3cEp1S0s5TU12NURsNHFLQzlsR3VncjRIX2szZngxSnJPOGd4UjFGVWkyMFZDajlzaUpfeFFEQUhjVDljWFRFTXBhbzMxU0dFRUthNlNjbllJSGwxNVBOV0JGV0pGZHpxZGhkam1ldExVQnVGYUlwN0xHb2JLUDdPV0M5Z3JpMlR1UXp5cGhPWkp5ZHZTWnRXOFdSWVpvQkxhYi1ucHUzWXYtTV9GLU5fdTc0czcxeG5jSVdrblIyS2ZyV3Jld1kyNkZjNHhmX08xZThETDczdEdJNy1zRmlEa3VfTTVaVkczQnZPUzlPcEpKUXZqeVVlMGF2bFQ3TE1XSHp6NlVrUHJtU0lXRUhxSWRZMkJDMURRTTVTNFk3cFVoM2g4bFJDdG4wRE1EVlQzSEtwT3dsa2hTYnBtcWlVRno0R1dlRGRaSEHSAfACQVVfeXFMTWdtazVXbl82Ym9nckgyWmJnWUxlVE9jcHNsTFR4eFB6Y2JsWkxZMDdxTnJxZ3U1TWVWWmVHU213WUVoemhMbGxRcVpNNW1FaHhMY1dfTk1kcVEtbk9vbVN6eVFEY0dSSjVseGRPRjVWZlFHV1JIUlp4aFY1X0ZyUExJbEtRMWVBQURiUmh4NmoxSUUwNGVsc2VfcDQzY3R3UEY2WVVJY3dVa3pTVi0tVGhIM04wcVQwSXk1eXdmYm9ZQ3VZbGtERElYNUJ2Uy1MTFp4OV93MjB4M05XRXpNUWdPb2NkWHlqTl9SZ2lrbko1bjZoeHhTVVQzaGJKcFExVE5JZ0RfYURkOXRNOERhaURtYjk1bUlQNG5rLWVEeXRDaXUxb0o1aV8tTXo3Z0ZMZUpUcEZGektSZTNsZ3Q0M3pIM1BQdEFLTjFOYjlaMGZKbzk5WC1QQkpfeXg2ODUzend6TC1lenlTdzlnbFhOeUM?oc=5",
+    "original_report_ref": "\u2018Avengers: Doomsday\u2019 box office collection Day 12: Marvel blockbuster's earnings fall under Rs 10 crore o - The Times of India",
+    "published_at": "2026-12-29T01:50:00+00:00",
+    "retrieved_at": "2026-12-29T10:24:41.548562+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "288c68df-d3ec-4606-8afb-9ecb02933588",
     "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -20,6 +60,26 @@
     "revision_number": 1
   },
   {
+    "id": "17f414f3-bd4c-419d-ad9c-f482a5e959a4",
+    "movie_id": "343e00f8-aaf7-407b-8e58-5d0c4afee73a",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "300.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONFdwSGx4M3luZ05CdlVvNEwxSlNjYzFJZ3NRMWptX21tdUVFSEYydUNudkhvc293TC1rYzJhYUhqRWFWdjBCc3JObkpiaWlZYVI2UExRSDlKOTNodnUtc1A3aXNPblNzZVhrZ2lWNDUyQ1VSTTVYekp4OUJCdkdTOXpKLV9iOGJLcTlScFNBUWp2SkJJZkRYYklnWTVJNk1hZFN6RnFhOTJPUU1Rd2lqRjdxdEJ3bkdoQ2xqZnFDaHREWUtLdEZfQl95WXBZb2xDeHdINEJYWU9nbExvNlF6TGtfMmd0aWhaU2ctc1BZVW85NUXSAfoBQVVfeXFMUHRkQWV2azE0UTBHNlBPcjBRRjNFYi1GUDhlS0tmZWcyMDZVdC0yTmxFelBuOE9pNTI3dTItaEczdnQ0RDZLYXJ4V2pVTmdveUt0eVA3ZExyRjdKQUVOYi05bHVjLWJUWVZhSThkR2lGZWJfaVdKYnVJZUhmTzNoQzBtS0FLcVJQWXlWbm9ZX2RZeE5GdjVtTU90VGNyN3dLMGNUZHhfcXJfOGRWSTJlVmJDcFRfYzhNRF9rYWtaN3k2aFIyVlVwSlVudnkzRzlncTJwRlMyYnp6dV9QbzVSWmVjT2J6SXZneEZMMHB3RWNNeFBFS2RCekZsZw?oc=5",
+    "original_report_ref": "SRK vs Hollywood Box Office: King\u2019s \u20b9300 cr haul to clash with Jumanji 3 in year-end race - The Financial Express",
+    "published_at": "2026-12-28T11:35:24+00:00",
+    "retrieved_at": "2026-12-29T10:24:41.551619+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "45229f36-c72b-472a-bd52-441b154b5f72",
     "movie_id": "559fec3e-985f-4bba-b266-11fc694c05d7",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -37,6 +97,26 @@
     "original_report_ref": "Dada Box Office Day 4: Balakrishna Film Falls to Rs 2.60 Cr - TechnoSports Media Group",
     "published_at": "2026-12-28T10:20:56+00:00",
     "retrieved_at": "2026-12-28T10:49:27.720149+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "6eca8dc3-5b2c-4799-bdc6-b6942b0955b6",
+    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2026-12-28",
+    "amount_inr_crores": "10.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnJnQTNDZHFxQ3NwZmdQaXRrZkl0ZEI5c08tVnJ0Xy1wblVSWndaUEZndjFLZmhqeXVMdlVEZ2xEbVlWUldZLUVPWW9RcjIzZXFJRllUM0p6TTlCUjdKVE9LRUV2b3BoTE9ORHFkTWlqNFdxVlNjVk9Odk9fa2JkRTFNQlVjYXVTTVRtbWFjUDNFTmYxeDNRanhwT2hNQ3k5T3cyNWxEY0lNakIzOXY0Y2FjWmlVX3R3Z19uaEdLX00tVkpLRkF4Q2xYS1BPREhMa1RJTg?oc=5",
+    "original_report_ref": "Athimanoharam Box Office Collection Day 1: Mohanlal's Film Nears \u20b910 Crore India Net, Records 75% Occupancy - Filmibeat",
+    "published_at": "2026-12-28T09:00:07+00:00",
+    "retrieved_at": "2026-12-29T10:24:41.544289+00:00",
     "revision_number": 1
   },
   {
@@ -1577,26 +1657,6 @@
     "original_report_ref": "Ramayana Box Office Collection Day 24: \u20b9796.07 Crore; Nears \u20b9800 Crore! - CineInfinity - Howl.Link",
     "published_at": "2026-11-29T09:20:12+00:00",
     "retrieved_at": "2026-11-29T11:28:14.002314+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "dbe7a2be-aaac-4160-a905-b10707ee1949",
-    "movie_id": "ae142abb-13a9-443d-806b-c4a32aaf6f79",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 1,
-    "reporting_date": "2026-11-28",
-    "amount_inr_crores": "4.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40QVlPU2k5cEdoZnU0ZE9aOVNzMHBqYUh4RVdNN21tN0lFV2NSMGRJNFR1S055a3RpT0hkSHhRQnVpVmVtME9wMGt3X2lZU2ZKbWVvVkltUWNuTVgzMjBlSVBFTGw?oc=5",
-    "original_report_ref": "Yeh Prem Mol Liya Box Office Day 1: Opens At \u20b94 Crore - Jay-Ho!",
-    "published_at": "2026-11-28T13:01:42+00:00",
-    "retrieved_at": "2026-11-30T12:54:31.569878+00:00",
     "revision_number": 1
   },
   {

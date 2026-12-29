@@ -126,6 +126,20 @@
     "is_monitored": true
   },
   {
+    "id": "d4045a40-f27c-4229-a02b-0ab492f6f288",
+    "tmdb_id": null,
+    "title": "Srimathi",
+    "original_title": null,
+    "primary_language": "Telugu",
+    "languages": [
+      "Telugu"
+    ],
+    "release_date": "2026-12-04",
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "edc32af7-c85e-477f-969d-d0da78ec85ed",
     "tmdb_id": null,
     "title": "Flying Tigers",
@@ -518,6 +532,20 @@
     "is_monitored": true
   },
   {
+    "id": "343e00f8-aaf7-407b-8e58-5d0c4afee73a",
+    "tmdb_id": null,
+    "title": "SRK vs Hollywood",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -815,6 +843,20 @@
     "id": "559fec3e-985f-4bba-b266-11fc694c05d7",
     "tmdb_id": null,
     "title": "Dada",
+    "original_title": null,
+    "primary_language": "Telugu",
+    "languages": [
+      "Telugu"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "tmdb_id": null,
+    "title": "Irandu Vaanam",
     "original_title": null,
     "primary_language": "Telugu",
     "languages": [
