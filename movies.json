@@ -546,6 +546,20 @@
     "is_monitored": true
   },
   {
+    "id": "914888e1-2be8-4560-ad5a-3a0247aad5b6",
+    "tmdb_id": null,
+    "title": "Hollywood's",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
@@ -714,6 +728,20 @@
     "is_monitored": true
   },
   {
+    "id": "164b7ee3-791d-4bf6-bd8a-4e10338008d2",
+    "tmdb_id": null,
+    "title": "Yash's Ramayana and Toxic Account for 35% of Kannada",
+    "original_title": null,
+    "primary_language": "Hindi",
+    "languages": [
+      "Hindi"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "1bf2d4f5-327b-49ba-b5cb-a61c7fd604d8",
     "tmdb_id": null,
     "title": "Ramayana Set to Become the First Kannada-Dubbed Film to Gross \u20b9100 Crore at the",
@@ -773,6 +801,20 @@
     "id": "8574d256-0627-4fb6-b260-952f3b4fed85",
     "tmdb_id": null,
     "title": "Irandu Vaanam Opening Weekend",
+    "original_title": null,
+    "primary_language": "Tamil",
+    "languages": [
+      "Tamil"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
+    "id": "82ac1cb7-3e66-4f14-a93f-30f2c1739890",
+    "tmdb_id": null,
+    "title": "Irandu Vaanam Crosses Rs 62 Crore in Six Days at the Indian",
     "original_title": null,
     "primary_language": "Tamil",
     "languages": [
