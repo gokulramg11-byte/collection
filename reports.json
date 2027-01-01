@@ -1,5 +1,145 @@
 [
   {
+    "id": "ea9389a6-d6d9-4f8d-ab21-9ec47e9c4c81",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 7,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "91.5000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVVkxeFVqejJUYXg0dExWbFRwSTlId1JGcUJCYTdBNThkZWQ5S210b19sWTlFRjdfQmo4R3ZFZ25SeVdrcHRRZjBqY191d3poTGVJZDNBLW1kSDk0dFIwZUpVd2FHQVpHNTlkTjBGcDIyV1VKU2hiU2plMEZJenpjalVMcDkxSFNaZFR0b0pMWWlCVWNuNWc?oc=5",
+    "original_report_ref": "Irandu Vaanam Box Office Collection Day 7: Film Continues Its Impressive Run, Collects Rs 91.50 Crore Worldwide - NDTV Profit",
+    "published_at": "2027-01-01T04:13:06+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.761038+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "3b1964b9-c62a-46bf-8943-fc1ad7aa03c2",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "WORLDWIDE_GROSS",
+    "period_type": "DAILY",
+    "day_number": 7,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "92.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPeGMyc0xtSGxQaDEwTWtoY25JdFJDN0VmeUFyRUlYd0lvS294dXBrVnBIcnlfTFg2M3VfWjE1OVpLQzUycEx4ZkhDS0drZ1M3bTUwbzN4ZTJ1aW1FQXIwZ1BNYWtrSmhIX3dkaWJrWXJrWUFsWUh1T2oySllVcDM2MFk1WVk5amo5d19Ta29uR3B5aXR4YTFxb3JObGJXQko3V25TWU1PZVRMMU9Ic092WlFjZWJzakI5bTJrNTdJOUd1YkZWaGVNX3JQR0VEc1JwdmtONUo1NDZvUktvdlBpejJHcC1pd09f?oc=5",
+    "original_report_ref": "Irandu Vaanam Box Office Collection Day 7: Vishnu Vishal And Mamitha Baiju's Film Nears \u20b992 Crore Worldwide - Filmibeat",
+    "published_at": "2027-01-01T05:29:55+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.762722+00:00",
+    "revision_number": 2
+  },
+  {
+    "id": "35ff048c-caaa-411a-a462-8e9c0a9e6111",
+    "movie_id": "07c5819c-1e94-455e-9359-703e4e6cf2e1",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "210.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSk9hcjlfcVpyZ0lVZ3pKSnQ1X2xMcUdmVzRSZWlYNWRVNnFKbnRXdDdhb2dVQVNLNTJhYWhfclFlazRIMTUwNk9qaWtWX3JBYnFhMlhDVEh1ekVyby0xYmVlRmV1eGNpWDM4Qk5HWEQ3dzJrLU5selNrTlNISVJ6aFZ0ejdVa2lCX0RmWGkyZzJ2NDM3d1BTRTlHTFBnRFpSZkxxMzRLM0NabV9sTVV5c2FMTnlvRGdhQVpFQVJlQnY4azdHbF9TZVBtZ00wb0tOTXphVVE0dmVyMFA5djlnTlpaTU45cWxodGNFai1qVXdWNjF3bVliQXpDaTVybEVsQlc3YmVn0gGLAkFVX3lxTFB5VndDcllYcldDc3IxeUVGMVltTHUxczFWb3ZmNHhJZnFkUWFLY3ZBVE1DUkxFSUlyUTdaVTdPUUpmQUZXdDRpSS1Dd202WkJ1NFdHaU5ielRpVW1taGwxUDlJVEpJc1BkOFZZTHNhZ3NWNHdHTzVXVUNfQzJDQUE0cEF6VXlJYjNiRklrazh0V042MVd4Ym5JdFlqcTZabWNYQlZlbHdOMnhzdHE5V083TElHN0tfSGNyd1A3bF8wSDN1LWVfaUpibzFYTi1jaEVubGNwNl80MTZMWXVYT0MzWDJtcFZNeFAyeHQxZkRMUjY0RUVPTlpCOVgxTXg3WkdXQVNMRC1rajM5bw?oc=5",
+    "original_report_ref": "King Opening Week Box Office Collections: Shah Rukh Khan-led action thriller collects Rs 210 crore in 8 days in India - Pinkvilla",
+    "published_at": "2027-01-01T07:11:00+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.750837+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "3cbe2c50-e3d2-4ad1-8275-5373f270dc21",
+    "movie_id": "1177e4c6-a6c2-4cbd-a9fa-3fc565f72350",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": 1,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "8.5000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQV0VmcjJTdDNFR255MV9LVkhXeWRzSXl5OW9yaG9hWC1CMHF5d25YVlZnN1M4QUN4cG5nc0hzT002aC1zTjRhRldzR1ZqMHp5R19rUkJpQXpwWjgwM3FFT2xPRGxPRC1XdnJ3VExpNF9YVE9RQzJWcGFQekJBQUVSSGx0SkZaOFV4TTFja2s0S2JNdlZLRGF0WjJIZjQ2T3UyYnlYcUtPcUx2MmRiNXVKa0NfUS1uSlhmUDlFc3Q3VmZuV2YzOVJUVHhwVXhwUF9HRjF5UDBGaTF1eXRnVEw4cUplRGdrMmYtWkJCOVpzN1V6b19CNFZwNmJ6bDB1LVlNckHSAYcCQVVfeXFMUHZWbVRrelJSWXZOT3NXVndpMjI5Mjk5eGRWeTd1UXJVS0VFczhObEUzOG56bDFPUlZGM1lCSjRWTHFNVXVWd2FjSGxNWHJ2ZDVKNHhCQUJnOWZZZnNDRjZVZnV1VDlCWFJDUmo0OXVFZ05FWl9fT0RBU2w2U2F2SnRUamNreXVyNkxMaWFDRTlfN25hWjEwWk91U041ZVNOUW5sOVNqQVJrXzRubzJnZ0p0d1RVOG10OUN6WGFRMVp6dFR2SE5NSkZXdVlmSEU0NEFMSnJldXEtRF9oNUQ1bzlGay04cVFhWE9xc1ZfV1NQTjUxdEZaaTJwTHFoanZwdUJxc204a1E?oc=5",
+    "original_report_ref": "Jumanji Open World Opening Day Box Office: Dwayne Johnson starrer takes SOLID start, grosses Rs 8.50 crore on Day 1 - Pinkvilla",
+    "published_at": "2027-01-01T07:45:18+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.748830+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "a0870a11-8cce-4754-bf9c-842f7ad364f8",
+    "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "1800.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNk5LLXlXYTg3cTNsZ1FEWnAyckROMzJjMy1EcHBVLTNhdDAtUmNGMlZnV3NWVzFvUTRoODdjYzdMdFlxMERacXROUVJ4aG1WS2V2THJWNzQyakpiQWdSWUV3aDhLOUJWSE9GWlowT0R5RXEzZUFFcFE1OV9OeUFwY1JxZ3JqSXBwSmhTdktmN3l4RXYwbGxwQXRVa1BWYVhudDl2ZlVvWlg0SVJhcXdlZzQzVG5pUFFPdGVSc3o1akM3V0VYd0RnZFNQVjE2blRrU29KclgyTWI0NXRrd2luYXVKODVtTVJGNXYzQUlaVWNobmdR0gH6AUFVX3lxTFBORU1YZkFoS21QV25IRFdPRVNqaVZnNE5abEtuZkJtMmlPcFlQVENYYlk0WEs1WkJSa1RXU3pUUzZCYUdGREJSc0RpQ08tTmtxQnE4TGRlSGhXZzFVdndSQW1Dd3ItaU1YS1pDYWw1LVd4SHM1TEdvSzYzVl81M1R3NElDR21RYXFRX25LS3pUVnQwOXFSV0tDTHFmanNMNmxsaXhZSWxqSFNRQXNkQzU5STRfc0tQbDJkcEZQcFZVZ0hhaUtDalBpY3lwSGMyT20zOGdJaHZzT0dpeDh6RTBMcnFHLWZ6OER4dFB2VUo1RExOMGJzaTdwaEE?oc=5",
+    "original_report_ref": "Hollywood box office in India crosses Rs 1,800 crore in 2026, Spider-Man and Avengers drive over half the b... - Firstpost",
+    "published_at": "2027-01-01T06:31:38+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.757099+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "36ec5d4f-b6c4-432e-b108-98a85cb837cc",
+    "movie_id": "d4053579-8a2c-4910-a02e-b80fda3fcca6",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "78.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTUcxMEJRZ1M5ZXRKZXptdDU5bllJQl9pTjBvM19iT0t3ZVlwcThUNGwxOWJXcVpBR0NBMk5tRklWTHNrSklMa2psX09oNWlFWnNERDB4UXVGYjZJbDBsNkJVcTFWQ3k1Rlp1bmFhYU42eU9KOEExQUtnNHZWYWdEZlFCaFYxWkJhaF8zZURaN1JtTG1wekpoQ2UxVGMtNTBFVHAxY2lKd0xLV09fS09YaTlYQWFhQ2YwcnozUUI1b1QyTVh5NnZkUkU5amZadUY5VXFlYkJVLU9sdlFNajI2amFRbFZtTGpDNnRVb3BoRnJHZ0lRTUVKVWVCdFV6eTNzTmhfNXhMclgxUEVQX0o3R2N6MThRSlc3bkd6Y2x30gGjAkFVX3lxTE9Lel9jS3VIS0NVNk13VWhLMW5BU1B5S0FTcF9iQVlmWlc1TGI1S0RBa2kwQlFXMjNwbzB4Vzdaa2VZWXZIV1hKUkZBSHUtM0szVDE4ZEVOSmpYRHJsbDhxXzNLWU5jZ3g1d0FoaVlDUk11el9nRG04d28xTFNBUlZNVkYtdEVKSDM4QTh4S1dDTFBGMzJvV0t2TnFob2czUVFyUUpnMkpfcmhZZDg5bmljbVRIUzZIdV84dkoyaVZhNjJhc05paTVUY3FkOEVDcVExbWp5SmlGTnZSYnNYTEc1eXBONi00dGI1TC1HWFFvTS1HTmM0OFJURXZlNDJ3bzdPTGNiOGtlSk9MVGJyRWdVTjhMSnN2NTJhaVBlZmZkU25tNA?oc=5",
+    "original_report_ref": "Irandu Vaanam Opening Week India Box Office: Vishnu Vishal and Mamitha Baiju starrer refuses to slow down, grosses Rs 78 crore in 7 days - Pinkvilla",
+    "published_at": "2027-01-01T07:29:33+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.746499+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "250c9337-fbd9-4d95-a2f9-0aa38af09b21",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-31",
+    "amount_inr_crores": "62.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOWkNKQmFzWDhISmZNWGNRUDFyVkJkT0QzVVVxRFlhQmkzaEZSWHNMQ2FYMVpTSUluUTNTaHZQRjRXbzhTUGNFWDNpTjlVNWtzek81NmM2aWxXTEI1T1VaZUx6SmpjRFBWYnpUWjVSQjd3T0FWVWlXYzQxZExlWVZXQUdEMzl5YUNOc1M2QXB2YkFLWWdVaFBBRkNZSGxyRjB3ZXZfTDItdzNjN3QyVWdWQm9raUZpRlJra0d2U0JMNDdqY1Ytd3BCYm8xbjh4a2VvQm9WMzVHRDdwOFNJZlppWkN5QmxUelZtRndvQTZobTVPZnVQeGhJSzJZY0Q4dkhRVzVnanZ4QWJrVGpleEpjQ1BGT1JESjZ6QXFaeUxMNFRYNkstTDRMR9IBrgJBVV95cUxNbjF0NGJsSGpyb2xHeVEzWlNzVTNwTlV3ejU1YU9vdl90OW9GNEhFamRPazh0Vzc0Nl9KdV9VajJwRUFMTWlwUlV3Snk1QnFrLTNRSDQtUzVlNUdWZUp1akNfTlJ5N0pqdE15Y3YyLWtDVjE5bHN0ZGJfbm5mcnRGSEhvV1ZCeXlsczkzSXludnA0SHlyMXh6czF5Wjh3WnJIQXBlaTYtMWxyMGludEVNdS0zR0hwN1A5NlVXM3djUDFNcVU4ZW5KTmVuTks1ejh4Z3V1T1BYWDF4cm1EeWYzRU9QM2l5UmxaTXAzUlF1N21LWFpnd1JWbUtVQmNoV0V5eDlvQnUzTTM1dHYtTHpnS0x1aE9EMkxhQkFrWWZhbm9Mb3RjRFFldGpIcXdEQQ?oc=5",
+    "original_report_ref": "Irandu Vaanam India Box Office: Vishnu Vishal and Mamitha Baiju starrer sci-fi romantic drama continues DREAM RUN, smashes Rs 62 crore in 6 days - Pinkvilla",
+    "published_at": "2026-12-31T07:29:09+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.755567+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "be506350-de95-4d72-ac2f-8bc6c9fc2621",
     "movie_id": "82ac1cb7-3e66-4f14-a93f-30f2c1739890",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -17,6 +157,26 @@
     "original_report_ref": "Irandu Vaanam Crosses Rs 62 Crore in Six Days at the Indian Box Office - TechnoSports Media Group",
     "published_at": "2026-12-31T09:43:36+00:00",
     "retrieved_at": "2026-12-31T10:09:44.556851+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "93aa40cf-4f9f-4c18-8bd3-981a50f52b3c",
+    "movie_id": "98828269-f951-4a00-ad90-88f33f86605b",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2026-12-31",
+    "amount_inr_crores": "526.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNMUl3MmZSOVB4bWVfeVRxbHBBdmY0MXN5X2hiczA1a3lZNVNqM3VmQnUwdjV0dDBPQ0huNWpFeDk2bEV4a3duSnNNRTRPeUFtYUM0TDBzdnQxYmJGMm54TUZGS1dUWVNtbTh3aUN6M2xxZ1Y3bkU3cjlKcVZVdlJmVkR2aUdhVW1neVh4cmVFVC1jR0E3c042SlBrM3htV015alNFZHpyMFB2OHFEbG01YV9ldlBjREc3cHRjTVhmdmxpRDh3amh5ZGtzU3lzeFBYb3U0UVRXV2c2N3NJbURCM3hreTh4aThjSmJmTVJuNHVkWlJGVzRBaUsyTkl3UE9QTG9sMkxPNDNUME01LWlNUF9EUktVMEVKTHlGYWVkSVg0QnE3OEQw0gGsAkFVX3lxTE1haHRsNXBVa29BWmw1TU5nOXhSaDJaa0dKeGF3dEV5UlhsOEZsQjNSdk5ZeWpsUkNELXQtZU9fc2RUZkZqcTJBTDNQRTZlTlZSNDVUZFhNLVlFQVB3cTREMG5KQzRNdUEzd3VlaVdGRFhxZkdidzZtTDRyVG5yY0tmQmR0N2Z2YXpFekdCNXdmc1lVbTZubHFfWmJnSGQxUkJVUEQxaFg3U04xazVLOTBLY3hzbG92NmJFRTBxUGhzTThZTWJkTy1iUlZQWGg5eGJRdDlOSC1WRmZKVGZ5dlJjQ24yNUxlY200WDk4WEgxTXF3UjBHbW9fWngxRU5DaHhjYlUtSnIwQWw1Nzh6U2h1QUFKUFdxWGstN1NpRlllOUg4cHZKVm5hMUZQbw?oc=5",
+    "original_report_ref": "Top 10 Highest-Grossing Tamil Films of 2026 at Indian Box Office: Jailer 2 secures throne with Rs 526 crore, Jana Nayagan, Karuppu & others follow - Pinkvilla",
+    "published_at": "2026-12-31T12:00:26+00:00",
+    "retrieved_at": "2027-01-01T10:39:55.753934+00:00",
     "revision_number": 1
   },
   {
@@ -240,26 +400,6 @@
     "revision_number": 1
   },
   {
-    "id": "288c68df-d3ec-4606-8afb-9ecb02933588",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "CUMULATIVE",
-    "day_number": null,
-    "reporting_date": "2026-12-28",
-    "amount_inr_crores": "150.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE84dHFPOXBKMWVYaEJPSks1dUxqOUV6QUwyaUtBU0xOSTRZbEM1ck5lOU9RcW0yWWdKd3ZN?oc=5",
-    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor Starrer Heading For \u20b9150 Crore Nett Lifetime Total, Emerges A Super Hit With Exceptional Trending - Howl.Link",
-    "published_at": "2026-12-28T08:50:34+00:00",
-    "retrieved_at": "2026-12-28T10:49:27.717015+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "17f414f3-bd4c-419d-ad9c-f482a5e959a4",
     "movie_id": "343e00f8-aaf7-407b-8e58-5d0c4afee73a",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -300,26 +440,6 @@
     "revision_number": 1
   },
   {
-    "id": "6eca8dc3-5b2c-4799-bdc6-b6942b0955b6",
-    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 1,
-    "reporting_date": "2026-12-28",
-    "amount_inr_crores": "10.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnJnQTNDZHFxQ3NwZmdQaXRrZkl0ZEI5c08tVnJ0Xy1wblVSWndaUEZndjFLZmhqeXVMdlVEZ2xEbVlWUldZLUVPWW9RcjIzZXFJRllUM0p6TTlCUjdKVE9LRUV2b3BoTE9ORHFkTWlqNFdxVlNjVk9Odk9fa2JkRTFNQlVjYXVTTVRtbWFjUDNFTmYxeDNRanhwT2hNQ3k5T3cyNWxEY0lNakIzOXY0Y2FjWmlVX3R3Z19uaEdLX00tVkpLRkF4Q2xYS1BPREhMa1RJTg?oc=5",
-    "original_report_ref": "Athimanoharam Box Office Collection Day 1: Mohanlal's Film Nears \u20b910 Crore India Net, Records 75% Occupancy - Filmibeat",
-    "published_at": "2026-12-28T09:00:07+00:00",
-    "retrieved_at": "2026-12-29T10:24:41.544289+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "fc33a13e-6d68-4325-ab7c-ece16d852d8a",
     "movie_id": "8574d256-0627-4fb6-b260-952f3b4fed85",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -357,26 +477,6 @@
     "original_report_ref": "Avengers: Doomsday Box Office Collection: Marvel Blockbuster Hits \u20b9471.20 Crore Nett In India After Second Weekend, Race To Beat Spider-Man: Brand New Day\u2019s Record Still On - Howl.Link",
     "published_at": "2026-12-28T09:22:23+00:00",
     "retrieved_at": "2026-12-28T10:49:27.713227+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "39e4ef58-f902-4121-b7db-03a2d50f46eb",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-12-27",
-    "amount_inr_crores": "127.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUFRrVTlfbTBlT2hOelJBMWJQeDBGbDBiaFY3eXVULWRLWWg2ZG1PckdyNGctX0RtVUp6U0x5aG9rVklIeTNna0dIclhZNWlZNlI4cnh6YmdSNWQ0TDdNVnFsbC1zc054MFhEQmg5TjdsRWd3YUF3eGNVRkNlRHlQMExVeGZpWFBSQXpERzNHZHRGTjltZkp3M0V3aFBGN2tudjFHV0ZlbmhqcE9UdjBWc3pZaWRhOFdWUE5tWE16MTJ3RGNXZDBfZzYxWjBVUHViWEdmZzlTUVRuNkZnLWRkdE5SRFhXOGo4SkstanFrUWRmcWV0X1hDeVItNGI?oc=5",
-    "original_report_ref": "Eetha Box Office Collections: Shraddha Kapoor starrer holds well against King, collects Rs 127 crore in 23 days - Pinkvilla",
-    "published_at": "2026-12-27T06:49:46+00:00",
-    "retrieved_at": "2026-12-27T09:48:01.250557+00:00",
     "revision_number": 1
   },
   {
@@ -437,26 +537,6 @@
     "original_report_ref": "SRK vs Marvel Box Office: King nears Rs 200 cr amid Avengers Doomsday\u2019s 52% Christmas surge - The Financial Express",
     "published_at": "2026-12-26T06:12:57+00:00",
     "retrieved_at": "2026-12-26T09:24:32.301560+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "7a9db76c-47dd-4993-b5e8-d8633b2c4907",
-    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 2,
-    "reporting_date": "2026-12-26",
-    "amount_inr_crores": "40.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fRWVfZlV5bUF2LTNvWDZpWi1nR1g1OGtVU1hQRlotUktwdG5zMUpoRm9wQXI0dDNCcjlHbi13OHVoV1M3YWdleTdoSWNLVVhUNm1zLThtSXBUUmZxdkpqS25sVW5jTlByeE0yNHNYazNKdTY2U1FHY9IBgAFBVV95cUxPZWpKbl90TG5sOEhIZzloVGFKdHJuN250S1J3NjNjZ3cxSnB1V29WZVZMX2dBQUVfRVBURnBYT09PVzV0aUlJNkR2LS0ycGcwa1FLUk1tcHlRMElNeDBuNm9fem5abHNYb0FmSTEtRTluVHU2VnhHOWR2bmdDenhNeA?oc=5",
-    "original_report_ref": "Athimanoharam Box Office Day 2: Mohanlal\u2019s Film Races Past \u20b940 Cr, \u20b9100 Cr Is Just the Start - TrackTollywood",
-    "published_at": "2026-12-26T13:07:00+00:00",
-    "retrieved_at": "2026-12-27T09:48:01.241777+00:00",
     "revision_number": 1
   },
   {
@@ -540,26 +620,6 @@
     "revision_number": 1
   },
   {
-    "id": "6d8d91b6-aa82-41b4-b5c8-fe5c0dbc7937",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-12-25",
-    "amount_inr_crores": "24.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNTJsZTJBSllET2RoRTBuMmlXM3JBc1VuQ3V0VkhnZE5ydGJXTmJpMUVPWE1jMEtQQkh4Y2NRcEhjVm85bUNKbUZwT2V3TmQwTFp6U3dOUlZ4MFB0eUd6ckZpYWJ3dWlCejdLX1FzcW5iYkZxS1Rla2ZyYmpSRm5VTGFRUzM2Qmo3UGpfbGVQNUpMTjljZVlWaTktZ0V1OE16N3pINlpncDNNTXJjZlJqT3h0U0ItNm16U0tXN2Q2dl9YTnVqbmNNMUpRaklWMHp4Sm9IUXZMQ3JuVEVXR2VueEhBakoyOE51MW000gHwAUFVX3lxTE81NDNKVXN3VVRTQURJczhKQ2JrV2tZTWFSTi16d2pKOS1PWHlQd2N3TWRhcENuQVQ3d3EzV2dIRzRjRTZhLTUzMGtoM0xWbFlYOFlkdDFVMnpZQndfdUZXZGpsa3E5c1VhRHFVaVVxelhvUFI5dUJyX1U1NkE2Z1RHWGN6UE11NjExeU11WXh3dDExZkdDS2pYT05QZzdKdENwaVBhcnEtZWdyWGtXVGYzd0UwaDgza0w5TDNlWDBfNkNYdGFJeVNHbW4zSlZmcTBmWGdhNlNPY0FocXNPak9YWWIwNDhIN1dIa252TFlnUw?oc=5",
-    "original_report_ref": "Eetha Box Office: Shraddha Kapoor starrer adds Rs 24 crore in Week 3, nets Rs 127 crore in 21 days - Pinkvilla",
-    "published_at": "2026-12-25T07:57:44+00:00",
-    "retrieved_at": "2026-12-25T09:52:00.790106+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "58f69acf-249a-4165-a915-c815173054b7",
     "movie_id": "306909dc-931c-486e-9b15-7a07210efd8f",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -577,26 +637,6 @@
     "original_report_ref": "King vs Avengers Doomsday vs Dune 3 Box Office Collection: Shah Rukh Khan crosses Rs 64 crore in India, Marvel earns Rs 437 crore; who is winning the Christmas battle? - ET Now",
     "published_at": "2026-12-25T09:58:07+00:00",
     "retrieved_at": "2026-12-26T09:24:32.305266+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "f9e7ebf1-0dd2-401d-8fc4-bd56f50c7765",
-    "movie_id": "639d5c57-acce-4a42-88db-453caf537a6c",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 1,
-    "reporting_date": "2026-12-25",
-    "amount_inr_crores": "10.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRnJnQTNDZHFxQ3NwZmdQaXRrZkl0ZEI5c08tVnJ0Xy1wblVSWndaUEZndjFLZmhqeXVMdlVEZ2xEbVlWUldZLUVPWW9RcjIzZXFJRllUM0p6TTlCUjdKVE9LRUV2b3BoTE9ORHFkTWlqNFdxVlNjVk9Odk9fa2JkRTFNQlVjYXVTTVRtbWFjUDNFTmYxeDNRanhwT2hNQ3k5T3cyNWxEY0lNakIzOXY0Y2FjWmlVX3R3Z19uaEdLX00tVkpLRkF4Q2xYS1BPREhMa1RJTg?oc=5",
-    "original_report_ref": "Athimanoharam Box Office Collection Day 1: Mohanlal's Film Nears \u20b910 Crore India Net, Records 75% Occupancy - Filmibeat",
-    "published_at": "2026-12-25T04:54:42+00:00",
-    "retrieved_at": "2026-12-25T09:52:00.779519+00:00",
     "revision_number": 1
   },
   {
@@ -900,26 +940,6 @@
     "revision_number": 1
   },
   {
-    "id": "9e15e272-44c9-42f2-b6f9-2c56e392ec7b",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "CUMULATIVE",
-    "day_number": null,
-    "reporting_date": "2026-12-20",
-    "amount_inr_crores": "124.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9mbTdMbG1YMGttWmJpc0RSMFhtdWVJSUVBd3J3NGFrOGNfaTByRnpXOGprTDR0amR2cW5V?oc=5",
-    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor Starrer Dinesh Vijan Film Set To Cross Rs 124 Crore Nett Today After 3rd Weekend, Huge Lifetime Total On Cards - Howl.link",
-    "published_at": "2026-12-20T06:45:41+00:00",
-    "retrieved_at": "2026-12-20T08:59:04.917489+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "ebefdfc3-f8e4-4c97-9dfb-c7bdab8bfd30",
     "movie_id": "7bf0403e-00c1-44fc-8853-738a1a682ec4",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1140,46 +1160,6 @@
     "revision_number": 1
   },
   {
-    "id": "718bda2a-b425-4ab3-b803-02f7780df408",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "CUMULATIVE",
-    "day_number": 12,
-    "reporting_date": "2026-12-16",
-    "amount_inr_crores": "100.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBQOHVIUDd1ZUEtWUdUZzdtTEIxUmVrMVFTTTJVQWFndk4yNGxaTEZNRzBwU0M1cUxtSFE4?oc=5",
-    "original_report_ref": "Eetha Box Office Collection Day 12: Shraddha Kapoor's Dinesh Vijan Film Crosses Rs 100 Crore Nett, Eyes Massive Lifetime Run - Howl.Link",
-    "published_at": "2026-12-16T06:54:33+00:00",
-    "retrieved_at": "2026-12-16T13:56:50.223123+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "08b789ef-80b7-4770-ab98-c0d8d61ee81c",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "CUMULATIVE",
-    "day_number": null,
-    "reporting_date": "2026-12-15",
-    "amount_inr_crores": "100.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFA4bTc5T0YwbUhKQ2VyMEc4Z2kxcE1FVVRrRUhlNGItdVZlTmlNOHVLa1hYMzFnWUR1b1JV?oc=5",
-    "original_report_ref": "Eetha Box Office Collection: Shraddha Kapoor's Dinesh Vijan Film Crosses Rs 100 Crore Nett, Emerges A Super Hit - Howl.Link",
-    "published_at": "2026-12-15T05:49:26+00:00",
-    "retrieved_at": "2026-12-15T22:37:09.294738+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "d0533e6c-5a3e-4aa5-b804-3aa11d140f4d",
     "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1197,26 +1177,6 @@
     "original_report_ref": "Ramayana Box Office: Dubbed Versions Gross Rs 324 Crore, Surpassing Yash's Toxic in India - Sacnilk",
     "published_at": "2026-12-15T03:58:51+00:00",
     "retrieved_at": "2026-12-15T22:37:09.297293+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "0f119dea-b4b1-467a-81d9-73de062a9380",
-    "movie_id": "080a1cf2-515f-470b-829b-081a150a8ab2",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 11,
-    "reporting_date": "2026-12-14",
-    "amount_inr_crores": "0.6000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1lczFpWHNtVHJsTFEwTHpsSzIzRVNMOWs3TWRNWmRmLTNOeFBBU1VRY3Q5b0lCSkNKTWQw?oc=5",
-    "original_report_ref": "Maatrubhumi: May War Rest in Peace Day 11 Final India Collection \u2014 \u20b90.60 Cr Nett - Howl.Link",
-    "published_at": "2026-12-14T17:43:42+00:00",
-    "retrieved_at": "2026-12-14T18:29:34.185521+00:00",
     "revision_number": 1
   },
   {
@@ -1357,26 +1317,6 @@
     "original_report_ref": "Avengers: Doomsday advance collection: Film sells 25 lakh tickets, targets Rs 250 crore before release - India.com",
     "published_at": "2026-12-11T07:40:39+00:00",
     "retrieved_at": "2026-12-11T18:59:18.803229+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "0b69d834-459d-4076-8a64-5dc013bd16e8",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 6,
-    "reporting_date": "2026-12-10",
-    "amount_inr_crores": "5.9400",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQblgtNlF6OWdoTmRDRFR6b3poYjJyX3BkU085ejFFc1pwTi1IOXUwN0QtUGhaOWxkc3lhVHpIVUhrZG9yWWpIMG15b1ZyX1FRb0wxaThyeENZWmNBM3BGOVA0M0lnZnQ0ZldQVlFvMWwzcDZOaWVnNzZQLU5UWnJlQTVoamNGQjVnZXBoQTZkNmpFaGF6Vktrdm9lcU1jVWlsY2ttVUJPVkRkQVFYQzlFcjI3a1RDSHo0TGJjWUJvM0NBYUQwbkF3UUZ0cm1XNlJtRWN5QWtxVlUyUDJCREM5dEtQeDhfaVZvM0NrSTQwbWU3NnRnRHlUa0U3LTZTdnhvN0ZTTWZ0SGFjbm1mcmlr0gGUAkFVX3lxTE54RkFZaFlGMDJBaDRZNFNTX0lZNWNqbGZ2VWw0dU9TbHAxdmNpX1dzanNzd0t1cm13d2Y4Q0pvVy1VU3VpYmlkVVdYR1oweWpsa0VGeDlCakZ3XzRsSHBGTFhPU00wZXN4ZmtXc0NIa241NWk3ODYtZTJscndPUzdlaFlQaE1pV0FxVG15VF92WDQwT3BJdG53WXp1U1dpNUtGLWFTMGoySkZQNjJQQ2cwTFV1WEUyZFRBQXNGVXZ6MXJtNUtfcUUwaWdjaWd2bWp1ZkxiaHV3dHMyRktGSmFncHdOS2NtdjJKVEstemVWSW5Na0ZrZjRRd1RycHNGTnZsaHQwRGtabkNWa09qR1REWG5xUg?oc=5",
-    "original_report_ref": "Eetha Box Office Day 6: Shraddha Kapoor film collects Rs. 5.94 crores on Wednesday; Rs. 50 crore milestone within reach - Bollywood Hungama",
-    "published_at": "2026-12-10T04:28:03+00:00",
-    "retrieved_at": "2026-12-10T17:42:09.326453+00:00",
     "revision_number": 1
   },
   {
@@ -1540,26 +1480,6 @@
     "revision_number": 1
   },
   {
-    "id": "fa28d8f9-f21b-4967-a9f2-c6d16885739f",
-    "movie_id": "2d66256a-5947-4f3e-9c23-7b738928f9bd",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-12-06",
-    "amount_inr_crores": "15.3500",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qZmFiMGs5TEYzcC1WUWxDS3Z4VkhqTTBxQzJDOTJWVnNrdExsbkNWTEpqaVBLdGZHQ1Fv?oc=5",
-    "original_report_ref": "Eetha Box Office: Shraddha Kapoor\u2019s Film Jumps To Rs 15.35 Crore In Two Days, Sunday Set For Strong Finish - Howl.Link",
-    "published_at": "2026-12-06T09:12:11+00:00",
-    "retrieved_at": "2026-12-06T11:22:08.136721+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "f79e449f-acbe-4865-8ea6-0117f54a159e",
     "movie_id": "596e8a57-a79e-4900-a3a6-295ca578a82c",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1700,46 +1620,6 @@
     "revision_number": 1
   },
   {
-    "id": "2838c909-43bf-4768-954f-11e72d91e1eb",
-    "movie_id": "0d2cecda-a8fa-4a52-9a69-564debe24ae0",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "WORLDWIDE_GROSS",
-    "period_type": "DAILY",
-    "day_number": 11,
-    "reporting_date": "2026-12-01",
-    "amount_inr_crores": "65.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOVEyUnM5UzlFZ3I0c0kxSzF1bWFLNFRSRHhYaDJCNXhSN1FDb3RvTm56Q0VNaDlKV1psb01oSG55ZFRaTkpGVjd3azRTZS1SeTJ1TUFFQTZST1FKbXFobVBNVVptQkZIN1BnU3RLQjhLTUpNTW1UTUV0c0Y5UGpyRmNkRkJhcEVnOWphTHFiZUJTVHd5c3UzWmlDcDVrbUZSUUl3RWJFVUZ2R0hHd2YzWHFlbjV0dnNielpFT3g0bjdrbWQ1Q3gtVjdZblYxQW05TVctMXFRVnFMcF9HLTlxbUR3?oc=5",
-    "original_report_ref": "Aakasamlo Oka Tara Box Office Collection Day 11: Dulquer Salmaan's Film Nears \u20b965 Crore Worldwide - Filmibeat",
-    "published_at": "2026-12-01T04:06:19+00:00",
-    "retrieved_at": "2026-12-01T20:24:20.824846+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "6299b9a5-4df5-4f39-b7bd-62078ef7c993",
-    "movie_id": "1bf2d4f5-327b-49ba-b5cb-a61c7fd604d8",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_GROSS",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-12-01",
-    "amount_inr_crores": "100.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb2F3VFV5MlZCVElpd2xWZ0Q4cXpmWEU2XzMxQXVENzVsU1pibVVfVXNteUgzdm9OTnpvb2R3aHl2WjJZU2dpdEl0SFE4VnlwbE5CNXFYMElNQ1VHRlA1dlpFV3dva1dBVVYyTEJJREczY3F4ZkNEZ0tUWW1wd1BPbG9yT3BSNE40NkFFdE1xdHg1VDZKVDR2R2d4OUtKYVFmb3VwTnlrZTA2LUdDLWZCRGp3RkQxTC1ValE?oc=5",
-    "original_report_ref": "Ramayana Set to Become the First Kannada-Dubbed Film to Gross \u20b9100 Crore at the Box Office - Sacnilk",
-    "published_at": "2026-12-01T06:17:49+00:00",
-    "retrieved_at": "2026-12-01T20:24:20.830895+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "b1f0060a-1e92-4aab-8b1c-e4dc50f578bb",
     "movie_id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1760,26 +1640,6 @@
     "revision_number": 1
   },
   {
-    "id": "a4ef259d-e728-4fe3-a072-eff352976a5d",
-    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": 26,
-    "reporting_date": "2026-12-01",
-    "amount_inr_crores": "1000.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcElaSnlPQUkwa2RSNFBwaURUZWdhczNRbGJ2WXZFbzQ4WkpvZzVobWlzZERNdVc2ZUpheWdDaTY2TTNtUnJGbHhZbFBTWDhJYWNRcXlWUUxCZlNmU2V6azNVd0Nvc0VxSjhnVzdVY09mcTJnVHFWYmFseGlYYk0wS0FwZHpxOU5qMHFKSFNLemxsVVVsM2xYbzQtSm5ON3VIZEhVTjVNSEQ?oc=5",
-    "original_report_ref": "Ramayana Box Office Collection Day 26: Film Nears Rs 1,000 Crore - Bollywood Mascot",
-    "published_at": "2026-12-01T09:37:51+00:00",
-    "retrieved_at": "2026-12-01T20:24:20.826198+00:00",
-    "revision_number": 1
-  },
-  {
     "id": "e9d64bc7-73b1-4083-9e0b-04a643b8af06",
     "movie_id": "61d99da5-d781-454e-a698-28323fbe03af",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -1797,26 +1657,6 @@
     "original_report_ref": "Gunmaaster G9 box office collection day 2: Emraan Hashmi\u2019s film crosses Rs 10 crore worldwide - Glamsham.com",
     "published_at": "2026-11-30T09:46:26+00:00",
     "retrieved_at": "2026-12-01T20:24:20.829598+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "66b5a0ed-97ab-417b-a7e6-21b770fc4677",
-    "movie_id": "ae142abb-13a9-443d-806b-c4a32aaf6f79",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "WORLDWIDE_GROSS",
-    "period_type": "CUMULATIVE",
-    "day_number": 3,
-    "reporting_date": "2026-11-30",
-    "amount_inr_crores": "20.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTWtweWh5MVl3LURsUzVfUXhzX3l2bkd6X2lPOV9tTVhTRWdLNjFtWnVWd1hNLUJPc1ZsWFZxT2dfb1JIVlpMZ3N5Y2N2cmJ4TGp1LXl0ZGQ0SDhCVFNLV01xTmRMSGpYVENXd2VfMm1sT1hRd3BVZG1fdVpPN0ZWblN0TUNOQUcyY1E?oc=5",
-    "original_report_ref": "Yeh Prem Mol Liya box office collection day 3: Ayushmann Khurrana\u2019s film crosses Rs 20 crore worldwide - Glamsham.com",
-    "published_at": "2026-11-30T09:40:14+00:00",
-    "retrieved_at": "2026-12-01T20:24:20.828303+00:00",
     "revision_number": 1
   },
   {

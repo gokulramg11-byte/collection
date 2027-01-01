@@ -1,5 +1,143 @@
 [
   {
+    "id": "b5de9fe7-70c2-4eab-8c1e-a580b8012e2e",
+    "category": "MOVIE_WISE",
+    "title": "Irandu Vaanam \u2014 01 Jan 2027",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "reporting_date": "2027-01-01",
+    "generated_text": "Irandu Vaanam (Telugu) \u2014 01 Jan 2027\n\u2022 Worldwide Gross (Day 7): \u20b992.00 Cr [Estimate]\n\n#BoxOffice #TeluguCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#TeluguCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b992.00 Cr \u2022 Worldwide Gross",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 110,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.784689+00:00",
+    "created_at": "2027-01-01T10:39:55.784791+00:00"
+  },
+  {
+    "id": "d018fb6f-7754-4c3e-8d0a-508ee1201ba7",
+    "category": "MOVIE_WISE",
+    "title": "King Opening Week \u2014 01 Jan 2027",
+    "movie_id": "07c5819c-1e94-455e-9359-703e4e6cf2e1",
+    "reporting_date": "2027-01-01",
+    "generated_text": "King Opening Week (Tamil) \u2014 01 Jan 2027\n\u2022 India Net (Day): \u20b9210.00 Cr [Estimate]\n\n#BoxOffice #TamilCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#TamilCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b9210.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 105,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.784269+00:00",
+    "created_at": "2027-01-01T10:39:55.784404+00:00"
+  },
+  {
+    "id": "e390356a-5632-41b4-bb1c-bbab9adde420",
+    "category": "OPENING_DAY",
+    "title": "Jumanji Open World Opening Day \u2014 01 Jan 2027",
+    "movie_id": "1177e4c6-a6c2-4cbd-a9fa-3fc565f72350",
+    "reporting_date": "2027-01-01",
+    "generated_text": "Jumanji Open World Opening Day (Tamil) \u2014 01 Jan 2027\n\u2022 India Gross (Day 1): \u20b98.50 Cr [Estimate]\n\n#BoxOffice #TamilCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#TamilCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b98.50 Cr \u2022 India Gross",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 120,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.783845+00:00",
+    "created_at": "2027-01-01T10:39:55.783957+00:00"
+  },
+  {
+    "id": "a272e083-8ded-4309-ba96-0b78916cb2f3",
+    "category": "MOVIE_WISE",
+    "title": "Irandu Vaanam Opening Week \u2014 01 Jan 2027",
+    "movie_id": "d4053579-8a2c-4910-a02e-b80fda3fcca6",
+    "reporting_date": "2027-01-01",
+    "generated_text": "Irandu Vaanam Opening Week (Tamil) \u2014 01 Jan 2027\n\u2022 India Gross (Day): \u20b978.00 Cr [Estimate]\n\n#BoxOffice #TamilCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#TamilCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b978.00 Cr \u2022 India Gross",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 115,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.783387+00:00",
+    "created_at": "2027-01-01T10:39:55.783518+00:00"
+  },
+  {
+    "id": "1c369706-e50c-4f9b-8102-33195b5e5847",
+    "category": "MILESTONES",
+    "title": "Hollywood crosses \u20b91000 Cr India Net",
+    "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
+    "reporting_date": "2027-01-01",
+    "generated_text": "Milestone: Hollywood crosses \u20b91000 Cr India Net!\nCurrent India Net: \u20b91800.00 Cr (Estimate)\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b91800.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s)",
+    "weighted_char_count": 117,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.782860+00:00",
+    "created_at": "2027-01-01T10:39:55.782999+00:00"
+  },
+  {
+    "id": "e7901b1f-38a6-44c7-8bfd-25223ea65463",
+    "category": "MOVIE_WISE",
+    "title": "Hollywood \u2014 01 Jan 2027",
+    "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
+    "reporting_date": "2027-01-01",
+    "generated_text": "Hollywood (English) \u2014 01 Jan 2027\n\u2022 India Net (Total): \u20b91800.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
+    "edited_text": null,
+    "hashtags": [
+      "#BoxOffice",
+      "#EnglishCinema"
+    ],
+    "entries": [],
+    "main_figure_display": "\u20b91800.00 Cr \u2022 India Net",
+    "source_summary": "1 source report(s) \u2022 Verified",
+    "weighted_char_count": 104,
+    "is_valid_length": true,
+    "status": "PENDING_REVIEW",
+    "numerical_edit_confirmed": false,
+    "last_error": null,
+    "expires_at": "2027-01-03T10:39:55.780776+00:00",
+    "created_at": "2027-01-01T10:39:55.781709+00:00"
+  },
+  {
     "id": "24836d82-b933-4028-bcb1-62c0e506c29e",
     "category": "MILESTONES",
     "title": "Irandu Vaanam Crosses Rs 62 Crore in Six Days at the Indian crosses \u20b950 Cr India Net",
@@ -67,51 +205,5 @@
     "last_error": null,
     "expires_at": "2027-01-02T10:09:44.581390+00:00",
     "created_at": "2026-12-31T10:09:44.582098+00:00"
-  },
-  {
-    "id": "301771d0-5e16-424a-bbfd-6b472c3f6368",
-    "category": "MOVIE_WISE",
-    "title": "Irandu Vaanam \u2014 29 Dec 2026",
-    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
-    "reporting_date": "2026-12-29",
-    "generated_text": "Irandu Vaanam (Telugu) \u2014 29 Dec 2026\n\u2022 Worldwide Gross (Day 4): \u20b940.00 Cr [Estimate]\n\n#BoxOffice #TeluguCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#TeluguCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b940.00 Cr \u2022 Worldwide Gross",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 110,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-31T10:24:41.577373+00:00",
-    "created_at": "2026-12-29T10:24:41.577589+00:00"
-  },
-  {
-    "id": "e3e1e49c-6951-4925-a30a-6bfea3da7b26",
-    "category": "MOVIE_WISE",
-    "title": "Avengers: Doomsday \u2014 29 Dec 2026",
-    "movie_id": "c7af661f-3907-43ad-bdcb-ffd31431dd32",
-    "reporting_date": "2026-12-29",
-    "generated_text": "Avengers: Doomsday (English) \u2014 29 Dec 2026\n\u2022 India Net (Day 12): \u20b910.00 Cr [Estimate]\n\n#BoxOffice #EnglishCinema",
-    "edited_text": null,
-    "hashtags": [
-      "#BoxOffice",
-      "#EnglishCinema"
-    ],
-    "entries": [],
-    "main_figure_display": "\u20b910.00 Cr \u2022 India Net",
-    "source_summary": "1 source report(s) \u2022 Verified",
-    "weighted_char_count": 112,
-    "is_valid_length": true,
-    "status": "PENDING_REVIEW",
-    "numerical_edit_confirmed": false,
-    "last_error": null,
-    "expires_at": "2026-12-31T10:24:41.574814+00:00",
-    "created_at": "2026-12-29T10:24:41.576030+00:00"
   }
 ]
