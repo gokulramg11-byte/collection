@@ -1,5 +1,25 @@
 [
   {
+    "id": "0a27dd76-1914-4105-b76e-f7199b6f7f5f",
+    "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "CUMULATIVE",
+    "day_number": null,
+    "reporting_date": "2027-01-02",
+    "amount_inr_crores": "24.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPekp0bWZRZWRhaE1tWWlkVm9IdXBJOHNKVF9QNFdjUERKVlJIZVlyTUZUNGcxcVdEWWIzc1VMVWhKdmNZdTUtQnI0SEp5SE5oRXp3S0gybmFUcDR3OThVbXJXMHB4czdfMXBaWkF6b0JMZHdEc1R3MXhVd1lTWWdzTHBRM2V0STliREo1NklMUVFKRDhRblFvOGxoczhqMlFreXlMd2VDY2hqN3dSUGM5Q1BxeVdTaFVwdUtWT19JMU5fX3ZORXJCcXMyTFJ4MlA1TDRWZFprclRuaXlqSGExaVFibHAtY0U1c3htUEFpVERGUVgzUmF0ODRweDNWRFNnSk1FT213anloSjkyNjgxSjZfblFXdmRuUl9n0gGgAkFVX3lxTE1HZUJwbHJodnBzRnZmTTZmbTNkb3J4S3VEQnRZOEoydXAtZWtObGNkOU9hZnFranhLeG4tR2tHeW9HVzJVSk56WVdRUjZ5MFpOV3YxTHRFNmdrNnJ2ZnRYQmN1bVRvanQzVVZHbzkxVjMtZDU4SGJfQy14Qng1ZlpBdGtNeThRcF9jSDd5bzEwZHMwU3hHZGxuQkZXODQ1dURuZkRKeFhDRnVJVWE1bXFlVzFkeS1uM3FiUjFNYktzMFBNcXMyYlFKNDZKT1dBUUh5RXJxVXJNMXE3TFNMNkN6RGZrSEx2b0h5R1FhYjEzU2lwUVpMVmJyQXJ6amt1RHBqaS1uUFFrOXc3RFVMQkhGUEt4bWU5LVpZWDN1VFZ1YQ?oc=5",
+    "original_report_ref": "Irandu Vaanam Box Office: Vishnu Vishal and Mamitha Baiju starrer collects Rs 24 crore on New Year, crosses Rs 100 crore mark in India - Pinkvilla",
+    "published_at": "2027-01-02T07:38:33+00:00",
+    "retrieved_at": "2027-01-02T09:53:09.686241+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "ea9389a6-d6d9-4f8d-ab21-9ec47e9c4c81",
     "movie_id": "00e2547f-fa49-404d-b57c-8e82c119d696",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -80,6 +100,26 @@
     "revision_number": 1
   },
   {
+    "id": "695b460b-e502-4cb7-aff3-d52e404f7fe9",
+    "movie_id": "3e21786b-0591-44bf-8ff2-c2593609e6e2",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_GROSS",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "583.7500",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaHFYeHRjMExmSG5sSzBwNXd3c2tRcnphOWJ2d25RSzlMMVhzbXBUTHBCWGFvaC1aWE5nMjZfX3g3dHZxSGlmckw5enhrX3dadjh3UnJhMVRoWnU4Q09EY1l3QThUUE5lMjlNa0I5ai0yUXlxc1ZmN2FqVTJTUEM3SExpc21nOWgycWI4VnlyTDRHMnFHMFlWZUpqRkVaQWFfUmZPTm9tZFZjYzc5NmRwWg?oc=5",
+    "original_report_ref": "Avengers: Doomsday Week 2 Box Office: Marvel Film Reaches Rs 583.75 Crore Gross in India - Pragativadi",
+    "published_at": "2027-01-01T11:54:55+00:00",
+    "retrieved_at": "2027-01-02T09:53:09.690466+00:00",
+    "revision_number": 1
+  },
+  {
     "id": "a0870a11-8cce-4754-bf9c-842f7ad364f8",
     "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
     "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
@@ -117,6 +157,26 @@
     "original_report_ref": "Irandu Vaanam Opening Week India Box Office: Vishnu Vishal and Mamitha Baiju starrer refuses to slow down, grosses Rs 78 crore in 7 days - Pinkvilla",
     "published_at": "2027-01-01T07:29:33+00:00",
     "retrieved_at": "2027-01-01T10:39:55.746499+00:00",
+    "revision_number": 1
+  },
+  {
+    "id": "a626022f-b708-4ceb-9bb4-9ee5fb8ae11c",
+    "movie_id": "eb9bf448-ad7d-470d-b696-e5da9c5f3abb",
+    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
+    "sources": {
+      "name": "Google News & Permitted Trade RSS"
+    },
+    "metric": "INDIA_NET",
+    "period_type": "DAILY",
+    "day_number": null,
+    "reporting_date": "2027-01-01",
+    "amount_inr_crores": "923.0000",
+    "currency": "INR",
+    "source_status": "ESTIMATE",
+    "source_url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOQUJLMzhBTlA1LVo2R3pITEUzczQ4MlhEOFY4ZkVMeTM4eURBM01ENUtxNnVsandjeDRXS0NvSzVSMzFmbVhHdHdrWk9iSHNWNlR4Q0NhUkRVVmRvMDd3cmZUbHMzX0NyUlhFbkhvY1pyLXdHVDdhb3dHWHRQZm9vbmo2NUhkT01kcVpzSWczdzRqYWhiX1RJdVdXRk5KTHJMeWhKcmtaTXdvQlBiVElKbmV4bG5WUldYZDMxVmxXMVlVM2NMWTZ2SmJmU2E4RVV2LU05ZEJrU0ZQSWtpNnRCWGNnTlhYLTFRa1hnNnRKdmtYQVpnNEdtbzhjZU9hRDhMUUg4akhZeHZDRjFmbjF3QjlOZVBRRFlHYy14SFRSNlB6dEs2YUdIVDRDdzY5cVlMUlFwUl9qYw?oc=5",
+    "original_report_ref": "Ramayana Box Office Collections: Ranbir Kapoor and Yash starrer maintains good hold on 3rd Monday, mints Rs 923 crore in 19 days - Dailyhunt",
+    "published_at": "2027-01-01T21:05:13+00:00",
+    "retrieved_at": "2027-01-02T09:53:09.692056+00:00",
     "revision_number": 1
   },
   {
@@ -1597,26 +1657,6 @@
     "original_report_ref": "Ramayana box office collection day 28: Ranbir Kapoor\u2019s film stays the course, may top \u20b91,900 crore worldwide soon - Business Today",
     "published_at": "2026-12-03T04:15:34+00:00",
     "retrieved_at": "2026-12-04T03:53:43.837994+00:00",
-    "revision_number": 1
-  },
-  {
-    "id": "ae93263c-ce15-4986-8a2a-43c8173ad7d6",
-    "movie_id": "b7e2f3b3-d462-4874-b064-aa5f9ccf4579",
-    "source_id": "243beb9d-f286-4c9e-9873-5234ecfe45a4",
-    "sources": {
-      "name": "Google News & Permitted Trade RSS"
-    },
-    "metric": "INDIA_NET",
-    "period_type": "DAILY",
-    "day_number": null,
-    "reporting_date": "2026-12-02",
-    "amount_inr_crores": "2000.0000",
-    "currency": "INR",
-    "source_status": "ESTIMATE",
-    "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVnQ1QVV3Ym5kcTJLT3lySFdlUnR3azBUNDlqNXhuYUx2MGdGZDNHX2NvM21zMEt4X1c5SExSeTB0a2tkR2I5ZFktdGFlUlFkcDdOeEY2NTB5cFYtTDdFeHFHbDYtTTM5MVlSZXNjQ05naUNuY0JLVFBhRENZV2Qzd25rN2l4bEtRd1piZUdidFloVWJnNGpV?oc=5",
-    "original_report_ref": "Hollywood Box Office India: Avengers Doomsday and Dune Part Three Chase Rs 2,000 Crore Record - theopenpress.in",
-    "published_at": "2026-12-02T20:39:53+00:00",
-    "retrieved_at": "2026-12-03T01:34:52.976688+00:00",
     "revision_number": 1
   },
   {

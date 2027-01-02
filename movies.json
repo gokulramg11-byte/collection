@@ -294,6 +294,20 @@
     "is_monitored": true
   },
   {
+    "id": "3e21786b-0591-44bf-8ff2-c2593609e6e2",
+    "tmdb_id": null,
+    "title": "Avengers: Doomsday Week 2",
+    "original_title": null,
+    "primary_language": "English",
+    "languages": [
+      "English"
+    ],
+    "release_date": null,
+    "poster_path": null,
+    "overview": null,
+    "is_monitored": true
+  },
+  {
     "id": "70d04675-16f5-4ce1-9804-2d46c91b3f20",
     "tmdb_id": null,
     "title": "OM",
